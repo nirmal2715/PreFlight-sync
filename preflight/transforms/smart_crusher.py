@@ -82,7 +82,7 @@ CCR_SENTINEL_KEY = "_ccr_dropped"
 
 # Prefix/infix identifying the scalar-array drop sentinel emitted by the
 # Rust crusher when string/number/mixed array items are dropped with
-# `enable_ccr_marker` on (headroomlabs-ai/headroom#3650). Unlike the
+# `enable_ccr_marker` on (upstream #3650). Unlike the
 # dict sentinel object above, this one is a plain string so string
 # arrays keep a uniform element type.
 SCALAR_SENTINEL_PREFIX = "… "
@@ -96,7 +96,7 @@ def is_ccr_sentinel(item: Any) -> bool:
     emitted for dict arrays, and the plain-string sentinel
     (``"… N more items <<ccr:HASH N_items_offloaded>>"``) appended to
     string/number/mixed arrays when items are dropped
-    (headroomlabs-ai/headroom#3650).
+    (upstream #3650).
     """
     if isinstance(item, dict):
         return CCR_SENTINEL_KEY in item

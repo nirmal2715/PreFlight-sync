@@ -6,8 +6,8 @@
 
     litellm.callbacks = [PreflightCallback()]
 
-    # Cloud mode (managed CCR, TOIN, analytics via Headroom Cloud):
-    litellm.callbacks = [PreflightCallback(api_key="hdr_xxx")]
+    # Cloud mode (set both api_key and api_url, or PREFLIGHT_API_KEY and PREFLIGHT_API_URL):
+    litellm.callbacks = [PreflightCallback(api_key="your-key", api_url="https://compress.example.com")]
 
 Works with LiteLLM's completion(), acompletion(), the Anthropic Messages
 proxy routes (/v1/messages), and proxy modes.
@@ -19,9 +19,8 @@ from __future__ import annotations
 import logging
 from typing import Any
 
-# _DEFAULT_CLOUD_URL and guard_egress stay importable from this module.
+# guard_egress stays importable from this module.
 from preflight.integrations._compress_backend import (  # noqa: F401
-    _DEFAULT_CLOUD_URL,
     CompressBackend,
 )
 from preflight.offline import guard_egress, pin_litellm_cost_map_local  # noqa: F401
@@ -49,21 +48,22 @@ class PreflightCallback(CompressBackend, _CustomLogger):
 
     Two modes:
     - Local (default): Compresses in-process using preflight.compress().
-    - Cloud (api_key set): Calls Headroom Cloud API for managed compression
-      with org-scoped CCR, TOIN learning, and analytics dashboards.
+    - Cloud (api_key and api_url set): Calls the configured remote
+      compression API.
 
     Usage (local):
         litellm.callbacks = [PreflightCallback()]
 
     Usage (cloud):
-        litellm.callbacks = [PreflightCallback(api_key="hdr_xxx")]
+        litellm.callbacks = [PreflightCallback(api_key="your-key", api_url="https://compress.example.com")]
 
     Usage (cloud with LiteLLM proxy config):
         # litellm_config.yaml
         litellm_settings:
           callbacks: [preflight.integrations.litellm_callback.PreflightCallback]
         environment_variables:
-          PREFLIGHT_API_KEY: "hdr_xxx"
+          PREFLIGHT_API_KEY: "your-key"
+          PREFLIGHT_API_URL: "https://compress.example.com"
     """
 
     _log = logger

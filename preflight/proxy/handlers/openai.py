@@ -240,7 +240,7 @@ def _client_can_receive_memory_tools(client: str | None) -> bool:
 # Codex mirrors the responses-lite request header into the response.create
 # frame body under client_metadata; upstream rejects gpt-5.x when it is
 # truthy. Stripping the WS handshake header alone is insufficient
-# (headroomlabs-ai/headroom#1523) — the frame-body mirror must be removed too.
+# (upstream #1523) — the frame-body mirror must be removed too.
 _CODEX_LITE_METADATA_KEY = "ws_request_header_x_openai_internal_codex_responses_lite"
 
 

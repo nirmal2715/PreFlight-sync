@@ -983,7 +983,7 @@ def sample_messages_with_tools():
     ]
 
 
-# --- Anthropic tool_result content blocks (headroomlabs-ai/headroom#813) ---
+# --- Anthropic tool_result content blocks (upstream #813) ---
 
 
 @pytest.fixture

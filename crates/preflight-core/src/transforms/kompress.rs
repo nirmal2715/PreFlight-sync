@@ -2212,7 +2212,7 @@ mod tests {
         let _guard = crate::test_support::env_lock();
         std::env::set_var(crate::offline::OFFLINE_ENV, "1");
         let config = KompressConfig {
-            model_id: "headroomlabs-ai/this-model-does-not-exist-a2".to_string(),
+            model_id: "harisssikram/this-model-does-not-exist-a2".to_string(),
             ..KompressConfig::default()
         };
         let result = Kompress::from_pretrained(config);
@@ -2223,7 +2223,7 @@ mod tests {
                 assert_eq!(blocked.purpose, "Kompress model download");
                 assert_eq!(
                     blocked.destination,
-                    "headroomlabs-ai/this-model-does-not-exist-a2"
+                    "harisssikram/this-model-does-not-exist-a2"
                 );
             }
             Err(other) => panic!("expected an offline refusal, got a network error: {other}"),

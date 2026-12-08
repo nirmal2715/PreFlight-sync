@@ -147,31 +147,12 @@ def delete_recovery_manifest(profile: str = "default") -> None:
     recovery_manifest_path(profile).unlink(missing_ok=True)
 
 
-# The Docker image org moved from a personal repo to the project org. The old
-# ``ghcr.io/headroomlabs-ai/headroom`` repo is frozen at 0.27.0, so a manifest that
-# still pins it silently runs ~5 minor versions behind the CLI with no drift
-# signal (#2426). Rewrite it to the org repo on load, preserving the tag.
-_DEPRECATED_IMAGE_REPO = "ghcr.io/headroomlabs-ai/headroom"
-_CURRENT_IMAGE_REPO = "ghcr.io/headroomlabs-ai/headroom"
-
-
-def _migrate_deprecated_image(image: Any) -> Any:
-    """Rewrite the retired ``chopratejas`` Docker repo to the org repo (#2426)."""
-    if isinstance(image, str) and image.startswith(_DEPRECATED_IMAGE_REPO):
-        migrated = _CURRENT_IMAGE_REPO + image[len(_DEPRECATED_IMAGE_REPO) :]
-        logger.info("Migrating deployment image from retired repo %s to %s", image, migrated)
-        return migrated
-    return image
-
-
 def _manifest_from_payload(payload: dict[str, Any]) -> DeploymentManifest:
-    """Build a manifest from its decoded JSON, migrating the retired image repo."""
+    """Build a manifest from its decoded JSON."""
     if not isinstance(payload, dict):
         raise TypeError(f"expected a JSON object, got {type(payload).__name__}")
     payload["mutations"] = [ManagedMutation(**item) for item in payload.get("mutations", [])]
     payload["artifacts"] = [ArtifactRecord(**item) for item in payload.get("artifacts", [])]
-    if "image" in payload:
-        payload["image"] = _migrate_deprecated_image(payload["image"])
     return DeploymentManifest(**payload)
 
 

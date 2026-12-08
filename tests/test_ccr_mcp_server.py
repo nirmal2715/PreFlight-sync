@@ -666,7 +666,7 @@ def test_handle_stats_shows_zero_lifetime_totals_when_present() -> None:
 # When the launching MCP client is SIGKILLed, stdin EOF may never arrive and the
 # SDK's blocking stdin reader wedges server.run() forever, orphaning this process
 # under init/launchd. run_stdio() runs a watchdog that detects the reparent and
-# forces shutdown. Refs headroomlabs-ai/headroom#2185 (secondary), #1761.
+# forces shutdown. Refs upstream #2185 (secondary), #1761.
 
 
 def test_parent_death_watchdog_fires_when_reparented(monkeypatch) -> None:

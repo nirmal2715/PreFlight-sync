@@ -255,7 +255,7 @@ def test_license_cache_not_written_under_stateless(workspace, tmp_path):
     from preflight.telemetry.reporter import LicenseInfo, UsageReporter
 
     cache = tmp_path / "license.json"
-    reporter = UsageReporter("hlk_test", cache_path=cache)
+    reporter = UsageReporter("hlk_test", cloud_url="https://licence.example.com", cache_path=cache)
     reporter._license_info = LicenseInfo(status="active")
     paths.set_process_stateless(True)
     reporter._save_cache()

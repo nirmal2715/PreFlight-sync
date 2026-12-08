@@ -135,7 +135,7 @@ def test_license_cache_is_written_with_lf(tmp_path, monkeypatch):
 
     monkeypatch.setattr(fileperms, "open_owner_only", spy)
     cache = tmp_path / "license.json"
-    reporter = UsageReporter("hlk_test", cache_path=cache)
+    reporter = UsageReporter("hlk_test", cloud_url="https://licence.example.com", cache_path=cache)
     reporter._license_info = LicenseInfo(status="active")
     reporter._save_cache()
     assert calls == ["\n"]

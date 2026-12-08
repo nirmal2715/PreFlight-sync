@@ -1157,7 +1157,7 @@ class LiteLLMBackend(Backend):
         except ImportError as exc:
             raise ProviderError(
                 "Counting tokens on Bedrock needs boto3. Install the bedrock extra: "
-                "pip install 'preflight-context[bedrock]'.",
+                "pip install '.[bedrock]'.",
                 details={"status": 500},
             ) from exc
 

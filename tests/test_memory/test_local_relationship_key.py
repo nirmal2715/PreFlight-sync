@@ -3,7 +3,7 @@
 `memory_save`'s plain `relationships[]` schema (preflight/memory/tools.py) names the
 relationship key `relation`. LocalBackend.save_memory read only `type`, so every
 relationship saved through the tool was stored as the default `related_to`.
-See https://github.com/headroomlabs-ai/headroom/issues/4362 (item 7).
+See upstream issue #4362 (item 7).
 """
 
 from __future__ import annotations

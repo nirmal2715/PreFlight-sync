@@ -3,7 +3,7 @@
 Claude Code v2.1.196+ disables Remote Control (`/remote-control`, `/rc`: a local
 session mirrored to claude.ai/code and the Claude mobile apps) as soon as
 `ANTHROPIC_BASE_URL` names a host other than `api.anthropic.com`. The check is
-client-side and compares the host only ([issue #1779](https://github.com/headroomlabs-ai/headroom/issues/1779)),
+client-side and compares the host only (upstream issue #1779),
 so the usual Preflight setup (`ANTHROPIC_BASE_URL=http://127.0.0.1:8787`) always
 loses Remote Control.
 

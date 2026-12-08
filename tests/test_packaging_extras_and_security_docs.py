@@ -65,14 +65,14 @@ def test_security_policy_supports_the_latest_release_without_a_version_number() 
 
     A supported-versions table that lags is worse than none: it tells a reporter
     their release is unsupported when it is the current one. The policy now
-    supports "the latest release on PyPI", which cannot go stale; pin that, and
+    supports "the latest release", which cannot go stale; pin that, and
     fail if a hard-coded version row (the thing that rotted) comes back.
     """
     text = (_ROOT / "SECURITY.md").read_text(encoding="utf-8")
     table = text.split("## Supported Versions", 1)[1].split("\n## ", 1)[0]
 
-    assert re.search(r"^\| Latest release on PyPI \| :white_check_mark: +\|$", table, re.M), (
-        "SECURITY.md must list the latest PyPI release as the supported version"
+    assert re.search(r"^\| Latest release(?: on PyPI)? \| :white_check_mark: +\|$", table, re.M), (
+        "SECURITY.md must list the latest release as the supported version"
     )
     pinned = re.findall(r"^\|[^|]*\d+\.\d+(?:\.x)?[^|]*\|", table, re.M)
     assert not pinned, f"SECURITY.md pins a version number that will go stale: {pinned}"
@@ -159,7 +159,7 @@ def _install_with_a_provider_key(deploy: Path) -> tuple[Path, Path, Path]:
         proxy_mode="passthrough",
         memory_enabled=False,
         telemetry_enabled=False,
-        image="ghcr.io/headroomlabs-ai/headroom:latest",
+        image="ghcr.io/harisssikram/preflight:latest",
         extra_env={"ANTHROPIC_API_KEY": _SECRET},
     )
     save_manifest(manifest)

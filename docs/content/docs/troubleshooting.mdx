@@ -231,7 +231,7 @@ ENABLE_TOOL_SEARCH=true ANTHROPIC_BASE_URL=http://localhost:8787 claude
 
 When deferral is off, the proxy log also prints a one-time hint naming the fix.
 
-See [issue #746](https://github.com/headroomlabs-ai/headroom/issues/746) for the full analysis.
+See upstream issue #746 for the full analysis.
 
 <Callout type="warning" title="Claude Code VSCode extension caveat">
   Anthropic's VSCode extension webview does not currently render the deferred-tool
@@ -239,7 +239,7 @@ See [issue #746](https://github.com/headroomlabs-ai/headroom/issues/746) for the
   results can show up as `unsupported content type` in the extension even though
   the standalone `claude` CLI works correctly. If you use Claude Code inside
   VSCode, set `ENABLE_TOOL_SEARCH=false` for that target and restart the Preflight
-  deployment. See [issue #2028](https://github.com/headroomlabs-ai/headroom/issues/2028).
+  deployment. See upstream issue #2028.
 </Callout>
 
 ## Code Mode unavailable when routed through Preflight
@@ -294,7 +294,7 @@ including `~/.claude/settings.json`, project `.claude/settings.json`, and projec
 the last file, so removing only the user setting can leave Remote Control disabled.
 Keep the other environment entries and hooks intact.
 
-Full setup, verification steps, caveats and rollback: [`examples/claude_code_remote_control`](https://github.com/headroomlabs-ai/headroom/tree/main/examples/claude_code_remote_control).
+Full setup, verification steps, caveats and rollback: [`examples/claude_code_remote_control`](https://github.com/harisssikram/PreFlight/tree/main/examples/claude_code_remote_control).
 
 ### Why the Unix socket route does not help
 
@@ -324,7 +324,7 @@ authToken, credentials, config, or profile to be set.
 
 No proxy-side change can repair this: the eligibility decision happens in the client before any request is made.
 
-**What remains**: a transport that leaves `ANTHROPIC_BASE_URL` unset and does not set `ANTHROPIC_UNIX_SOCKET` — an `HTTPS_PROXY` CONNECT/MITM front end with a locally-generated CA trusted through `NODE_EXTRA_CA_CERTS`. That keeps the host genuinely `api.anthropic.com` and leaves subscription auth untouched: see [Keep Remote Control with the HTTPS proxy route](#keep-remote-control-with-the-https-proxy-route) ([issue #1779](https://github.com/headroomlabs-ai/headroom/issues/1779)). `preflight proxy --uds` is still useful as a transport, just not for this.
+**What remains**: a transport that leaves `ANTHROPIC_BASE_URL` unset and does not set `ANTHROPIC_UNIX_SOCKET` — an `HTTPS_PROXY` CONNECT/MITM front end with a locally-generated CA trusted through `NODE_EXTRA_CA_CERTS`. That keeps the host genuinely `api.anthropic.com` and leaves subscription auth untouched: see [Keep Remote Control with the HTTPS proxy route](#keep-remote-control-with-the-https-proxy-route) (upstream issue #1779). `preflight proxy --uds` is still useful as a transport, just not for this.
 
 The upstream request to allow loopback proxies is tracked at [anthropics/claude-code#76653](https://github.com/anthropics/claude-code/issues/76653).
 
@@ -340,7 +340,7 @@ This is separate from the OS-level `managed-settings.json` file (macOS `/Library
 
 **Fix**: None available on the Preflight side — this is an intentional Anthropic security boundary (a proxy in the path could otherwise forge org policy). If your org relies on server-managed settings, deploy the same policy as [endpoint-managed settings](https://code.claude.com/docs/en/settings#settings-files) (MDM profile, Windows registry, or a local `managed-settings.json`) instead, since those are read locally and unaffected by proxying.
 
-See [Server-managed settings platform availability](https://code.claude.com/docs/en/server-managed-settings#platform-availability) and [issue #3074](https://github.com/headroomlabs-ai/headroom/issues/3074).
+See [Server-managed settings platform availability](https://code.claude.com/docs/en/server-managed-settings#platform-availability) and upstream issue #3074.
 
 ## Compression Too Aggressive
 
@@ -520,7 +520,7 @@ Threat: Trojan:Win64/Lazy!MTB
 
 **Workarounds** (safest first):
 
-1. **Run the proxy in Docker** — no local wheel is installed, so Defender is never triggered. See [Docker install](/docs/docker-install); the image is `ghcr.io/headroomlabs-ai/headroom`.
+1. **Run the proxy in Docker** — no local wheel is installed, so Defender is never triggered. See [Docker install](/docs/docker-install); the image is `ghcr.io/harisssikram/preflight`.
 
 2. **Restore the file from quarantine and retry** — open **Windows Security → Virus & threat protection → Protection history**, select the `sg.exe` detection, choose **Restore**, then re-run the install command. This changes no persistent settings.
 
@@ -703,4 +703,4 @@ print(f"Tokens: {result.tokens_before} -> {result.tokens_after}")
 1. Enable debug logging and check the output
 2. Use `simulate()` to see what transforms would apply
 3. Run `validate_setup()` for configuration issues
-4. File an issue at [github.com/headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom/issues) with your Preflight version, Python version, provider, debug log output, and minimal reproduction code
+4. File an issue at [github.com/harisssikram/PreFlight](https://github.com/harisssikram/PreFlight/issues) with your Preflight version, Python version, provider, debug log output, and minimal reproduction code

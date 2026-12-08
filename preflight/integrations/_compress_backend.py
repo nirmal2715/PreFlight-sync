@@ -1,8 +1,8 @@
-"""Local or Headroom Cloud compression, shared by the ASGI and LiteLLM integrations.
+"""Local or remote compression, shared by the ASGI and LiteLLM integrations.
 
 ``CompressionMiddleware`` (asgi.py) and ``PreflightCallback`` (litellm_callback.py)
 compress the same way: in-process with ``preflight.compress()`` by default, or
-through the Headroom Cloud API when an API key is set.
+through a remote compression API when both an API key and an API URL are set.
 
 This module must not import starlette or litellm, so either integration can be
 used without the other's dependency.
@@ -18,7 +18,6 @@ from typing import Any
 from preflight.log_safety import redact_url
 from preflight.offline import guard_egress
 
-_DEFAULT_CLOUD_URL = "https://api.headroomlabs.ai"
 _DEFAULT_MODEL = "claude-sonnet-4-5-20250929"
 
 
@@ -63,12 +62,16 @@ class CompressBackend:
         self._model_limit = model_limit
         self._hooks = hooks
 
-        # Cloud mode: if api_key is set, compress via Headroom Cloud API
-        # Falls back to PREFLIGHT_API_KEY env var
+        # Cloud mode: compress via a remote API when both a key and a URL are
+        # set (arguments, or PREFLIGHT_API_KEY / PREFLIGHT_API_URL). There is no
+        # built-in default host, so a key on its own keeps compression local.
         self._api_key = api_key or os.environ.get("PREFLIGHT_API_KEY", "").strip() or None
-        self._api_url = (
-            api_url or os.environ.get("PREFLIGHT_API_URL", "").strip() or _DEFAULT_CLOUD_URL
-        ).rstrip("/")
+        self._api_url = (api_url or os.environ.get("PREFLIGHT_API_URL", "").strip()).rstrip("/")
+        if self._api_key and not self._api_url:
+            logging.getLogger(__name__).warning(
+                "PREFLIGHT_API_KEY is set but PREFLIGHT_API_URL is not; compressing locally"
+            )
+            self._api_key = None
         self._client: Any = None  # Lazy-initialized httpx.AsyncClient
 
     @property
@@ -95,7 +98,7 @@ class CompressBackend:
         }
 
     async def _cloud_compress(self, messages: list[dict], model: str) -> dict[str, Any] | None:
-        """Compress via Headroom Cloud API (managed CCR, TOIN, analytics).
+        """Compress via the configured remote compression API.
 
         This is the one path in these integrations that puts the caller's
         prompt content on the wire to a Preflight-operated host, so it is
@@ -106,13 +109,13 @@ class CompressBackend:
         local compression, because silently compressing locally would hide the
         fact that the deployment is no longer doing what it was configured to do.
         """
-        guard_egress("Headroom Cloud compression", self._api_url)
+        guard_egress("Preflight Cloud compression", self._api_url)
         if self._client is None:
             try:
                 import httpx
             except ImportError as e:
                 raise ImportError(
-                    "httpx is required for Headroom Cloud mode: pip install httpx"
+                    "httpx is required for Preflight Cloud mode: pip install httpx"
                 ) from e
             self._client = httpx.AsyncClient(timeout=30.0)
 
@@ -121,7 +124,7 @@ class CompressBackend:
         resp = await client.post(
             f"{self._api_url}/v1/saas/compress",
             headers={
-                "X-Headroom-Key": self._api_key,
+                "X-Preflight-Key": self._api_key,
                 "Content-Type": "application/json",
             },
             content=json.dumps(
@@ -137,12 +140,12 @@ class CompressBackend:
             # The response body can echo request content: log metadata only, at
             # every level.
             self._log.warning(
-                "Headroom Cloud API error: HTTP %d from %s; request sent uncompressed",
+                "Preflight Cloud API error: HTTP %d from %s; request sent uncompressed",
                 resp.status_code,
                 redact_url(self._api_url),
             )
             self._log.debug(
-                "Headroom Cloud API error response: content-type=%s, %d bytes",
+                "Preflight Cloud API error response: content-type=%s, %d bytes",
                 _media_type(resp.headers.get("content-type", "")),
                 len(resp.content),
             )

@@ -20,14 +20,14 @@
     "agents",
     "mcp"
   ],
-  "homepage": "https://docs.headroomlabs.ai/docs/quickstart",
+  "homepage": "https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/quickstart.mdx",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/headroomlabs-ai/headroom.git",
+    "url": "git+https://github.com/harisssikram/PreFlight.git",
     "directory": "sdk/typescript"
   },
   "bugs": {
-    "url": "https://github.com/headroomlabs-ai/headroom/issues"
+    "url": "https://github.com/harisssikram/PreFlight/issues"
   },
   "type": "module",
   "main": "./dist/index.cjs",

@@ -54,7 +54,7 @@ async Task<(int Code, string Output, string Error)> Run(string executable, param
 }
 
 const string expectedLabel = "status: stale|ededed|No recent activity; may be closed if it stays inactive";
-const string ghGuard = "[ \"$#\" -eq 10 ] && [ \"$1\" = label ] && [ \"$2\" = create ] && [ \"$3\" = 'status: stale' ] && [ \"$4\" = --repo ] && [ \"$5\" = headroomlabs-ai/headroom ] && [ \"$6\" = --color ] && [ \"$7\" = ededed ] && [ \"$8\" = --description ] && [ \"$9\" = 'No recent activity; may be closed if it stays inactive' ] && [ \"${10}\" = --force ] || exit 99; ";
+const string ghGuard = "[ \"$#\" -eq 10 ] && [ \"$1\" = label ] && [ \"$2\" = create ] && [ \"$3\" = 'status: stale' ] && [ \"$4\" = --repo ] && [ \"$5\" = harisssikram/PreFlight ] && [ \"$6\" = --color ] && [ \"$7\" = ededed ] && [ \"$8\" = --description ] && [ \"$9\" = 'No recent activity; may be closed if it stays inactive' ] && [ \"${10}\" = --force ] || exit 99; ";
 const string sleepGuard = "[ \"$#\" -eq 1 ] && [ \"$1\" -eq $((sleeps*5)) ] || exit 98; ";
 
 void RequireReviewedSource(string source)
@@ -85,8 +85,8 @@ if (selfTest)
     }
     if (ParseArguments(["--live"]).Live != true || ParseArguments(["HEAD"]).Live)
         throw new Exception("CLI mode selection regression");
-    var valid = new[] { "label", "create", "status: stale", "--repo", "headroomlabs-ai/headroom", "--color", "ededed", "--description", "No recent activity; may be closed if it stays inactive", "--force" };
-    var malformed = new[] { "label", "create", "status:", "stale", "--repo", "headroomlabs-ai/headroom", "--color", "ededed", "--description", "No recent activity; may be closed if it stays inactive", "--force" };
+    var valid = new[] { "label", "create", "status: stale", "--repo", "harisssikram/PreFlight", "--color", "ededed", "--description", "No recent activity; may be closed if it stays inactive", "--force" };
+    var malformed = new[] { "label", "create", "status:", "stale", "--repo", "harisssikram/PreFlight", "--color", "ededed", "--description", "No recent activity; may be closed if it stays inactive", "--force" };
     foreach (var (values, expected) in new[] { (valid, 0), (malformed, 99) })
     {
         var result = await Run(bash, new[] { "--noprofile", "--norc", "-c", ghGuard + "exit 0", "probe" }.Concat(values).ToArray());
@@ -117,14 +117,14 @@ foreach (var line in lines.Skip(start + 1))
     if (line.Length > 0 && !line.StartsWith("          ")) break;
     script.Add(line.Length >= 10 ? line[10..] : line);
 }
-var body = string.Join('\n', script).Replace("${{ github.repository }}", "headroomlabs-ai/headroom");
+var body = string.Join('\n', script).Replace("${{ github.repository }}", "harisssikram/PreFlight");
 if (string.IsNullOrWhiteSpace(body)) throw new Exception("Stale label step is empty");
 RequireReviewedSource(body);
 
 // In live mode, establish that the idempotent upsert will preserve metadata.
 async Task CheckLabel()
 {
-    var label = await Run("gh", "api", "repos/headroomlabs-ai/headroom/labels/status:%20stale",
+    var label = await Run("gh", "api", "repos/harisssikram/PreFlight/labels/status:%20stale",
         "--jq", "[.name,.color,.description] | join(\"|\")");
     ValidateLabel(label);
 }

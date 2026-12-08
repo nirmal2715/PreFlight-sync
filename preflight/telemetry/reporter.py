@@ -10,7 +10,7 @@ Privacy guarantees:
 - All communication is over HTTPS
 
 Usage:
-    reporter = UsageReporter(license_key="hlk_...")
+    reporter = UsageReporter(license_key="...", cloud_url="https://licence.example.com")
     license_info = await reporter.validate_license()
     await reporter.start(proxy)  # starts background loop
     ...
@@ -99,7 +99,7 @@ class UsageReporter:
     def __init__(
         self,
         license_key: str,
-        cloud_url: str = "https://app.headroomlabs.ai",
+        cloud_url: str,
         report_interval: int = 300,
         cache_path: Path | None = None,
     ):

@@ -56,8 +56,8 @@ client.chat.completions.create(model="gpt-4o", messages=result.messages)
 The base compressor runs in-process without a provider key. Tool and assistant
 messages are eligible by default. Pass `compress_user_messages=True` to include
 user messages.
-[FastAPI example](https://docs.headroomlabs.ai/docs/fastapi) ·
-[API reference](https://docs.headroomlabs.ai/docs/api-reference).
+[FastAPI example](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/fastapi.mdx) ·
+[API reference](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/api-reference.mdx).
 TypeScript apps can build and install the [local SDK](sdk/typescript/README.md).
 The SDK sends messages to the proxy for compression.
 
@@ -69,7 +69,7 @@ preflight wrap claude
 ```
 
 Zero code changes. [Agent compatibility](#agent-compatibility) ·
-[Proxy](https://docs.headroomlabs.ai/docs/proxy)
+[Proxy](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/proxy.mdx)
 
 For the local OpenCode and OpenClaw plugins, build the TypeScript SDK first.
 From the checkout, run `npm --prefix sdk/typescript ci` and
@@ -115,8 +115,8 @@ For OpenClaw, run `preflight wrap openclaw --plugin-path ./plugins/openclaw`.
 - **CacheAligner** flags volatile content that would bust a provider KV-cache prefix. It never rewrites prompts.
 - **CCR** stores originals locally so the model can call `preflight_retrieve` when it needs the full text.
 
-→ [Architecture](https://docs.headroomlabs.ai/docs/architecture) ·
-[CCR](https://docs.headroomlabs.ai/docs/ccr) ·
+→ [Architecture](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/architecture.mdx) ·
+[CCR](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/ccr.mdx) ·
 [Kompress-v2-base model card](https://huggingface.co/chopratejas/kompress-v2-base)
 
 ## Get started (60 seconds)
@@ -168,7 +168,7 @@ listening for a while after the agent quits.
 For a proxy that survives reboots, use the turnkey `preflight deploy` command.
 Use `preflight install apply` when you need to choose a specific persistent
 service, scheduled task, Docker runtime, scope, or provider target; see the
-[persistent installs guide](https://docs.headroomlabs.ai/docs/persistent-installs).
+[persistent installs guide](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/persistent-installs.mdx).
 
 The Python distribution provides the `preflight` CLI. The TypeScript SDK provides
 the `preflight-context` import for JavaScript and TypeScript applications.
@@ -209,7 +209,7 @@ search result, 1.4 ms at 100K tokens — so it does not show up in agent latency
 
 At N=100 a delta of ±0.03 falls inside the confidence interval, so TruthfulQA
 shows no detectable difference rather than an improvement.
-[Methodology →](https://docs.headroomlabs.ai/docs/benchmarks)
+[Methodology →](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/benchmarks.mdx)
 
 ## Output token reduction
 
@@ -267,7 +267,7 @@ For a measured number instead, hold out 10% of conversations as an unshaped
 control: `export PREFLIGHT_OUTPUT_HOLDOUT=0.1`. The dashboard's **Output Tokens
 Saved** card then reads `measured` rather than `estimated`, with the band.
 
-→ [Output token reduction](https://docs.headroomlabs.ai/docs/savings)
+→ [Output token reduction](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/savings.mdx)
 
 ## Agent compatibility
 
@@ -293,12 +293,12 @@ Saved** card then reads `measured` rather than `estimated`, with the band.
 | Kimi CLI | ✅ | OAuth bearer forwarded — log in once |
 | ZCode | ✅ | starts the proxy and prints base URLs for ZCode settings |
 
-[^third-party-upstream]: `preflight wrap` routes OpenAI-compatible traffic to the default upstream (`https://api.openai.com/v1`). For a third-party OpenAI-compatible provider (DeepSeek, Together, OpenRouter, a self-hosted gateway), pass `--openai-api-url https://api.deepseek.com/v1` — or set `OPENAI_TARGET_API_URL` before wrapping — otherwise your provider key is sent to OpenAI and rejected with `401 Incorrect API key provided`. See [OpenCode + DeepSeek](https://docs.headroomlabs.ai/docs/opencode-deepseek).
+[^third-party-upstream]: `preflight wrap` routes OpenAI-compatible traffic to the default upstream (`https://api.openai.com/v1`). For a third-party OpenAI-compatible provider (DeepSeek, Together, OpenRouter, a self-hosted gateway), pass `--openai-api-url https://api.deepseek.com/v1` — or set `OPENAI_TARGET_API_URL` before wrapping — otherwise your provider key is sent to OpenAI and rejected with `401 Incorrect API key provided`. See [OpenCode + DeepSeek](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/opencode-deepseek.mdx).
 
 Any OpenAI-compatible client works through `preflight proxy`. MCP-native clients:
 `preflight mcp install`. Undo durable wrapping with `preflight unwrap <tool>`
 (`claude`, `copilot`, `codex`, `grok`, `kimi`, `omp`, `opencode`, `openclaw`,
-`zcode`). Registry authors should use the canonical [`server.json`](https://github.com/headroomlabs-ai/headroom/blob/main/server.json)
+`zcode`). Registry authors should use the canonical [`server.json`](https://github.com/harisssikram/PreFlight/blob/main/server.json)
 rather than reconstructing the `preflight mcp serve` contract from prose.
 
 For Anthropic `/v1/messages`, `--mode cache` skips automatic `--memory` context injection so the provider prefix remains stable. OpenAI chat/responses and Gemini append memory to the live-zone tail. Use `--mode token` when you need automatic memory context on the Anthropic path.
@@ -359,7 +359,7 @@ preflight wrap vscode
 
 Keep the command running and use Copilot normally. The short-lived upstream
 Copilot token is held only in the proxy process.
-[Full guide →](https://docs.headroomlabs.ai/docs/vscode-copilot)
+[Full guide →](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/vscode-copilot.mdx)
 
 </details>
 
@@ -392,7 +392,7 @@ writing files.
 Claude Code and Anthropic own 1M model support and account eligibility. Local
 tests prove persisted settings and restoration, not a live entitled VS Code
 session or the resulting context window.
-[Full guide →](https://docs.headroomlabs.ai/docs/vscode-claude-code)
+[Full guide →](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/vscode-claude-code.mdx)
 
 </details>
 
@@ -413,7 +413,7 @@ stay retrievable through CCR for the configured TTL.
 compress, and blocks under the Kompress `min_input_words` floor come back
 byte-identical. If your provider's native compaction already covers your traffic
 and you do not need reversibility or cross-agent memory, you may not need
-Preflight either. [Limitations](https://docs.headroomlabs.ai/docs/limitations)
+Preflight either. [Limitations](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/limitations.mdx)
 has the full list.
 
 <details>
@@ -428,7 +428,7 @@ has the full list.
 | LiteLLM | `litellm.callbacks = [PreflightCallback()]` |
 | LangChain | `PreflightChatModel(your_llm)` |
 | Agno | `PreflightAgnoModel(your_model)` |
-| Strands | [Strands guide](https://docs.headroomlabs.ai/docs/strands) |
+| Strands | [Strands guide](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/strands.mdx) |
 | ASGI apps | `app.add_middleware(CompressionMiddleware)` |
 | Multi-agent | `SharedContext().put / .get` |
 | MCP clients | `preflight mcp install` |
@@ -496,7 +496,7 @@ Granular extras: `[proxy]`, `[mcp]`, `[ml]` (Kompress-v2-base), `[code]`,
 > separately: `pip install ".[langchain]"`, and likewise `[agno]`,
 > `[strands]`, `[anyllm]`, `[bedrock]`.
 
-→ [Installation guide](https://docs.headroomlabs.ai/docs/installation) — Docker
+→ [Installation guide](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/installation.mdx) — Docker
 tags, persistent service, PowerShell, devcontainers.
 
 <details>
@@ -585,7 +585,7 @@ plus certifi's public roots, so a managed machine normally needs no setup.
 Preflight trusts it, and whether a gateway block page is in the way. If the root
 is not in the OS store, export it as PEM and set
 `PREFLIGHT_CA_BUNDLE=/path/to/root.pem` (`NODE_EXTRA_CA_CERTS` also works). Full
-guide and the domain list for IT: [Corporate networks](https://docs.headroomlabs.ai/docs/corporate-networks).
+guide and the domain list for IT: [Corporate networks](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/corporate-networks.mdx).
 
 Two download hosts can still need attention:
 
@@ -594,7 +594,7 @@ Two download hosts can still need attention:
 
 Running with compression disabled (pure gateway) needs neither asset.
 
-**Intel macOS: no prebuilt ONNX Runtime ([#941](https://github.com/headroomlabs-ai/headroom/issues/941)).**
+**Intel macOS: no prebuilt ONNX Runtime (upstream #941).**
 `ort-sys` ships no prebuilt binary for `x86_64-apple-darwin`, so a source build
 fails by default even outside a corporate proxy. Point it at a system runtime:
 
@@ -648,7 +648,7 @@ The Rust core's downloads use rustls with Mozilla's roots and are unaffected by
 `preflight learn` mines failed sessions and writes corrections to
 `CLAUDE.local.md` (default, gitignored; use `--target CLAUDE.md` for the shared
 team file), `AGENTS.md` or `GEMINI.md`.
-→ [Failure learning](https://docs.headroomlabs.ai/docs/failure-learning)
+→ [Failure learning](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/failure-learning.mdx)
 
 ## Telemetry
 
@@ -662,13 +662,13 @@ To send beacon data to a collector you operate, set `PREFLIGHT_BEACON=on` and
 
 | Start here | Go deeper |
 |---|---|
-| [Quickstart](https://docs.headroomlabs.ai/docs/quickstart) | [Architecture](https://docs.headroomlabs.ai/docs/architecture) |
-| [Proxy](https://docs.headroomlabs.ai/docs/proxy) | [How compression works](https://docs.headroomlabs.ai/docs/how-compression-works) |
-| [MCP tools](https://docs.headroomlabs.ai/docs/mcp) | [CCR — reversible compression](https://docs.headroomlabs.ai/docs/ccr) |
-| [Memory](https://docs.headroomlabs.ai/docs/memory) | [Cache optimization](https://docs.headroomlabs.ai/docs/cache-optimization) |
-| [Failure learning](https://docs.headroomlabs.ai/docs/failure-learning) | [Benchmarks](https://docs.headroomlabs.ai/docs/benchmarks) |
-| [Configuration](https://docs.headroomlabs.ai/docs/configuration) | [Limitations](https://docs.headroomlabs.ai/docs/limitations) |
-| [Persistent installs](https://docs.headroomlabs.ai/docs/persistent-installs) | [Savings analytics](https://docs.headroomlabs.ai/docs/savings) |
+| [Quickstart](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/quickstart.mdx) | [Architecture](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/architecture.mdx) |
+| [Proxy](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/proxy.mdx) | [How compression works](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/how-compression-works.mdx) |
+| [MCP tools](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/mcp.mdx) | [CCR — reversible compression](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/ccr.mdx) |
+| [Memory](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/memory.mdx) | [Cache optimization](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/cache-optimization.mdx) |
+| [Failure learning](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/failure-learning.mdx) | [Benchmarks](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/benchmarks.mdx) |
+| [Configuration](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/configuration.mdx) | [Limitations](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/limitations.mdx) |
+| [Persistent installs](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/persistent-installs.mdx) | [Savings analytics](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/savings.mdx) |
 
 ## Compared to
 
@@ -696,7 +696,7 @@ uv sync --extra dev && uv run pytest
 ```
 
 Devcontainers in `.devcontainer/` (default, plus `memory-stack` with Qdrant and
-Neo4j). See [CONTRIBUTING.md](https://github.com/headroomlabs-ai/headroom/blob/main/CONTRIBUTING.md).
+Neo4j). See [CONTRIBUTING.md](https://github.com/harisssikram/PreFlight/blob/main/docs/CONTRIBUTING.md).
 
 ## Community
 
@@ -706,4 +706,4 @@ Neo4j). See [CONTRIBUTING.md](https://github.com/headroomlabs-ai/headroom/blob/m
 
 ## License
 
-Apache 2.0 — see [LICENSE](https://github.com/headroomlabs-ai/headroom/blob/main/LICENSE).
+Apache 2.0 — see [LICENSE](https://github.com/harisssikram/PreFlight/blob/main/LICENSE).

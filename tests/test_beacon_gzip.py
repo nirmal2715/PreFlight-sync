@@ -206,6 +206,9 @@ def test_a_413_must_not_trigger_the_uncompressed_retry(monkeypatch):
     would permanently switch off the compression that was the only thing
     keeping the request under the cap. Only "I cannot read this encoding"
     (400/415) may fall back."""
+    # Uploads are opt-in and have no default endpoint, so turn both on.
+    monkeypatch.setenv("PREFLIGHT_BEACON", "on")
+    monkeypatch.setenv("PREFLIGHT_TELEMETRY_ENDPOINT", "http://127.0.0.1:1/v1/logs")
     monkeypatch.setenv("PREFLIGHT_BEACON_GZIP", "1")
     monkeypatch.setattr(S, "_gzip_supported", True)
     attempted: list[bool] = []

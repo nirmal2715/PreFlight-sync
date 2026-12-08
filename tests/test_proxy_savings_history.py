@@ -1620,9 +1620,9 @@ def test_dashboard_includes_history_toggle_and_endpoint(tmp_path, monkeypatch):
         assert "Historical" in html
         assert "this.fetchJson('/stats-history')" in html
         assert "Export CSV" in html
-        assert "Weekly Savings" in html
-        assert "Monthly Savings" in html
-        assert "Per-Model Breakdown" in html
+        assert "Weekly savings" in html
+        assert "Monthly savings" in html
+        assert "Savings by model" in html
         assert "historyChartModeOptions" in html
         assert "Expected cost (without Preflight)" in html
         assert "toggleHistoryModel" in html

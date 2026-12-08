@@ -1,6 +1,5 @@
 {
   "issue": 3054,
-  "url": "https://github.com/headroomlabs-ai/headroom/issues/3054",
   "old_serena_args": [
     "--from",
     "git+https://github.com/oraios/serena",

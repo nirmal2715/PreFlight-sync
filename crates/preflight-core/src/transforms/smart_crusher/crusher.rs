@@ -1568,7 +1568,7 @@ mod tests {
         serde_json::from_str(&raw).expect("stored payload is a JSON array")
     }
 
-    // Regression tests for headroomlabs-ai/headroom#3650: scalar
+    // Regression tests for upstream #3650: scalar
     // (string/number/mixed) array crushers dropped items silently. They
     // must now emit a visible, retrievable CCR sentinel.
 
@@ -3371,7 +3371,7 @@ mod tests {
         assert_eq!(parsed, doc, "lossless_only output must decode to the input");
     }
 
-    // Regression tests for headroomlabs-ai/headroom#4683:
+    // Regression tests for upstream #4683:
     // `factor_out_constants` dropped every dict row of a mixed array,
     // and the `_constant_fields` sentinel was counted as a kept row.
 

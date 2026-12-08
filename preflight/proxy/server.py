@@ -1749,11 +1749,17 @@ class PreflightProxy(
 
         # Usage Reporter (licence validation + phone-home for managed deployments).
         # Explicit opt-in only: a licence being present must not start outbound
-        # reporting on its own (PREFLIGHT_USAGE_REPORTING=1 is required).
+        # reporting on its own (PREFLIGHT_USAGE_REPORTING=1 is required), and
+        # there is no built-in licence host: license_cloud_url must be set.
         # Suppressed entirely in offline mode — the air-gap switch must stop all
         # egress, including licence phone-home, even when opted in.
         self.usage_reporter: UsageReporter | None = None
-        if config.license_key and config.usage_reporting and not (config.offline or is_offline()):
+        if (
+            config.license_key
+            and config.usage_reporting
+            and config.license_cloud_url
+            and not (config.offline or is_offline())
+        ):
             from preflight.telemetry.reporter import UsageReporter
 
             self.usage_reporter = UsageReporter(

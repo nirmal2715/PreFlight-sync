@@ -124,7 +124,7 @@ def test_inject_memories_handles_empty_and_inserts_context() -> None:
 def test_inject_memories_keeps_multimodal_content_parts() -> None:
     """List (multimodal) user content keeps its parts; the context is a new text part.
 
-    See https://github.com/headroomlabs-ai/headroom/issues/4362 (item 10).
+    See upstream issue #4362 (item 10).
     """
     client, _response = make_client()
     fake_memory = FakeMemory()

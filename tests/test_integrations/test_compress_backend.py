@@ -45,7 +45,7 @@ def test_cloud_success_returns_the_service_result(backend) -> None:
     assert result == payload
     (request,) = seen
     assert str(request.url) == "https://cloud.test/v1/saas/compress"
-    assert request.headers["X-Headroom-Key"] == "hdr_test"
+    assert request.headers["X-Preflight-Key"] == "hdr_test"
     assert json.loads(request.content) == {
         "messages": _MESSAGES,
         "model": "gpt-4o",
@@ -168,7 +168,7 @@ def test_cloud_error_logs_no_echoed_content_at_any_level(
     formatted = [logging.Formatter().format(r) for r in handler.records]
     warnings = [r.getMessage() for r in handler.records if r.levelno == logging.WARNING]
     assert warnings == [
-        f"Headroom Cloud API error: HTTP 503 from {shown_url}; request sent uncompressed"
+        f"Preflight Cloud API error: HTTP 503 from {shown_url}; request sent uncompressed"
     ]
     if level == logging.DEBUG:
         assert any("content-type=text/plain," in line for line in formatted)

@@ -36,7 +36,7 @@ def test_build_manifest_for_persistent_docker_sets_expected_defaults() -> None:
         proxy_mode="token",
         memory_enabled=True,
         telemetry_enabled=False,
-        image="ghcr.io/headroomlabs-ai/headroom:latest",
+        image="ghcr.io/harisssikram/preflight:latest",
     )
 
     assert manifest.supervisor_kind == "none"
@@ -85,7 +85,7 @@ def test_install_writes_telemetry_only_when_chosen(telemetry, no_telemetry, env,
         memory=False,
         telemetry=telemetry,
         no_telemetry=no_telemetry,
-        image="ghcr.io/headroomlabs-ai/headroom:latest",
+        image="ghcr.io/harisssikram/preflight:latest",
         no_http2=False,
     )
 
@@ -109,7 +109,7 @@ def test_build_manifest_docker_runtime_never_installs_native_supervisor() -> Non
         proxy_mode="token",
         memory_enabled=False,
         telemetry_enabled=False,
-        image="ghcr.io/headroomlabs-ai/headroom:latest",
+        image="ghcr.io/harisssikram/preflight:latest",
     )
 
     assert manifest.supervisor_kind == "none"
@@ -136,7 +136,7 @@ def test_build_manifest_python_runtime_keeps_explicit_memory_db_path() -> None:
         proxy_mode="token",
         memory_enabled=True,
         telemetry_enabled=False,
-        image="ghcr.io/headroomlabs-ai/headroom:latest",
+        image="ghcr.io/harisssikram/preflight:latest",
     )
 
     # On the host the resolved path is correct, so it is still passed explicitly.
@@ -161,7 +161,7 @@ def test_build_manifest_falls_back_from_windows_service_to_task(monkeypatch) -> 
         proxy_mode="token",
         memory_enabled=False,
         telemetry_enabled=False,
-        image="ghcr.io/headroomlabs-ai/headroom:latest",
+        image="ghcr.io/harisssikram/preflight:latest",
     )
 
     assert manifest.preset == InstallPreset.PERSISTENT_TASK.value
@@ -185,7 +185,7 @@ def test_build_manifest_uses_provider_slice_env_builders_for_all_supported_targe
         proxy_mode="token",
         memory_enabled=False,
         telemetry_enabled=True,
-        image="ghcr.io/headroomlabs-ai/headroom:latest",
+        image="ghcr.io/harisssikram/preflight:latest",
     )
 
     # telemetry_enabled=True must write the explicit opt-in value + flag.
@@ -244,7 +244,7 @@ def test_build_manifest_omits_no_http2_by_default() -> None:
         proxy_mode="token",
         memory_enabled=False,
         telemetry_enabled=True,
-        image="ghcr.io/headroomlabs-ai/headroom:latest",
+        image="ghcr.io/harisssikram/preflight:latest",
     )
 
     assert "--no-http2" not in manifest.proxy_args
@@ -265,7 +265,7 @@ def test_build_manifest_persists_no_http2_override() -> None:
         proxy_mode="token",
         memory_enabled=False,
         telemetry_enabled=True,
-        image="ghcr.io/headroomlabs-ai/headroom:latest",
+        image="ghcr.io/harisssikram/preflight:latest",
         no_http2=True,
     )
 
@@ -326,7 +326,7 @@ def _base_manifest_kwargs(**overrides):
         "proxy_mode": "token",
         "memory_enabled": False,
         "telemetry_enabled": False,
-        "image": "ghcr.io/headroomlabs-ai/headroom:latest",
+        "image": "ghcr.io/harisssikram/preflight:latest",
     }
     kwargs.update(overrides)
     return kwargs

@@ -1,7 +1,7 @@
 # preflight-oauth2
 
 Generic **OAuth2 client-credentials** upstream-auth extension for the
-[Preflight](https://github.com/headroomlabs-ai/headroom) proxy.
+[Preflight](https://github.com/harisssikram/PreFlight) proxy.
 
 When Preflight routes to an OpenAI-compatible backend that is protected by an
 OAuth2 client-credentials flow (enterprise AI gateways, Azure AD / Entra, Okta,

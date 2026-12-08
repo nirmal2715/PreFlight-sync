@@ -1416,7 +1416,7 @@ def test_apply_copilot_api_auth_passes_through_github_oauth_bearer(
     """A caller-supplied GitHub OAuth (gho_/ghs_/ghp_/github_pat_) bearer
     token must be forwarded unchanged, not replaced.
 
-    Regression test for headroomlabs-ai/headroom#1813: this function used
+    Regression test for upstream #1813: this function used
     to treat any gho_-prefixed token as "not a suitable Copilot API
     token" and silently replace it with Preflight's own independently
     fetched/exchanged credential. That broke both:
@@ -1494,7 +1494,7 @@ def test_is_forwardable_copilot_bearer_token_matches_expected_prefixes() -> None
     short-lived Copilot API tokens (tid_) AND GitHub OAuth tokens
     (gho_/ghs_/ghp_/github_pat_) as forwardable -- see
     _is_forwardable_copilot_bearer_token()'s docstring and
-    headroomlabs-ai/headroom#1813 for why GitHub OAuth tokens must be
+    upstream #1813 for why GitHub OAuth tokens must be
     forwardable for chat-completion/inference requests.
     """
     assert copilot_auth._is_forwardable_copilot_bearer_token("tid_session_token") is True

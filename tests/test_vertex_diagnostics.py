@@ -176,7 +176,7 @@ class TestPublicBackendErrorMessage:
     def test_missing_sdk_hint(self):
         raw = "vertexai import failed. Got error: No module named 'vertexai' at /opt/venv"
         out = public_backend_error_message(ImportError(raw), raw)
-        assert "preflight-context[proxy,vertex]" in out
+        assert ".[proxy,vertex]" in out
         assert "do NOT need `--backend vertex`" in out
         assert "/opt/venv" not in out
 
@@ -285,7 +285,7 @@ class TestVertexSdkPreflight:
     def test_every_vertex_alias_is_preflighted(self, no_sdk, backend):
         with pytest.raises(BackendUnavailableError) as excinfo:
             self._create(backend)
-        assert "preflight-context[proxy,vertex]" in str(excinfo.value)
+        assert ".[proxy,vertex]" in str(excinfo.value)
 
     def test_other_providers_are_unaffected(self, no_sdk):
         """The preflight must not become a general-purpose backend gate."""
@@ -325,5 +325,5 @@ class TestVertexSdkPreflight:
                 main, ["proxy", "--backend", "vertex", "--workers", "2"]
             )
         assert result.exit_code == 2
-        assert "preflight-context[proxy,vertex]" in result.output
+        assert ".[proxy,vertex]" in result.output
         run_server.assert_not_called()

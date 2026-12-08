@@ -26,7 +26,7 @@
 //!
 //! `--stats=false` removes the routes entirely. Making the local-only
 //! tier reachable from a trusted reverse proxy is tracked upstream in
-//! headroomlabs-ai/headroom#1959, which is defining that policy for
+//! upstream #1959, which is defining that policy for
 //! the Python dashboard first; this surface should adopt whatever
 //! lands there rather than invent a second scheme.
 

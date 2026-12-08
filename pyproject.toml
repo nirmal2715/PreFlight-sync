@@ -431,14 +431,9 @@ preflight = "preflight.cli.main:main"
 preflight-cache-ttl = "preflight.cache.ttl_estimator:main"
 
 [project.urls]
-"Upstream Documentation" = "https://docs.headroomlabs.ai/docs"
-"Upstream Repository" = "https://github.com/headroomlabs-ai/headroom"
-"Upstream Issues" = "https://github.com/headroomlabs-ai/headroom/issues"
-"Upstream Changelog" = "https://github.com/headroomlabs-ai/headroom/blob/main/CHANGELOG.md"
-# llms.txt convention (llmstxt.org) — point AI agents / LLM crawlers
-# at the auto-generated docs index so they can resolve install paths
-# and entry points without a follow-up fetch.
-"Upstream AI / LLM Index" = "https://docs.headroomlabs.ai/llms.txt"
+Documentation = "https://github.com/harisssikram/PreFlight/tree/main/docs/content/docs"
+Repository = "https://github.com/harisssikram/PreFlight"
+Issues = "https://github.com/harisssikram/PreFlight/issues"
 
 # Maturin builds a single wheel containing both the Python source under
 # `preflight/` AND the compiled Rust extension `preflight/_core.so` (cdylib

@@ -37,7 +37,9 @@ from preflight.offline import OfflineEgressBlocked, guard_egress, note_refusal
 
 logger = logging.getLogger("preflight.proxy")
 
-DOCS_URL = "https://docs.headroomlabs.ai/docs/corporate-networks"
+DOCS_URL = (
+    "https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/corporate-networks.mdx"
+)
 
 # Issuer substrings (lower-cased) of common TLS-inspection products. Matching is
 # on the issuer's organization / common name, so a customer-uploaded

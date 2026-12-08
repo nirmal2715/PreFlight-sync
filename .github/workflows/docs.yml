@@ -1,8 +1,9 @@
 name: Validate Docs
 
-# There is ONE documentation site: the Next.js/Fumadocs app in `docs/`, published
-# at https://docs.headroomlabs.ai by Vercel's own Git integration. That URL is
-# what README and `pyproject.toml` (Homepage, Documentation) should point at.
+# There is ONE documentation site: the Next.js/Fumadocs app in `docs/`. Its pages
+# live in `docs/content/docs`, which is what README and `pyproject.toml`
+# (Homepage, Documentation) point at. Hosting it (for example with Vercel's own Git
+# integration) happens outside this workflow.
 #
 # This workflow therefore only *validates* — it deploys nothing. Vercel owns
 # deployment; duplicating it here is what produced a `deploy-vercel` job that

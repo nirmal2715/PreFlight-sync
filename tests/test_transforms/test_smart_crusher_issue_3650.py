@@ -1,4 +1,4 @@
-"""Regression tests for headroomlabs-ai/headroom#3650.
+"""Regression tests for upstream #3650.
 
 Scalar (string/number/mixed) arrays used to drop items silently: the
 crusher returned only the retained items with no marker, so e.g. 120

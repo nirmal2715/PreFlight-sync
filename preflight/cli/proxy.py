@@ -453,7 +453,6 @@ def dashboard(port: int | None, no_open: bool) -> None:
             "token_savings",
             "cost_savings",
             "token_preflight",
-            "token_headroom",
         ],
         case_sensitive=False,
     ),

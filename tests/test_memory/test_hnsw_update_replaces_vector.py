@@ -4,7 +4,7 @@
 same id after its content (and so its embedding) changed. The HNSW adapter only
 cached the new embedding; the graph kept the old vector, so search still found
 the memory by its OLD content and not by the new one.
-See https://github.com/headroomlabs-ai/headroom/issues/4362 (item 5).
+See upstream issue #4362 (item 5).
 """
 
 from __future__ import annotations

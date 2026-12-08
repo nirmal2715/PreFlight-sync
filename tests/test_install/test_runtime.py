@@ -91,7 +91,7 @@ def test_build_runtime_command_for_docker_includes_deployment_env(
         port=8787,
         host="127.0.0.1",
         backend="anthropic",
-        image="ghcr.io/headroomlabs-ai/headroom:latest",
+        image="ghcr.io/harisssikram/preflight:latest",
         base_env={"PREFLIGHT_PORT": "8787"},
         proxy_args=["--host", "127.0.0.1", "--port", "8787"],
     )
@@ -103,7 +103,7 @@ def test_build_runtime_command_for_docker_includes_deployment_env(
     assert "PREFLIGHT_DEPLOYMENT_PROFILE=default" in joined
     assert "PREFLIGHT_DEPLOYMENT_PRESET=persistent-docker" in joined
     assert "127.0.0.1:8787:8787" in joined
-    assert "ghcr.io/headroomlabs-ai/headroom:latest" in command
+    assert "ghcr.io/harisssikram/preflight:latest" in command
     # The container binds 0.0.0.0 behind a loopback-only publication; the
     # proxy refuses that bind without a token unless acknowledged, and this
     # launcher is the canonical case for the acknowledgement.
@@ -140,7 +140,7 @@ def test_build_runtime_command_keeps_hf_cache_on_the_writable_mount(
         port=8787,
         host="127.0.0.1",
         backend="anthropic",
-        image="ghcr.io/headroomlabs-ai/headroom:latest",
+        image="ghcr.io/harisssikram/preflight:latest",
         base_env={"PREFLIGHT_PORT": "8787"},
         proxy_args=["--host", "127.0.0.1", "--port", "8787"],
     )
@@ -182,7 +182,7 @@ def test_build_runtime_command_lets_the_host_dashboard_read_its_data(
         port=8787,
         host="127.0.0.1",
         backend="anthropic",
-        image="ghcr.io/headroomlabs-ai/headroom:latest",
+        image="ghcr.io/harisssikram/preflight:latest",
         base_env={"PREFLIGHT_PORT": "8787"},
         proxy_args=["--host", "127.0.0.1", "--port", "8787"],
     )
@@ -223,7 +223,7 @@ def test_build_runtime_command_preserves_non_ascii_ambient_token(
         port=8787,
         host="127.0.0.1",
         backend="anthropic",
-        image="ghcr.io/headroomlabs-ai/headroom:latest",
+        image="ghcr.io/harisssikram/preflight:latest",
         base_env={"PREFLIGHT_PORT": "8787"},
         proxy_args=["--host", "127.0.0.1", "--port", "8787"],
     )
@@ -273,7 +273,7 @@ def test_build_runtime_command_for_docker_includes_gpu_passthrough(
         port=8787,
         host="127.0.0.1",
         backend="anthropic",
-        image="ghcr.io/headroomlabs-ai/headroom:latest",
+        image="ghcr.io/harisssikram/preflight:latest",
         base_env={"PREFLIGHT_PORT": "8787", "PREFLIGHT_DOCKER_GPUS": "all"},
         proxy_args=["--host", "127.0.0.1", "--port", "8787"],
     )
@@ -309,7 +309,7 @@ def test_build_runtime_command_docker_manifest_env_beats_host_passthrough(
         port=8787,
         host="127.0.0.1",
         backend="anthropic",
-        image="ghcr.io/headroomlabs-ai/headroom:latest",
+        image="ghcr.io/harisssikram/preflight:latest",
         base_env={"PREFLIGHT_PORT": "8787", "PREFLIGHT_BACKEND": "anthropic"},
         proxy_args=["--host", "127.0.0.1", "--port", "8787"],
     )
@@ -341,7 +341,7 @@ def test_build_runtime_command_for_docker_matches_wrapper_parity(
         port=8787,
         host="127.0.0.1",
         backend="anthropic",
-        image="ghcr.io/headroomlabs-ai/headroom:latest",
+        image="ghcr.io/harisssikram/preflight:latest",
         base_env={"PREFLIGHT_PORT": "8787"},
         proxy_args=["--host", "127.0.0.1", "--port", "8787"],
     )
@@ -378,7 +378,7 @@ def test_build_runtime_command_for_docker_does_not_duplicate_entrypoint(
         port=8787,
         host="127.0.0.1",
         backend="anthropic",
-        image="ghcr.io/headroomlabs-ai/headroom:latest",
+        image="ghcr.io/harisssikram/preflight:latest",
         base_env={"PREFLIGHT_PORT": "8787"},
         proxy_args=["--host", "127.0.0.1", "--port", "8787", "--backend", "anthropic"],
     )
@@ -491,7 +491,7 @@ def test_build_runtime_command_python_and_docker_user(monkeypatch, tmp_path: Pat
         port=8787,
         host="127.0.0.1",
         backend="anthropic",
-        image="ghcr.io/headroomlabs-ai/headroom:latest",
+        image="ghcr.io/harisssikram/preflight:latest",
         base_env={"PREFLIGHT_PORT": "8787"},
         proxy_args=["--host", "127.0.0.1", "--port", "8787"],
     )
@@ -503,7 +503,7 @@ def test_build_runtime_command_python_and_docker_user(monkeypatch, tmp_path: Pat
 
 @pytest.mark.parametrize("platform", ["linux", "darwin", "win32"])
 @pytest.mark.parametrize("uid,gid", [(1000, 1001), (1007, 1013)])
-@pytest.mark.parametrize("image", ["ghcr.io/headroomlabs-ai/headroom:latest", "custom:nonroot"])
+@pytest.mark.parametrize("image", ["ghcr.io/harisssikram/preflight:latest", "custom:nonroot"])
 def test_build_runtime_command_podman_preserves_host_identity(
     monkeypatch, tmp_path: Path, uid: int, gid: int, image: str, platform: str
 ) -> None:
@@ -1444,6 +1444,8 @@ def test_start_stop_wait_and_runtime_status_branches(monkeypatch, tmp_path: Path
     )
     start_persistent_docker(manifest)
     assert calls == [
+        # The default local image is checked before anything is removed.
+        ["docker", "image", "inspect", "preflight:local"],
         ["docker", "rm", "-f", "preflight-default"],
         [
             "docker",

@@ -509,7 +509,7 @@ class ProxyConfig:
     # also true (PREFLIGHT_USAGE_REPORTING=1); a licence alone sends nothing.
     license_key: str | None = None
     usage_reporting: bool = False
-    license_cloud_url: str = "https://app.headroomlabs.ai"
+    license_cloud_url: str | None = None
     license_report_interval: int = 300
 
     # Compression Hooks

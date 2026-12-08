@@ -4,13 +4,13 @@
 
 | Version | Supported          |
 | ------- | ------------------ |
-| Latest release on PyPI | :white_check_mark: |
+| Latest release | :white_check_mark: |
 | Any earlier release | :x:              |
 
 Preflight releases frequently and only the most recent release is supported. Security
 fixes ship in a new release rather than being backported to earlier ones, so upgrading is
 the remediation path. Check what you are running with `preflight --version`, and compare it
-against [the current release](https://pypi.org/project/headroom-ai/).
+against [the current release](https://github.com/harisssikram/PreFlight/releases).
 
 ## Reporting a Vulnerability
 
@@ -20,7 +20,8 @@ We take security vulnerabilities seriously. If you discover a security issue, pl
 
 **Please DO NOT open a public GitHub issue for security vulnerabilities.**
 
-Instead, please email us at: **security@headroomlabs.ai**
+Instead, report it privately through GitHub's
+[private vulnerability reporting](https://github.com/harisssikram/PreFlight/security/advisories/new).
 
 Include the following information:
 - Type of vulnerability (e.g., injection, data exposure, authentication bypass)
@@ -51,7 +52,7 @@ When using Preflight:
    request content. Treat it as sensitive — especially on shared or multi-user hosts.
    Note that it is not the only location: with memory enabled, extracted memories default
    to a project-local `.preflight/` directory beside the code you ran the agent in. See
-   [Security Model](https://headroom-docs.vercel.app/docs/security-model) for exactly what
+   [Security Model](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/security-model.mdx) for exactly what
    is written where.
 
 ### Scope
@@ -70,7 +71,7 @@ The following are out of scope:
 
 Preflight is a local proxy that sits between your agents and your LLM providers, so
 it necessarily handles both your traffic and your credentials. The
-[Security Model](https://headroom-docs.vercel.app/docs/security-model) documents this in
+[Security Model](https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/security-model.mdx) documents this in
 full — what is written to disk, with what permissions and retention, what leaves the
 host, and what the local admin surface does and does not allow. The summary:
 

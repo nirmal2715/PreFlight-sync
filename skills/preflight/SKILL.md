@@ -17,7 +17,7 @@ and the base package needs no torch and no model download.
 ## Python (in-process, no network)
 
 ```bash
-pip install preflight-context          # add to requirements.txt / pyproject
+pip install .          # add to requirements.txt / pyproject
 ```
 
 ```python
@@ -49,14 +49,14 @@ uncompressed.
 
 `npm install preflight-context` gives `compress()` and `withPreflight()` wrappers for
 the OpenAI, Anthropic, Gemini and Vercel AI SDK clients, but compression runs in
-the Python proxy: start it first with `pip install "preflight-context[proxy]"` and
+the Python proxy: start it first with `pip install ".[proxy]"` and
 `preflight proxy --port 8787`. If a Python sidecar is not acceptable, say so and
 stop.
 
 ## Coding agents
 
 To cut tokens for Claude Code, Codex, Cursor or Copilot themselves (not an
-app): `uv tool install --python 3.13 "preflight-context[all]"` then
+app): `uv tool install --python 3.13 ".[all]"` then
 `preflight wrap claude`.
 
 ## Do not
@@ -66,5 +66,5 @@ app): `uv tool install --python 3.13 "preflight-context[all]"` then
   calls a provider; it is for apps that serve `/v1/chat/completions`-style routes.
 - Do not install `[all]` or `[ml]` unless asked; the base package is enough.
 
-Docs index: https://docs.headroomlabs.ai/llms.txt · FastAPI example:
-https://docs.headroomlabs.ai/docs/fastapi · Repo: https://github.com/headroomlabs-ai/headroom
+Docs index: https://github.com/harisssikram/PreFlight/tree/main/docs/content/docs · FastAPI example:
+https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/fastapi.mdx · Repo: https://github.com/harisssikram/PreFlight

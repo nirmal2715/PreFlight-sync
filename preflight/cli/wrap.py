@@ -7700,7 +7700,7 @@ def vscode_claude(
             else:
                 click.echo("  Authentication and the selected Claude model are preserved.")
             click.echo("  Undo later with: preflight unwrap vscode-claude")
-            click.echo("  Guide: https://docs.headroomlabs.ai/docs/vscode-claude-code")
+            click.echo("  Guide: https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/vscode-claude-code.mdx")
             return
         click.echo(f"  Add these values under 'env' in {target_settings}:")
         click.echo(f'  "ANTHROPIC_BASE_URL": "{proxy_url}",')

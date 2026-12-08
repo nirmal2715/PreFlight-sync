@@ -173,8 +173,8 @@ flowchart TD
 ## Docs Validate + Deploy Flow
 
 `.github/workflows/docs.yml` ("Validate Docs") only validates -- it has no
-deploy step. Deployment of the Next.js/Fumadocs site at
-`docs.headroomlabs.ai` is owned entirely by Vercel's own Git integration,
+deploy step. Deployment of the Next.js/Fumadocs site, if you host one, is
+owned by your hosting provider's Git integration (such as Vercel's),
 outside GitHub Actions (`.github/workflows/docs.yml:1-9`).
 
 ```mermaid

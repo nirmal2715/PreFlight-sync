@@ -12,7 +12,7 @@ This page documents those consequences: what is written to disk, with what permi
 and retention, what leaves the host, and what the local control surfaces do and do not
 allow. It is intended to be sufficient for a security review without reading the source.
 
-For reporting a vulnerability, see [SECURITY.md](https://github.com/headroomlabs-ai/headroom/blob/main/SECURITY.md).
+For reporting a vulnerability, see [SECURITY.md](https://github.com/harisssikram/PreFlight/blob/main/SECURITY.md).
 
 ## Trust model in one paragraph
 
@@ -402,7 +402,7 @@ Beyond your configured LLM providers, Preflight may contact:
 | Configured `PREFLIGHT_TELEMETRY_ENDPOINT` | Session metrics | Off. See [Optional session beacon](#optional-session-beacon) | `PREFLIGHT_BEACON=off`, `DO_NOT_TRACK=1`, or `PREFLIGHT_OFFLINE` |
 | `pypi.org` | Version check for update notices | Off. Enable with `PREFLIGHT_UPDATE_CHECK=on` after publication. | `PREFLIGHT_UPDATE_CHECK=off`; also skipped in `--stateless`, in CI, and from source checkouts |
 | `huggingface.co` | Downloads models for the optional ML compression paths | On first use of those features | Pre-provision the model cache, or leave the features disabled |
-| `app.headroomlabs.ai` | License validation and usage reporting | Only with a license key configured | Omit the license key |
+| The configured licence service (`license_cloud_url`) | License validation and usage reporting | Only with a license key, `PREFLIGHT_USAGE_REPORTING=1` and a licence service URL configured | Omit the license key |
 | `api.anthropic.com` | Subscription usage poll (`/api/oauth/usage`) for the quota panel; sends your Claude OAuth token as a bearer credential | On, but it only polls when a token is found (`CLAUDE_CODE_OAUTH_TOKEN` or the Claude credentials file); every 300 s | `PREFLIGHT_NO_SUBSCRIPTION_TRACKING=1` or `PREFLIGHT_OFFLINE` |
 | `api.github.com` | GitHub Copilot quota poll (`/copilot_internal/user`); sends a GitHub token as a bearer credential | On, but it only polls when one of `GITHUB_COPILOT_GITHUB_TOKEN`, `GITHUB_TOKEN`, `COPILOT_GITHUB_TOKEN` or `GITHUB_COPILOT_API_TOKEN` is set; every 60 s | No dedicated switch found. Unset those variables, or use `PREFLIGHT_OFFLINE` |
 | `mobile.events.data.microsoft.com` | ONNX Runtime's own usage telemetry to Microsoft (ORT 1.31+ on Linux and macOS): hashed device id, model file and graph names, model hashes, execution providers, hardware ids | **Off**: importing `preflight` sets `ORT_DISABLE_TELEMETRY=1` unless it is already set | Leave `ORT_DISABLE_TELEMETRY` unset or `1`; setting it to `0` turns ORT's telemetry back on |
@@ -510,6 +510,6 @@ injects configuration into agent config files, may edit `CLAUDE.md` / `AGENTS.md
 can install MCP servers. `preflight unwrap` reverses the wrapping.
 
 A full teardown currently spans several commands and is tracked in
-[#748](https://github.com/headroomlabs-ai/headroom/issues/748), which also proposes a
+upstream #748, which also proposes a
 consolidated `preflight uninstall`. Until that lands, treat wrapping as a change to
 inventory on managed machines.

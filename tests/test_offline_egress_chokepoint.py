@@ -2095,7 +2095,7 @@ class TestInstallDownloadsOffline:
 
         with pytest.raises(OfflineEgressBlocked) as excinfo:
             binaries._download(
-                "https://github.com/headroomlabs-ai/headroom/releases/download/v1/x",
+                "https://github.com/harisssikram/PreFlight/releases/download/v1/x",
                 tmp_path / "x",
                 progress=False,
             )
@@ -2381,20 +2381,22 @@ class TestPreflightCloudCompressionOffline:
 
         from preflight.integrations.asgi import CompressionMiddleware
 
-        middleware = CompressionMiddleware(app=None, api_key="hdr_test")
+        middleware = CompressionMiddleware(
+            app=None, api_key="hdr_test", api_url="https://cloud.example.com"
+        )
         with pytest.raises(OfflineEgressBlocked) as excinfo:
             asyncio.run(middleware._cloud_compress([{"role": "user", "content": "x"}], "m"))
-        assert _refused_hostname(excinfo.value) == "api.headroomlabs.ai"
+        assert _refused_hostname(excinfo.value) == "cloud.example.com"
 
     def test_litellm_callback_opens_no_socket(self, offline: None, no_sockets: None) -> None:
         import asyncio
 
         from preflight.integrations.litellm_callback import PreflightCallback
 
-        callback = PreflightCallback(api_key="hdr_test")
+        callback = PreflightCallback(api_key="hdr_test", api_url="https://cloud.example.com")
         with pytest.raises(OfflineEgressBlocked) as excinfo:
             asyncio.run(callback._cloud_compress([{"role": "user", "content": "x"}], "m"))
-        assert _refused_hostname(excinfo.value) == "api.headroomlabs.ai"
+        assert _refused_hostname(excinfo.value) == "cloud.example.com"
 
 
 class TestCloudEmbeddersOffline:
@@ -3362,7 +3364,6 @@ class TestSiteScannerRules:
 # ───────────────── the documented claim vs the actual guarantee ─────────────
 
 _AIR_GAP_DOCS = (
-    "docs/metrics-technical-guide.md",
     "docs/content/docs/proxy.mdx",
     # Not a doc, but the same promise made to the same reader: the startup
     # banner an operator sees when they turn the switch on.

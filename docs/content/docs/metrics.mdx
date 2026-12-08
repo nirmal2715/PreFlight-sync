@@ -386,7 +386,7 @@ Env: `PREFLIGHT_BUDGET_ESTIMATED_BASIS`. `preflight doctor` reports the estimate
 ## Grafana Dashboard
 
 A dashboard template ships in
-[`examples/grafana/preflight-dashboard.json`](https://github.com/headroomlabs-ai/headroom/blob/main/examples/grafana/headroom-dashboard.json).
+[`examples/grafana/preflight-dashboard.json`](https://github.com/harisssikram/PreFlight/blob/main/examples/grafana/preflight-dashboard.json).
 Its metric names match `/metrics`, but every panel query filters on a `pool` label
 (e.g. `preflight_tokens_saved_total{pool=~"..."}`) that no metric in
 `preflight/proxy/prometheus_metrics.py` actually emits, so the panel dropdowns come up

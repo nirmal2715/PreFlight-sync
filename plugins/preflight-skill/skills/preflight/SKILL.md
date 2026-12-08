@@ -66,5 +66,5 @@ app): `uv tool install --python 3.13 ".[all]"` then
   calls a provider; it is for apps that serve `/v1/chat/completions`-style routes.
 - Do not install `[all]` or `[ml]` unless asked; the base package is enough.
 
-Docs index: https://docs.headroomlabs.ai/llms.txt · FastAPI example:
-https://docs.headroomlabs.ai/docs/fastapi · Repo: https://github.com/headroomlabs-ai/headroom
+Docs index: https://github.com/harisssikram/PreFlight/tree/main/docs/content/docs · FastAPI example:
+https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/fastapi.mdx · Repo: https://github.com/harisssikram/PreFlight
