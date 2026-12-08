@@ -14,9 +14,11 @@
       "description": "Preflight startup hooks for Claude Code and GitHub Copilot CLI.",
       "version": "0.45.0",
       "author": {
-        "name": "Headroom Contributors",
-        "url": "https://github.com/headroomlabs-ai/headroom"
+        "name": "Preflight Contributors",
+        "url": "https://github.com/harisssikram/PreFlight"
       },
+      "homepage": "https://github.com/harisssikram/PreFlight",
+      "repository": "https://github.com/harisssikram/PreFlight",
       "keywords": [
         "preflight",
         "hooks",
@@ -30,9 +32,11 @@
       "description": "Skill: add preflight-context compress() to a Python or TypeScript app to cut LLM input tokens (tool outputs, logs, JSON, chat history). No API key.",
       "version": "0.45.0",
       "author": {
-        "name": "Headroom Contributors",
-        "url": "https://github.com/headroomlabs-ai/headroom"
+        "name": "Preflight Contributors",
+        "url": "https://github.com/harisssikram/PreFlight"
       },
+      "homepage": "https://github.com/harisssikram/PreFlight",
+      "repository": "https://github.com/harisssikram/PreFlight",
       "keywords": [
         "preflight",
         "skill",

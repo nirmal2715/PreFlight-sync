@@ -1,0 +1,4024 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "serialNumber": "urn:uuid:b6737e4f-2253-45ac-9d1d-1b6ecc284469",
+  "metadata": {
+    "timestamp": "2026-12-08T06:10:37.870500116Z",
+    "tools": [
+      {
+        "vendor": "Astral Software Inc.",
+        "name": "uv",
+        "version": "0.11.32"
+      }
+    ],
+    "component": {
+      "type": "library",
+      "bom-ref": "preflight-context-1@0.45.0",
+      "name": "preflight-context",
+      "version": "0.45.0",
+      "properties": [
+        {
+          "name": "uv:package:is_project_root",
+          "value": "true"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "accelerate-2@1.15.0",
+      "name": "accelerate",
+      "version": "1.15.0",
+      "purl": "pkg:pypi/accelerate@1.15.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "agno-3@2.6.6",
+      "name": "agno",
+      "version": "2.6.6",
+      "purl": "pkg:pypi/agno@2.6.6"
+    },
+    {
+      "type": "library",
+      "bom-ref": "aiohappyeyeballs-4@2.6.1",
+      "name": "aiohappyeyeballs",
+      "version": "2.6.1",
+      "purl": "pkg:pypi/aiohappyeyeballs@2.6.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "aiohttp-5@3.14.4",
+      "name": "aiohttp",
+      "version": "3.14.4",
+      "purl": "pkg:pypi/aiohttp@3.14.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "aiosignal-6@1.4.0",
+      "name": "aiosignal",
+      "version": "1.4.0",
+      "purl": "pkg:pypi/aiosignal@1.4.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "annotated-doc-7@0.0.4",
+      "name": "annotated-doc",
+      "version": "0.0.4",
+      "purl": "pkg:pypi/annotated-doc@0.0.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "annotated-types-8@0.7.0",
+      "name": "annotated-types",
+      "version": "0.7.0",
+      "purl": "pkg:pypi/annotated-types@0.7.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "anthropic-9@0.76.0",
+      "name": "anthropic",
+      "version": "0.76.0",
+      "purl": "pkg:pypi/anthropic@0.76.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "antlr4-python3-runtime-10@4.9.3",
+      "name": "antlr4-python3-runtime",
+      "version": "4.9.3",
+      "purl": "pkg:pypi/antlr4-python3-runtime@4.9.3",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "(python_full_version >= '3.13' and platform_machine != 'x86_64') or (python_full_version == '3.13.*' and platform_machine == 'x86_64' and sys_platform == 'darwin') or (python_full_version >= '3.13' and sys_platform != 'darwin')"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "any-llm-sdk-11@1.12.1",
+      "name": "any-llm-sdk",
+      "version": "1.12.1",
+      "purl": "pkg:pypi/any-llm-sdk@1.12.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "anyio-12@4.14.2",
+      "name": "anyio",
+      "version": "4.14.2",
+      "purl": "pkg:pypi/anyio@4.14.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "ast-grep-cli-13@0.42.1",
+      "name": "ast-grep-cli",
+      "version": "0.42.1",
+      "purl": "pkg:pypi/ast-grep-cli@0.42.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "async-timeout-14@5.0.1",
+      "name": "async-timeout",
+      "version": "5.0.1",
+      "purl": "pkg:pypi/async-timeout@5.0.1",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "python_full_version < '3.11.3'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "attrs-15@25.4.0",
+      "name": "attrs",
+      "version": "25.4.0",
+      "purl": "pkg:pypi/attrs@25.4.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "autogen-agentchat-16@0.7.5",
+      "name": "autogen-agentchat",
+      "version": "0.7.5",
+      "purl": "pkg:pypi/autogen-agentchat@0.7.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "autogen-core-17@0.7.5",
+      "name": "autogen-core",
+      "version": "0.7.5",
+      "purl": "pkg:pypi/autogen-core@0.7.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "awscrt-18@0.36.0",
+      "name": "awscrt",
+      "version": "0.36.0",
+      "purl": "pkg:pypi/awscrt@0.36.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "babel-19@2.17.0",
+      "name": "babel",
+      "version": "2.17.0",
+      "purl": "pkg:pypi/babel@2.17.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "backoff-20@2.2.1",
+      "name": "backoff",
+      "version": "2.2.1",
+      "purl": "pkg:pypi/backoff@2.2.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "boto3-21@1.43.96",
+      "name": "boto3",
+      "version": "1.43.96",
+      "purl": "pkg:pypi/boto3@1.43.96"
+    },
+    {
+      "type": "library",
+      "bom-ref": "botocore-22@1.43.96",
+      "name": "botocore",
+      "version": "1.43.96",
+      "purl": "pkg:pypi/botocore@1.43.96"
+    },
+    {
+      "type": "library",
+      "bom-ref": "certifi-23@2026.10.19",
+      "name": "certifi",
+      "version": "2026.10.19",
+      "purl": "pkg:pypi/certifi@2026.10.19"
+    },
+    {
+      "type": "library",
+      "bom-ref": "cffi-24@2.0.0",
+      "name": "cffi",
+      "version": "2.0.0",
+      "purl": "pkg:pypi/cffi@2.0.0",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "platform_python_implementation != 'PyPy'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "cfgv-25@3.5.0",
+      "name": "cfgv",
+      "version": "3.5.0",
+      "purl": "pkg:pypi/cfgv@3.5.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "charset-normalizer-26@3.4.4",
+      "name": "charset-normalizer",
+      "version": "3.4.4",
+      "purl": "pkg:pypi/charset-normalizer@3.4.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "click-27@8.5.0",
+      "name": "click",
+      "version": "8.5.0",
+      "purl": "pkg:pypi/click@8.5.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "colorama-28@0.4.6",
+      "name": "colorama",
+      "version": "0.4.6",
+      "purl": "pkg:pypi/colorama@0.4.6",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "sys_platform == 'win32'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "coloredlogs-29@15.0.1",
+      "name": "coloredlogs",
+      "version": "15.0.1",
+      "purl": "pkg:pypi/coloredlogs@15.0.1",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "python_full_version < '3.14' and platform_machine == 'x86_64' and sys_platform == 'darwin'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "colorlog-30@6.10.1",
+      "name": "colorlog",
+      "version": "6.10.1",
+      "purl": "pkg:pypi/colorlog@6.10.1",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "(python_full_version >= '3.13' and platform_machine != 'x86_64') or (python_full_version == '3.13.*' and platform_machine == 'x86_64' and sys_platform == 'darwin') or (python_full_version >= '3.13' and sys_platform != 'darwin')"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "courlan-31@1.3.2",
+      "name": "courlan",
+      "version": "1.3.2",
+      "purl": "pkg:pypi/courlan@1.3.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "coverage-32@7.13.2",
+      "name": "coverage",
+      "version": "7.13.2",
+      "purl": "pkg:pypi/coverage@7.13.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "cryptography-33@50.0.0",
+      "name": "cryptography",
+      "version": "50.0.0",
+      "purl": "pkg:pypi/cryptography@50.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "cuda-bindings-34@13.3.1",
+      "name": "cuda-bindings",
+      "version": "13.3.1",
+      "purl": "pkg:pypi/cuda-bindings@13.3.1",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "python_full_version < '3.15' and sys_platform == 'linux'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "cuda-pathfinder-35@1.5.5",
+      "name": "cuda-pathfinder",
+      "version": "1.5.5",
+      "purl": "pkg:pypi/cuda-pathfinder@1.5.5",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "python_full_version < '3.15' and sys_platform == 'linux'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "cuda-toolkit-36@13.0.3.0",
+      "name": "cuda-toolkit",
+      "version": "13.0.3.0",
+      "purl": "pkg:pypi/cuda-toolkit@13.0.3.0",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "sys_platform == 'linux'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "datasets-37@5.0.1",
+      "name": "datasets",
+      "version": "5.0.1",
+      "purl": "pkg:pypi/datasets@5.0.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "dateparser-38@1.2.2",
+      "name": "dateparser",
+      "version": "1.2.2",
+      "purl": "pkg:pypi/dateparser@1.2.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "dill-39@0.4.0",
+      "name": "dill",
+      "version": "0.4.0",
+      "purl": "pkg:pypi/dill@0.4.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "distlib-40@0.4.4",
+      "name": "distlib",
+      "version": "0.4.4",
+      "purl": "pkg:pypi/distlib@0.4.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "distro-41@1.9.0",
+      "name": "distro",
+      "version": "1.9.0",
+      "purl": "pkg:pypi/distro@1.9.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "docstring-parser-42@0.17.0",
+      "name": "docstring-parser",
+      "version": "0.17.0",
+      "purl": "pkg:pypi/docstring-parser@0.17.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "et-xmlfile-43@2.0.0",
+      "name": "et-xmlfile",
+      "version": "2.0.0",
+      "purl": "pkg:pypi/et-xmlfile@2.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "fakeredis-44@2.40.0",
+      "name": "fakeredis",
+      "version": "2.40.0",
+      "purl": "pkg:pypi/fakeredis@2.40.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "fastapi-45@0.136.3",
+      "name": "fastapi",
+      "version": "0.136.3",
+      "purl": "pkg:pypi/fastapi@0.136.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "fastembed-46@0.8.0",
+      "name": "fastembed",
+      "version": "0.8.0",
+      "purl": "pkg:pypi/fastembed@0.8.0",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "python_full_version < '3.14' or platform_machine != 'x86_64' or sys_platform != 'darwin'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "fastuuid-47@0.14.0",
+      "name": "fastuuid",
+      "version": "0.14.0",
+      "purl": "pkg:pypi/fastuuid@0.14.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "filelock-48@4.3.0",
+      "name": "filelock",
+      "version": "4.3.0",
+      "purl": "pkg:pypi/filelock@4.3.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "flatbuffers-49@25.12.19",
+      "name": "flatbuffers",
+      "version": "25.12.19",
+      "purl": "pkg:pypi/flatbuffers@25.12.19",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "python_full_version < '3.14' or platform_machine != 'x86_64' or sys_platform != 'darwin'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "frozenlist-50@1.8.0",
+      "name": "frozenlist",
+      "version": "1.8.0",
+      "purl": "pkg:pypi/frozenlist@1.8.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "fsspec-51@2026.6.0",
+      "name": "fsspec",
+      "version": "2026.6.0",
+      "purl": "pkg:pypi/fsspec@2026.6.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "gitdb-52@4.0.12",
+      "name": "gitdb",
+      "version": "4.0.12",
+      "purl": "pkg:pypi/gitdb@4.0.12"
+    },
+    {
+      "type": "library",
+      "bom-ref": "gitpython-53@3.2.1",
+      "name": "gitpython",
+      "version": "3.2.1",
+      "purl": "pkg:pypi/gitpython@3.2.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "google-api-core-54@2.25.2",
+      "name": "google-api-core",
+      "version": "2.25.2",
+      "purl": "pkg:pypi/google-api-core@2.25.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "google-auth-55@2.62.0",
+      "name": "google-auth",
+      "version": "2.62.0",
+      "purl": "pkg:pypi/google-auth@2.62.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "google-cloud-aiplatform-56@1.148.1",
+      "name": "google-cloud-aiplatform",
+      "version": "1.148.1",
+      "purl": "pkg:pypi/google-cloud-aiplatform@1.148.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "google-cloud-bigquery-57@3.42.3",
+      "name": "google-cloud-bigquery",
+      "version": "3.42.3",
+      "purl": "pkg:pypi/google-cloud-bigquery@3.42.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "google-cloud-core-58@2.6.0",
+      "name": "google-cloud-core",
+      "version": "2.6.0",
+      "purl": "pkg:pypi/google-cloud-core@2.6.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "google-cloud-resource-manager-59@1.18.0",
+      "name": "google-cloud-resource-manager",
+      "version": "1.18.0",
+      "purl": "pkg:pypi/google-cloud-resource-manager@1.18.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "google-cloud-storage-60@3.4.1",
+      "name": "google-cloud-storage",
+      "version": "3.4.1",
+      "purl": "pkg:pypi/google-cloud-storage@3.4.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "google-crc32c-61@1.9.0",
+      "name": "google-crc32c",
+      "version": "1.9.0",
+      "purl": "pkg:pypi/google-crc32c@1.9.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "google-genai-62@1.75.0",
+      "name": "google-genai",
+      "version": "1.75.0",
+      "purl": "pkg:pypi/google-genai@1.75.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "google-resumable-media-63@2.11.0",
+      "name": "google-resumable-media",
+      "version": "2.11.0",
+      "purl": "pkg:pypi/google-resumable-media@2.11.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "googleapis-common-protos-64@1.74.0",
+      "name": "googleapis-common-protos",
+      "version": "1.74.0",
+      "purl": "pkg:pypi/googleapis-common-protos@1.74.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "greenlet-65@3.4.0",
+      "name": "greenlet",
+      "version": "3.4.0",
+      "purl": "pkg:pypi/greenlet@3.4.0",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "platform_machine == 'AMD64' or platform_machine == 'WIN32' or platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'ppc64le' or platform_machine == 'win32' or platform_machine == 'x86_64'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "grpc-google-iam-v1-66@0.14.4",
+      "name": "grpc-google-iam-v1",
+      "version": "0.14.4",
+      "purl": "pkg:pypi/grpc-google-iam-v1@0.14.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "grpcio-67@1.80.0",
+      "name": "grpcio",
+      "version": "1.80.0",
+      "purl": "pkg:pypi/grpcio@1.80.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "grpcio-status-68@1.71.2",
+      "name": "grpcio-status",
+      "version": "1.71.2",
+      "purl": "pkg:pypi/grpcio-status@1.71.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "gunicorn-69@26.0.0",
+      "name": "gunicorn",
+      "version": "26.0.0",
+      "purl": "pkg:pypi/gunicorn@26.0.0",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "sys_platform != 'win32'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "h11-70@0.16.0",
+      "name": "h11",
+      "version": "0.16.0",
+      "purl": "pkg:pypi/h11@0.16.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "h2-71@4.4.1",
+      "name": "h2",
+      "version": "4.4.1",
+      "purl": "pkg:pypi/h2@4.4.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "hf-xet-72@1.6.0",
+      "name": "hf-xet",
+      "version": "1.6.0",
+      "purl": "pkg:pypi/hf-xet@1.6.0",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "platform_machine == 'AMD64' or platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'arm64' or platform_machine == 'x86_64'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "hnswlib-73@0.8.0",
+      "name": "hnswlib",
+      "version": "0.8.0",
+      "purl": "pkg:pypi/hnswlib@0.8.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "hpack-74@4.2.0",
+      "name": "hpack",
+      "version": "4.2.0",
+      "purl": "pkg:pypi/hpack@4.2.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "htmldate-75@1.9.4",
+      "name": "htmldate",
+      "version": "1.9.4",
+      "purl": "pkg:pypi/htmldate@1.9.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "httpcore-76@1.0.9",
+      "name": "httpcore",
+      "version": "1.0.9",
+      "purl": "pkg:pypi/httpcore@1.0.9"
+    },
+    {
+      "type": "library",
+      "bom-ref": "httpcore2-77@2.16.0",
+      "name": "httpcore2",
+      "version": "2.16.0",
+      "purl": "pkg:pypi/httpcore2@2.16.0",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "sys_platform != 'emscripten'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "httpx-78@0.28.1",
+      "name": "httpx",
+      "version": "0.28.1",
+      "purl": "pkg:pypi/httpx@0.28.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "httpx2-79@2.16.0",
+      "name": "httpx2",
+      "version": "2.16.0",
+      "purl": "pkg:pypi/httpx2@2.16.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "httpx2-jsfetch-80@1.0",
+      "name": "httpx2-jsfetch",
+      "version": "1.0",
+      "purl": "pkg:pypi/httpx2-jsfetch@1.0",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "python_full_version >= '3.12' and sys_platform == 'emscripten'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "huggingface-hub-81@1.16.1",
+      "name": "huggingface-hub",
+      "version": "1.16.1",
+      "purl": "pkg:pypi/huggingface-hub@1.16.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "humanfriendly-82@10.0",
+      "name": "humanfriendly",
+      "version": "10.0",
+      "purl": "pkg:pypi/humanfriendly@10.0",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "python_full_version < '3.14' and platform_machine == 'x86_64' and sys_platform == 'darwin'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "hyperframe-83@6.1.0",
+      "name": "hyperframe",
+      "version": "6.1.0",
+      "purl": "pkg:pypi/hyperframe@6.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "identify-84@2.6.16",
+      "name": "identify",
+      "version": "2.6.16",
+      "purl": "pkg:pypi/identify@2.6.16"
+    },
+    {
+      "type": "library",
+      "bom-ref": "idna-85@3.20",
+      "name": "idna",
+      "version": "3.20",
+      "purl": "pkg:pypi/idna@3.20"
+    },
+    {
+      "type": "library",
+      "bom-ref": "importlib-metadata-86@8.7.1",
+      "name": "importlib-metadata",
+      "version": "8.7.1",
+      "purl": "pkg:pypi/importlib-metadata@8.7.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "iniconfig-87@2.3.0",
+      "name": "iniconfig",
+      "version": "2.3.0",
+      "purl": "pkg:pypi/iniconfig@2.3.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "jinja2-88@3.1.6",
+      "name": "jinja2",
+      "version": "3.1.6",
+      "purl": "pkg:pypi/jinja2@3.1.6"
+    },
+    {
+      "type": "library",
+      "bom-ref": "jiter-89@0.12.0",
+      "name": "jiter",
+      "version": "0.12.0",
+      "purl": "pkg:pypi/jiter@0.12.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "jmespath-90@1.1.0",
+      "name": "jmespath",
+      "version": "1.1.0",
+      "purl": "pkg:pypi/jmespath@1.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "joblib-91@1.5.3",
+      "name": "joblib",
+      "version": "1.5.3",
+      "purl": "pkg:pypi/joblib@1.5.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "jsonpatch-92@1.33",
+      "name": "jsonpatch",
+      "version": "1.33",
+      "purl": "pkg:pypi/jsonpatch@1.33"
+    },
+    {
+      "type": "library",
+      "bom-ref": "jsonpointer-93@3.0.0",
+      "name": "jsonpointer",
+      "version": "3.0.0",
+      "purl": "pkg:pypi/jsonpointer@3.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "jsonref-94@1.1.0",
+      "name": "jsonref",
+      "version": "1.1.0",
+      "purl": "pkg:pypi/jsonref@1.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "jsonschema-95@4.26.0",
+      "name": "jsonschema",
+      "version": "4.26.0",
+      "purl": "pkg:pypi/jsonschema@4.26.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "jsonschema-specifications-96@2025.9.1",
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1",
+      "purl": "pkg:pypi/jsonschema-specifications@2025.9.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "justext-97@3.0.2",
+      "name": "justext",
+      "version": "3.0.2",
+      "purl": "pkg:pypi/justext@3.0.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "langchain-core-98@1.6.1",
+      "name": "langchain-core",
+      "version": "1.6.1",
+      "purl": "pkg:pypi/langchain-core@1.6.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "langchain-ollama-99@1.0.1",
+      "name": "langchain-ollama",
+      "version": "1.0.1",
+      "purl": "pkg:pypi/langchain-ollama@1.0.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "langchain-openai-100@1.2.2",
+      "name": "langchain-openai",
+      "version": "1.2.2",
+      "purl": "pkg:pypi/langchain-openai@1.2.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "langchain-protocol-101@0.0.19",
+      "name": "langchain-protocol",
+      "version": "0.0.19",
+      "purl": "pkg:pypi/langchain-protocol@0.0.19"
+    },
+    {
+      "type": "library",
+      "bom-ref": "langgraph-102@1.2.19",
+      "name": "langgraph",
+      "version": "1.2.19",
+      "purl": "pkg:pypi/langgraph@1.2.19"
+    },
+    {
+      "type": "library",
+      "bom-ref": "langgraph-checkpoint-103@4.3.1",
+      "name": "langgraph-checkpoint",
+      "version": "4.3.1",
+      "purl": "pkg:pypi/langgraph-checkpoint@4.3.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "langgraph-prebuilt-104@1.1.0",
+      "name": "langgraph-prebuilt",
+      "version": "1.1.0",
+      "purl": "pkg:pypi/langgraph-prebuilt@1.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "langgraph-sdk-105@0.4.11",
+      "name": "langgraph-sdk",
+      "version": "0.4.11",
+      "purl": "pkg:pypi/langgraph-sdk@0.4.11"
+    },
+    {
+      "type": "library",
+      "bom-ref": "langsmith-106@0.9.3",
+      "name": "langsmith",
+      "version": "0.9.3",
+      "purl": "pkg:pypi/langsmith@0.9.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "librt-107@0.7.8",
+      "name": "librt",
+      "version": "0.7.8",
+      "purl": "pkg:pypi/librt@0.7.8",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "platform_python_implementation != 'PyPy'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "litellm-108@1.101.3",
+      "name": "litellm",
+      "version": "1.101.3",
+      "purl": "pkg:pypi/litellm@1.101.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "loguru-109@0.7.3",
+      "name": "loguru",
+      "version": "0.7.3",
+      "purl": "pkg:pypi/loguru@0.7.3",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "python_full_version < '3.14' or platform_machine != 'x86_64' or sys_platform != 'darwin'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "lupa-110@2.8",
+      "name": "lupa",
+      "version": "2.8",
+      "purl": "pkg:pypi/lupa@2.8"
+    },
+    {
+      "type": "library",
+      "bom-ref": "lxml-111@6.1.1",
+      "name": "lxml",
+      "version": "6.1.1",
+      "purl": "pkg:pypi/lxml@6.1.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "lxml-html-clean-112@0.4.7",
+      "name": "lxml-html-clean",
+      "version": "0.4.7",
+      "purl": "pkg:pypi/lxml-html-clean@0.4.7"
+    },
+    {
+      "type": "library",
+      "bom-ref": "magika-113@0.6.2",
+      "name": "magika",
+      "version": "0.6.2",
+      "purl": "pkg:pypi/magika@0.6.2",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "python_full_version < '3.14' or platform_machine != 'x86_64' or sys_platform != 'darwin'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "markdown-it-py-114@4.0.0",
+      "name": "markdown-it-py",
+      "version": "4.0.0",
+      "purl": "pkg:pypi/markdown-it-py@4.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "markupsafe-115@3.0.3",
+      "name": "markupsafe",
+      "version": "3.0.3",
+      "purl": "pkg:pypi/markupsafe@3.0.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mcp-116@2.3.0",
+      "name": "mcp",
+      "version": "2.3.0",
+      "purl": "pkg:pypi/mcp@2.3.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mcp-types-117@2.3.0",
+      "name": "mcp-types",
+      "version": "2.3.0",
+      "purl": "pkg:pypi/mcp-types@2.3.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mdurl-118@0.1.2",
+      "name": "mdurl",
+      "version": "0.1.2",
+      "purl": "pkg:pypi/mdurl@0.1.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mem0ai-119@2.2.1",
+      "name": "mem0ai",
+      "version": "2.2.1",
+      "purl": "pkg:pypi/mem0ai@2.2.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mmh3-120@5.2.1",
+      "name": "mmh3",
+      "version": "5.2.1",
+      "purl": "pkg:pypi/mmh3@5.2.1",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "python_full_version < '3.14' or platform_machine != 'x86_64' or sys_platform != 'darwin'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "mpmath-121@1.3.0",
+      "name": "mpmath",
+      "version": "1.3.0",
+      "purl": "pkg:pypi/mpmath@1.3.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "multidict-122@6.9.1",
+      "name": "multidict",
+      "version": "6.9.1",
+      "purl": "pkg:pypi/multidict@6.9.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "multiprocess-123@0.70.18",
+      "name": "multiprocess",
+      "version": "0.70.18",
+      "purl": "pkg:pypi/multiprocess@0.70.18"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mypy-124@1.19.1",
+      "name": "mypy",
+      "version": "1.19.1",
+      "purl": "pkg:pypi/mypy@1.19.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "mypy-extensions-125@1.1.0",
+      "name": "mypy-extensions",
+      "version": "1.1.0",
+      "purl": "pkg:pypi/mypy-extensions@1.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "neo4j-126@6.1.0",
+      "name": "neo4j",
+      "version": "6.1.0",
+      "purl": "pkg:pypi/neo4j@6.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "networkx-127@3.6.1",
+      "name": "networkx",
+      "version": "3.6.1",
+      "purl": "pkg:pypi/networkx@3.6.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "nodeenv-128@1.10.0",
+      "name": "nodeenv",
+      "version": "1.10.0",
+      "purl": "pkg:pypi/nodeenv@1.10.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "numpy-129@2.4.1",
+      "name": "numpy",
+      "version": "2.4.1",
+      "purl": "pkg:pypi/numpy@2.4.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "nvidia-cublas-130@13.1.1.3",
+      "name": "nvidia-cublas",
+      "version": "13.1.1.3",
+      "purl": "pkg:pypi/nvidia-cublas@13.1.1.3",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "sys_platform == 'linux'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nvidia-cuda-cupti-131@13.0.85",
+      "name": "nvidia-cuda-cupti",
+      "version": "13.0.85",
+      "purl": "pkg:pypi/nvidia-cuda-cupti@13.0.85",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "(platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux')"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nvidia-cuda-nvrtc-132@13.0.88",
+      "name": "nvidia-cuda-nvrtc",
+      "version": "13.0.88",
+      "purl": "pkg:pypi/nvidia-cuda-nvrtc@13.0.88",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "sys_platform == 'linux'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nvidia-cuda-runtime-133@13.0.96",
+      "name": "nvidia-cuda-runtime",
+      "version": "13.0.96",
+      "purl": "pkg:pypi/nvidia-cuda-runtime@13.0.96",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "(platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux')"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nvidia-cudnn-cu13-134@9.20.0.48",
+      "name": "nvidia-cudnn-cu13",
+      "version": "9.20.0.48",
+      "purl": "pkg:pypi/nvidia-cudnn-cu13@9.20.0.48",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "sys_platform == 'linux'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nvidia-cufft-135@12.0.0.61",
+      "name": "nvidia-cufft",
+      "version": "12.0.0.61",
+      "purl": "pkg:pypi/nvidia-cufft@12.0.0.61",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "(platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux')"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nvidia-cufile-136@1.15.1.6",
+      "name": "nvidia-cufile",
+      "version": "1.15.1.6",
+      "purl": "pkg:pypi/nvidia-cufile@1.15.1.6",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "(platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux')"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nvidia-curand-137@10.4.0.35",
+      "name": "nvidia-curand",
+      "version": "10.4.0.35",
+      "purl": "pkg:pypi/nvidia-curand@10.4.0.35",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "(platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux')"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nvidia-cusolver-138@12.0.4.66",
+      "name": "nvidia-cusolver",
+      "version": "12.0.4.66",
+      "purl": "pkg:pypi/nvidia-cusolver@12.0.4.66",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "(platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux')"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nvidia-cusparse-139@12.6.3.3",
+      "name": "nvidia-cusparse",
+      "version": "12.6.3.3",
+      "purl": "pkg:pypi/nvidia-cusparse@12.6.3.3",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "(platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux')"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nvidia-cusparselt-cu13-140@0.8.1",
+      "name": "nvidia-cusparselt-cu13",
+      "version": "0.8.1",
+      "purl": "pkg:pypi/nvidia-cusparselt-cu13@0.8.1",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "sys_platform == 'linux'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nvidia-nccl-cu13-141@2.29.7",
+      "name": "nvidia-nccl-cu13",
+      "version": "2.29.7",
+      "purl": "pkg:pypi/nvidia-nccl-cu13@2.29.7",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "sys_platform == 'linux'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nvidia-nvjitlink-142@13.0.88",
+      "name": "nvidia-nvjitlink",
+      "version": "13.0.88",
+      "purl": "pkg:pypi/nvidia-nvjitlink@13.0.88",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "(platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux')"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nvidia-nvshmem-cu13-143@3.4.5",
+      "name": "nvidia-nvshmem-cu13",
+      "version": "3.4.5",
+      "purl": "pkg:pypi/nvidia-nvshmem-cu13@3.4.5",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "sys_platform == 'linux'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "nvidia-nvtx-144@13.0.85",
+      "name": "nvidia-nvtx",
+      "version": "13.0.85",
+      "purl": "pkg:pypi/nvidia-nvtx@13.0.85",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "(platform_machine == 'aarch64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'linux')"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "ollama-145@0.6.1",
+      "name": "ollama",
+      "version": "0.6.1",
+      "purl": "pkg:pypi/ollama@0.6.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "omegaconf-146@2.3.0",
+      "name": "omegaconf",
+      "version": "2.3.0",
+      "purl": "pkg:pypi/omegaconf@2.3.0",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "(python_full_version >= '3.13' and platform_machine != 'x86_64') or (python_full_version == '3.13.*' and platform_machine == 'x86_64' and sys_platform == 'darwin') or (python_full_version >= '3.13' and sys_platform != 'darwin')"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "onnxruntime-147@1.23.2",
+      "name": "onnxruntime",
+      "version": "1.23.2",
+      "purl": "pkg:pypi/onnxruntime@1.23.2",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "python_full_version < '3.14' and platform_machine == 'x86_64' and sys_platform == 'darwin'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "onnxruntime-148@1.26.0",
+      "name": "onnxruntime",
+      "version": "1.26.0",
+      "purl": "pkg:pypi/onnxruntime@1.26.0",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "platform_machine != 'x86_64' or sys_platform != 'darwin'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "openai-149@2.41.0",
+      "name": "openai",
+      "version": "2.41.0",
+      "purl": "pkg:pypi/openai@2.41.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "opencv-python-150@4.13.0.92",
+      "name": "opencv-python",
+      "version": "4.13.0.92",
+      "purl": "pkg:pypi/opencv-python@4.13.0.92",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "python_full_version < '3.14' or platform_machine != 'x86_64' or sys_platform != 'darwin'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "openpyxl-151@3.1.5",
+      "name": "openpyxl",
+      "version": "3.1.5",
+      "purl": "pkg:pypi/openpyxl@3.1.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "openresponses-types-152@2.3.0.post1",
+      "name": "openresponses-types",
+      "version": "2.3.0.post1",
+      "purl": "pkg:pypi/openresponses-types@2.3.0.post1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "opentelemetry-api-153@1.45.2",
+      "name": "opentelemetry-api",
+      "version": "1.45.2",
+      "purl": "pkg:pypi/opentelemetry-api@1.45.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "opentelemetry-exporter-http-transport-154@0.66b1",
+      "name": "opentelemetry-exporter-http-transport",
+      "version": "0.66b1",
+      "purl": "pkg:pypi/opentelemetry-exporter-http-transport@0.66b1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "opentelemetry-exporter-otlp-common-155@0.66b1",
+      "name": "opentelemetry-exporter-otlp-common",
+      "version": "0.66b1",
+      "purl": "pkg:pypi/opentelemetry-exporter-otlp-common@0.66b1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "opentelemetry-exporter-otlp-proto-common-156@1.45.1",
+      "name": "opentelemetry-exporter-otlp-proto-common",
+      "version": "1.45.1",
+      "purl": "pkg:pypi/opentelemetry-exporter-otlp-proto-common@1.45.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "opentelemetry-exporter-otlp-proto-http-157@1.45.1",
+      "name": "opentelemetry-exporter-otlp-proto-http",
+      "version": "1.45.1",
+      "purl": "pkg:pypi/opentelemetry-exporter-otlp-proto-http@1.45.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "opentelemetry-instrumentation-158@0.66b2",
+      "name": "opentelemetry-instrumentation",
+      "version": "0.66b2",
+      "purl": "pkg:pypi/opentelemetry-instrumentation@0.66b2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "opentelemetry-instrumentation-threading-159@0.66b2",
+      "name": "opentelemetry-instrumentation-threading",
+      "version": "0.66b2",
+      "purl": "pkg:pypi/opentelemetry-instrumentation-threading@0.66b2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "opentelemetry-proto-160@1.45.1",
+      "name": "opentelemetry-proto",
+      "version": "1.45.1",
+      "purl": "pkg:pypi/opentelemetry-proto@1.45.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "opentelemetry-sdk-161@1.45.2",
+      "name": "opentelemetry-sdk",
+      "version": "1.45.2",
+      "purl": "pkg:pypi/opentelemetry-sdk@1.45.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "opentelemetry-semantic-conventions-162@0.66b2",
+      "name": "opentelemetry-semantic-conventions",
+      "version": "0.66b2",
+      "purl": "pkg:pypi/opentelemetry-semantic-conventions@0.66b2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "orjson-163@3.11.6",
+      "name": "orjson",
+      "version": "3.11.6",
+      "purl": "pkg:pypi/orjson@3.11.6"
+    },
+    {
+      "type": "library",
+      "bom-ref": "ormsgpack-164@1.12.2",
+      "name": "ormsgpack",
+      "version": "1.12.2",
+      "purl": "pkg:pypi/ormsgpack@1.12.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "packaging-165@26.3",
+      "name": "packaging",
+      "version": "26.3",
+      "purl": "pkg:pypi/packaging@26.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pandas-166@3.0.0",
+      "name": "pandas",
+      "version": "3.0.0",
+      "purl": "pkg:pypi/pandas@3.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pathspec-167@1.0.4",
+      "name": "pathspec",
+      "version": "1.0.4",
+      "purl": "pkg:pypi/pathspec@1.0.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pillow-168@13.0.0",
+      "name": "pillow",
+      "version": "13.0.0",
+      "purl": "pkg:pypi/pillow@13.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "platformdirs-169@4.5.1",
+      "name": "platformdirs",
+      "version": "4.5.1",
+      "purl": "pkg:pypi/platformdirs@4.5.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pluggy-170@1.6.0",
+      "name": "pluggy",
+      "version": "1.6.0",
+      "purl": "pkg:pypi/pluggy@1.6.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "portalocker-171@2.7.0",
+      "name": "portalocker",
+      "version": "2.7.0",
+      "purl": "pkg:pypi/portalocker@2.7.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "posthog-172@7.79.0",
+      "name": "posthog",
+      "version": "7.79.0",
+      "purl": "pkg:pypi/posthog@7.79.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pre-commit-173@4.5.1",
+      "name": "pre-commit",
+      "version": "4.5.1",
+      "purl": "pkg:pypi/pre-commit@4.5.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "propcache-174@0.4.1",
+      "name": "propcache",
+      "version": "0.4.1",
+      "purl": "pkg:pypi/propcache@0.4.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "proto-plus-175@1.28.2",
+      "name": "proto-plus",
+      "version": "1.28.2",
+      "purl": "pkg:pypi/proto-plus@1.28.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "protobuf-176@5.29.6",
+      "name": "protobuf",
+      "version": "5.29.6",
+      "purl": "pkg:pypi/protobuf@5.29.6"
+    },
+    {
+      "type": "library",
+      "bom-ref": "psutil-177@7.2.1",
+      "name": "psutil",
+      "version": "7.2.1",
+      "purl": "pkg:pypi/psutil@7.2.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "py-rust-stemmers-178@0.1.5",
+      "name": "py-rust-stemmers",
+      "version": "0.1.5",
+      "purl": "pkg:pypi/py-rust-stemmers@0.1.5",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "python_full_version < '3.14' or platform_machine != 'x86_64' or sys_platform != 'darwin'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pyarrow-179@23.0.1",
+      "name": "pyarrow",
+      "version": "23.0.1",
+      "purl": "pkg:pypi/pyarrow@23.0.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pyasn1-180@0.6.5",
+      "name": "pyasn1",
+      "version": "0.6.5",
+      "purl": "pkg:pypi/pyasn1@0.6.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pyasn1-modules-181@0.4.2",
+      "name": "pyasn1-modules",
+      "version": "0.4.2",
+      "purl": "pkg:pypi/pyasn1-modules@0.4.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pyclipper-182@1.4.0",
+      "name": "pyclipper",
+      "version": "1.4.0",
+      "purl": "pkg:pypi/pyclipper@1.4.0",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "python_full_version < '3.14' or platform_machine != 'x86_64' or sys_platform != 'darwin'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pycparser-183@3.0",
+      "name": "pycparser",
+      "version": "3.0",
+      "purl": "pkg:pypi/pycparser@3.0",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "implementation_name != 'PyPy' and platform_python_implementation != 'PyPy'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pydantic-184@2.12.5",
+      "name": "pydantic",
+      "version": "2.12.5",
+      "purl": "pkg:pypi/pydantic@2.12.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pydantic-core-185@2.41.5",
+      "name": "pydantic-core",
+      "version": "2.41.5",
+      "purl": "pkg:pypi/pydantic-core@2.41.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pydantic-settings-186@2.14.2",
+      "name": "pydantic-settings",
+      "version": "2.14.2",
+      "purl": "pkg:pypi/pydantic-settings@2.14.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pygments-187@2.20.0",
+      "name": "pygments",
+      "version": "2.20.0",
+      "purl": "pkg:pypi/pygments@2.20.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pyjwt-188@2.15.1",
+      "name": "pyjwt",
+      "version": "2.15.1",
+      "purl": "pkg:pypi/pyjwt@2.15.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pyobjc-core-189@13.0",
+      "name": "pyobjc-core",
+      "version": "13.0",
+      "purl": "pkg:pypi/pyobjc-core@13.0",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "sys_platform == 'darwin'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pyobjc-framework-cocoa-190@13.0",
+      "name": "pyobjc-framework-cocoa",
+      "version": "13.0",
+      "purl": "pkg:pypi/pyobjc-framework-cocoa@13.0",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "sys_platform == 'darwin'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pyobjc-framework-quartz-191@13.0",
+      "name": "pyobjc-framework-quartz",
+      "version": "13.0",
+      "purl": "pkg:pypi/pyobjc-framework-quartz@13.0",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "sys_platform == 'darwin'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pystray-192@0.19.5",
+      "name": "pystray",
+      "version": "0.19.5",
+      "purl": "pkg:pypi/pystray@0.19.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pytest-193@9.0.3",
+      "name": "pytest",
+      "version": "9.0.3",
+      "purl": "pkg:pypi/pytest@9.0.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pytest-asyncio-194@1.3.0",
+      "name": "pytest-asyncio",
+      "version": "1.3.0",
+      "purl": "pkg:pypi/pytest-asyncio@1.3.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pytest-cov-195@7.0.0",
+      "name": "pytest-cov",
+      "version": "7.0.0",
+      "purl": "pkg:pypi/pytest-cov@7.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "python-dateutil-196@2.9.0.post0",
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "purl": "pkg:pypi/python-dateutil@2.9.0.post0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "python-discovery-197@1.6.1",
+      "name": "python-discovery",
+      "version": "1.6.1",
+      "purl": "pkg:pypi/python-discovery@1.6.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "python-dotenv-198@1.2.2",
+      "name": "python-dotenv",
+      "version": "1.2.2",
+      "purl": "pkg:pypi/python-dotenv@1.2.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "python-multipart-199@0.0.31",
+      "name": "python-multipart",
+      "version": "0.0.31",
+      "purl": "pkg:pypi/python-multipart@0.0.31"
+    },
+    {
+      "type": "library",
+      "bom-ref": "python-socks-200@3.2.0",
+      "name": "python-socks",
+      "version": "3.2.0",
+      "purl": "pkg:pypi/python-socks@3.2.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "python-xlib-201@0.33",
+      "name": "python-xlib",
+      "version": "0.33",
+      "purl": "pkg:pypi/python-xlib@0.33",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "sys_platform == 'linux'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pytz-202@2025.2",
+      "name": "pytz",
+      "version": "2025.2",
+      "purl": "pkg:pypi/pytz@2025.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pywin32-203@311",
+      "name": "pywin32",
+      "version": "311",
+      "purl": "pkg:pypi/pywin32@311",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "sys_platform == 'win32'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pyyaml-204@6.0.3",
+      "name": "pyyaml",
+      "version": "6.0.3",
+      "purl": "pkg:pypi/pyyaml@6.0.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "qdrant-client-205@1.17.1",
+      "name": "qdrant-client",
+      "version": "1.17.1",
+      "purl": "pkg:pypi/qdrant-client@1.17.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "rapidocr-206@3.8.1",
+      "name": "rapidocr",
+      "version": "3.8.1",
+      "purl": "pkg:pypi/rapidocr@3.8.1",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "(python_full_version >= '3.13' and platform_machine != 'x86_64') or (python_full_version == '3.13.*' and platform_machine == 'x86_64' and sys_platform == 'darwin') or (python_full_version >= '3.13' and sys_platform != 'darwin')"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "rapidocr-onnxruntime-207@1.4.4",
+      "name": "rapidocr-onnxruntime",
+      "version": "1.4.4",
+      "purl": "pkg:pypi/rapidocr-onnxruntime@1.4.4",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "python_full_version < '3.13'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "redis-208@8.1.0",
+      "name": "redis",
+      "version": "8.1.0",
+      "purl": "pkg:pypi/redis@8.1.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "referencing-209@0.37.0",
+      "name": "referencing",
+      "version": "0.37.0",
+      "purl": "pkg:pypi/referencing@0.37.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "regex-210@2026.1.15",
+      "name": "regex",
+      "version": "2026.1.15",
+      "purl": "pkg:pypi/regex@2026.1.15"
+    },
+    {
+      "type": "library",
+      "bom-ref": "requests-211@2.33.0",
+      "name": "requests",
+      "version": "2.33.0",
+      "purl": "pkg:pypi/requests@2.33.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "requests-toolbelt-212@1.0.0",
+      "name": "requests-toolbelt",
+      "version": "1.0.0",
+      "purl": "pkg:pypi/requests-toolbelt@1.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "respx-213@0.23.1",
+      "name": "respx",
+      "version": "0.23.1",
+      "purl": "pkg:pypi/respx@0.23.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "rich-214@14.3.1",
+      "name": "rich",
+      "version": "14.3.1",
+      "purl": "pkg:pypi/rich@14.3.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "rpds-py-215@0.30.0",
+      "name": "rpds-py",
+      "version": "0.30.0",
+      "purl": "pkg:pypi/rpds-py@0.30.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "ruff-216@0.17.4",
+      "name": "ruff",
+      "version": "0.17.4",
+      "purl": "pkg:pypi/ruff@0.17.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "s3transfer-217@0.19.2",
+      "name": "s3transfer",
+      "version": "0.19.2",
+      "purl": "pkg:pypi/s3transfer@0.19.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "safetensors-218@0.8.0",
+      "name": "safetensors",
+      "version": "0.8.0",
+      "purl": "pkg:pypi/safetensors@0.8.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "scikit-learn-219@1.8.0",
+      "name": "scikit-learn",
+      "version": "1.8.0",
+      "purl": "pkg:pypi/scikit-learn@1.8.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "scipy-220@1.17.0",
+      "name": "scipy",
+      "version": "1.17.0",
+      "purl": "pkg:pypi/scipy@1.17.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "sentence-transformers-221@6.0.1",
+      "name": "sentence-transformers",
+      "version": "6.0.1",
+      "purl": "pkg:pypi/sentence-transformers@6.0.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "sentencepiece-222@0.2.1",
+      "name": "sentencepiece",
+      "version": "0.2.1",
+      "purl": "pkg:pypi/sentencepiece@0.2.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "setuptools-223@84.2.1",
+      "name": "setuptools",
+      "version": "84.2.1",
+      "purl": "pkg:pypi/setuptools@84.2.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "shapely-224@2.1.2",
+      "name": "shapely",
+      "version": "2.1.2",
+      "purl": "pkg:pypi/shapely@2.1.2",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "python_full_version < '3.14' or platform_machine != 'x86_64' or sys_platform != 'darwin'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "shellingham-225@1.5.4",
+      "name": "shellingham",
+      "version": "1.5.4",
+      "purl": "pkg:pypi/shellingham@1.5.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "six-226@1.17.0",
+      "name": "six",
+      "version": "1.17.0",
+      "purl": "pkg:pypi/six@1.17.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "smmap-227@5.0.2",
+      "name": "smmap",
+      "version": "5.0.2",
+      "purl": "pkg:pypi/smmap@5.0.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "sniffio-228@1.3.1",
+      "name": "sniffio",
+      "version": "1.3.1",
+      "purl": "pkg:pypi/sniffio@1.3.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "socksio-229@1.0.0",
+      "name": "socksio",
+      "version": "1.0.0",
+      "purl": "pkg:pypi/socksio@1.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "sortedcontainers-230@2.4.0",
+      "name": "sortedcontainers",
+      "version": "2.4.0",
+      "purl": "pkg:pypi/sortedcontainers@2.4.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "sqlalchemy-231@2.0.49",
+      "name": "sqlalchemy",
+      "version": "2.0.49",
+      "purl": "pkg:pypi/sqlalchemy@2.0.49"
+    },
+    {
+      "type": "library",
+      "bom-ref": "sqlite-vec-232@0.1.9",
+      "name": "sqlite-vec",
+      "version": "0.1.9",
+      "purl": "pkg:pypi/sqlite-vec@0.1.9"
+    },
+    {
+      "type": "library",
+      "bom-ref": "sse-starlette-233@3.2.0",
+      "name": "sse-starlette",
+      "version": "3.2.0",
+      "purl": "pkg:pypi/sse-starlette@3.2.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "starlette-234@1.3.1",
+      "name": "starlette",
+      "version": "1.3.1",
+      "purl": "pkg:pypi/starlette@1.3.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "strands-agents-235@1.63.0",
+      "name": "strands-agents",
+      "version": "1.63.0",
+      "purl": "pkg:pypi/strands-agents@1.63.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "sympy-236@1.14.0",
+      "name": "sympy",
+      "version": "1.14.0",
+      "purl": "pkg:pypi/sympy@1.14.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "tenacity-237@9.1.2",
+      "name": "tenacity",
+      "version": "9.1.2",
+      "purl": "pkg:pypi/tenacity@9.1.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "threadpoolctl-238@3.6.0",
+      "name": "threadpoolctl",
+      "version": "3.6.0",
+      "purl": "pkg:pypi/threadpoolctl@3.6.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "tiktoken-239@0.12.0",
+      "name": "tiktoken",
+      "version": "0.12.0",
+      "purl": "pkg:pypi/tiktoken@0.12.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "tld-240@0.13.1",
+      "name": "tld",
+      "version": "0.13.1",
+      "purl": "pkg:pypi/tld@0.13.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "tokenizers-241@0.22.2",
+      "name": "tokenizers",
+      "version": "0.22.2",
+      "purl": "pkg:pypi/tokenizers@0.22.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "tomli-242@2.0.2",
+      "name": "tomli",
+      "version": "2.0.2",
+      "purl": "pkg:pypi/tomli@2.0.2",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "python_full_version <= '3.11'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "tomlkit-243@0.15.2",
+      "name": "tomlkit",
+      "version": "0.15.2",
+      "purl": "pkg:pypi/tomlkit@0.15.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "torch-244@2.13.0",
+      "name": "torch",
+      "version": "2.13.0",
+      "purl": "pkg:pypi/torch@2.13.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "tqdm-245@4.67.1",
+      "name": "tqdm",
+      "version": "4.67.1",
+      "purl": "pkg:pypi/tqdm@4.67.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "trafilatura-246@2.0.0",
+      "name": "trafilatura",
+      "version": "2.0.0",
+      "purl": "pkg:pypi/trafilatura@2.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "transformers-247@5.13.1",
+      "name": "transformers",
+      "version": "5.13.1",
+      "purl": "pkg:pypi/transformers@5.13.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "tree-sitter-248@0.26.0",
+      "name": "tree-sitter",
+      "version": "0.26.0",
+      "purl": "pkg:pypi/tree-sitter@0.26.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "tree-sitter-c-sharp-249@0.23.1",
+      "name": "tree-sitter-c-sharp",
+      "version": "0.23.1",
+      "purl": "pkg:pypi/tree-sitter-c-sharp@0.23.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "tree-sitter-embedded-template-250@0.25.0",
+      "name": "tree-sitter-embedded-template",
+      "version": "0.25.0",
+      "purl": "pkg:pypi/tree-sitter-embedded-template@0.25.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "tree-sitter-language-pack-251@0.13.0",
+      "name": "tree-sitter-language-pack",
+      "version": "0.13.0",
+      "purl": "pkg:pypi/tree-sitter-language-pack@0.13.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "tree-sitter-yaml-252@0.7.2",
+      "name": "tree-sitter-yaml",
+      "version": "0.7.2",
+      "purl": "pkg:pypi/tree-sitter-yaml@0.7.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "triton-253@3.7.1",
+      "name": "triton",
+      "version": "3.7.1",
+      "purl": "pkg:pypi/triton@3.7.1",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "python_full_version < '3.15' and sys_platform == 'linux'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "truststore-254@0.10.4",
+      "name": "truststore",
+      "version": "0.10.4",
+      "purl": "pkg:pypi/truststore@0.10.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "typer-255@0.21.1",
+      "name": "typer",
+      "version": "0.21.1",
+      "purl": "pkg:pypi/typer@0.21.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "typing-extensions-256@4.15.0",
+      "name": "typing-extensions",
+      "version": "4.15.0",
+      "purl": "pkg:pypi/typing-extensions@4.15.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "typing-inspection-257@0.4.2",
+      "name": "typing-inspection",
+      "version": "0.4.2",
+      "purl": "pkg:pypi/typing-inspection@0.4.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "tzdata-258@2025.3",
+      "name": "tzdata",
+      "version": "2025.3",
+      "purl": "pkg:pypi/tzdata@2025.3",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "sys_platform == 'emscripten' or sys_platform == 'win32'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "tzlocal-259@5.3.1",
+      "name": "tzlocal",
+      "version": "5.3.1",
+      "purl": "pkg:pypi/tzlocal@5.3.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "urllib3-260@2.8.0",
+      "name": "urllib3",
+      "version": "2.8.0",
+      "purl": "pkg:pypi/urllib3@2.8.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "uuid-utils-261@0.14.0",
+      "name": "uuid-utils",
+      "version": "0.14.0",
+      "purl": "pkg:pypi/uuid-utils@0.14.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "uvicorn-262@0.40.0",
+      "name": "uvicorn",
+      "version": "0.40.0",
+      "purl": "pkg:pypi/uvicorn@0.40.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "virtualenv-263@21.14.13",
+      "name": "virtualenv",
+      "version": "21.14.13",
+      "purl": "pkg:pypi/virtualenv@21.14.13"
+    },
+    {
+      "type": "library",
+      "bom-ref": "watchdog-264@6.0.0",
+      "name": "watchdog",
+      "version": "6.0.0",
+      "purl": "pkg:pypi/watchdog@6.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "websockets-265@16.0",
+      "name": "websockets",
+      "version": "16.0",
+      "purl": "pkg:pypi/websockets@16.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "win32-setctime-266@1.2.0",
+      "name": "win32-setctime",
+      "version": "1.2.0",
+      "purl": "pkg:pypi/win32-setctime@1.2.0",
+      "properties": [
+        {
+          "name": "uv:package:marker",
+          "value": "sys_platform == 'win32'"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "wrapt-267@1.17.3",
+      "name": "wrapt",
+      "version": "1.17.3",
+      "purl": "pkg:pypi/wrapt@1.17.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "xlrd-268@2.0.2",
+      "name": "xlrd",
+      "version": "2.0.2",
+      "purl": "pkg:pypi/xlrd@2.0.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "xlwt-269@1.3.0",
+      "name": "xlwt",
+      "version": "1.3.0",
+      "purl": "pkg:pypi/xlwt@1.3.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "xxhash-270@3.6.0",
+      "name": "xxhash",
+      "version": "3.6.0",
+      "purl": "pkg:pypi/xxhash@3.6.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "yarl-271@1.25.1",
+      "name": "yarl",
+      "version": "1.25.1",
+      "purl": "pkg:pypi/yarl@1.25.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "zipp-272@3.23.0",
+      "name": "zipp",
+      "version": "3.23.0",
+      "purl": "pkg:pypi/zipp@3.23.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "zstandard-273@0.25.0",
+      "name": "zstandard",
+      "version": "0.25.0",
+      "purl": "pkg:pypi/zstandard@0.25.0"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "accelerate-2@1.15.0",
+      "dependsOn": [
+        "huggingface-hub-81@1.16.1",
+        "numpy-129@2.4.1",
+        "packaging-165@26.3",
+        "psutil-177@7.2.1",
+        "pyyaml-204@6.0.3",
+        "safetensors-218@0.8.0",
+        "torch-244@2.13.0"
+      ]
+    },
+    {
+      "ref": "agno-3@2.6.6",
+      "dependsOn": [
+        "docstring-parser-42@0.17.0",
+        "gitpython-53@3.2.1",
+        "h11-70@0.16.0",
+        "httpx-78@0.28.1",
+        "packaging-165@26.3",
+        "pydantic-184@2.12.5",
+        "pydantic-settings-186@2.14.2",
+        "python-dotenv-198@1.2.2",
+        "python-multipart-199@0.0.31",
+        "pyyaml-204@6.0.3",
+        "rich-214@14.3.1",
+        "typer-255@0.21.1",
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "aiohappyeyeballs-4@2.6.1"
+    },
+    {
+      "ref": "aiohttp-5@3.14.4",
+      "dependsOn": [
+        "aiohappyeyeballs-4@2.6.1",
+        "aiosignal-6@1.4.0",
+        "attrs-15@25.4.0",
+        "frozenlist-50@1.8.0",
+        "multidict-122@6.9.1",
+        "propcache-174@0.4.1",
+        "typing-extensions-256@4.15.0",
+        "yarl-271@1.25.1"
+      ]
+    },
+    {
+      "ref": "aiosignal-6@1.4.0",
+      "dependsOn": [
+        "frozenlist-50@1.8.0",
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "annotated-doc-7@0.0.4"
+    },
+    {
+      "ref": "annotated-types-8@0.7.0"
+    },
+    {
+      "ref": "anthropic-9@0.76.0",
+      "dependsOn": [
+        "anyio-12@4.14.2",
+        "distro-41@1.9.0",
+        "docstring-parser-42@0.17.0",
+        "httpx-78@0.28.1",
+        "jiter-89@0.12.0",
+        "pydantic-184@2.12.5",
+        "sniffio-228@1.3.1",
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "antlr4-python3-runtime-10@4.9.3"
+    },
+    {
+      "ref": "any-llm-sdk-11@1.12.1",
+      "dependsOn": [
+        "httpx-78@0.28.1",
+        "openai-149@2.41.0",
+        "openresponses-types-152@2.3.0.post1",
+        "pydantic-184@2.12.5",
+        "rich-214@14.3.1",
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "anyio-12@4.14.2",
+      "dependsOn": [
+        "idna-85@3.20",
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "ast-grep-cli-13@0.42.1"
+    },
+    {
+      "ref": "async-timeout-14@5.0.1"
+    },
+    {
+      "ref": "attrs-15@25.4.0"
+    },
+    {
+      "ref": "autogen-agentchat-16@0.7.5",
+      "dependsOn": [
+        "autogen-core-17@0.7.5"
+      ]
+    },
+    {
+      "ref": "autogen-core-17@0.7.5",
+      "dependsOn": [
+        "jsonref-94@1.1.0",
+        "opentelemetry-api-153@1.45.2",
+        "pillow-168@13.0.0",
+        "protobuf-176@5.29.6",
+        "pydantic-184@2.12.5",
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "awscrt-18@0.36.0"
+    },
+    {
+      "ref": "babel-19@2.17.0"
+    },
+    {
+      "ref": "backoff-20@2.2.1"
+    },
+    {
+      "ref": "boto3-21@1.43.96",
+      "dependsOn": [
+        "botocore-22@1.43.96",
+        "jmespath-90@1.1.0",
+        "s3transfer-217@0.19.2"
+      ]
+    },
+    {
+      "ref": "botocore-22@1.43.96",
+      "dependsOn": [
+        "awscrt-18@0.36.0",
+        "jmespath-90@1.1.0",
+        "python-dateutil-196@2.9.0.post0",
+        "urllib3-260@2.8.0"
+      ]
+    },
+    {
+      "ref": "certifi-23@2026.10.19"
+    },
+    {
+      "ref": "cffi-24@2.0.0",
+      "dependsOn": [
+        "pycparser-183@3.0"
+      ]
+    },
+    {
+      "ref": "cfgv-25@3.5.0"
+    },
+    {
+      "ref": "charset-normalizer-26@3.4.4"
+    },
+    {
+      "ref": "click-27@8.5.0"
+    },
+    {
+      "ref": "colorama-28@0.4.6"
+    },
+    {
+      "ref": "coloredlogs-29@15.0.1",
+      "dependsOn": [
+        "humanfriendly-82@10.0"
+      ]
+    },
+    {
+      "ref": "colorlog-30@6.10.1",
+      "dependsOn": [
+        "colorama-28@0.4.6"
+      ]
+    },
+    {
+      "ref": "courlan-31@1.3.2",
+      "dependsOn": [
+        "babel-19@2.17.0",
+        "tld-240@0.13.1",
+        "urllib3-260@2.8.0"
+      ]
+    },
+    {
+      "ref": "coverage-32@7.13.2",
+      "dependsOn": [
+        "tomli-242@2.0.2"
+      ]
+    },
+    {
+      "ref": "cryptography-33@50.0.0",
+      "dependsOn": [
+        "cffi-24@2.0.0"
+      ]
+    },
+    {
+      "ref": "cuda-bindings-34@13.3.1",
+      "dependsOn": [
+        "cuda-pathfinder-35@1.5.5"
+      ]
+    },
+    {
+      "ref": "cuda-pathfinder-35@1.5.5"
+    },
+    {
+      "ref": "cuda-toolkit-36@13.0.3.0",
+      "dependsOn": [
+        "nvidia-cublas-130@13.1.1.3",
+        "nvidia-cuda-cupti-131@13.0.85",
+        "nvidia-cuda-nvrtc-132@13.0.88",
+        "nvidia-cuda-runtime-133@13.0.96",
+        "nvidia-cufft-135@12.0.0.61",
+        "nvidia-cufile-136@1.15.1.6",
+        "nvidia-curand-137@10.4.0.35",
+        "nvidia-cusolver-138@12.0.4.66",
+        "nvidia-cusparse-139@12.6.3.3",
+        "nvidia-nvjitlink-142@13.0.88",
+        "nvidia-nvtx-144@13.0.85"
+      ]
+    },
+    {
+      "ref": "datasets-37@5.0.1",
+      "dependsOn": [
+        "dill-39@0.4.0",
+        "filelock-48@4.3.0",
+        "fsspec-51@2026.6.0",
+        "httpx-78@0.28.1",
+        "huggingface-hub-81@1.16.1",
+        "multiprocess-123@0.70.18",
+        "numpy-129@2.4.1",
+        "packaging-165@26.3",
+        "pandas-166@3.0.0",
+        "pyarrow-179@23.0.1",
+        "pyyaml-204@6.0.3",
+        "requests-211@2.33.0",
+        "tqdm-245@4.67.1",
+        "xxhash-270@3.6.0"
+      ]
+    },
+    {
+      "ref": "dateparser-38@1.2.2",
+      "dependsOn": [
+        "python-dateutil-196@2.9.0.post0",
+        "pytz-202@2025.2",
+        "regex-210@2026.1.15",
+        "tzlocal-259@5.3.1"
+      ]
+    },
+    {
+      "ref": "dill-39@0.4.0"
+    },
+    {
+      "ref": "distlib-40@0.4.4"
+    },
+    {
+      "ref": "distro-41@1.9.0"
+    },
+    {
+      "ref": "docstring-parser-42@0.17.0"
+    },
+    {
+      "ref": "et-xmlfile-43@2.0.0"
+    },
+    {
+      "ref": "fakeredis-44@2.40.0",
+      "dependsOn": [
+        "lupa-110@2.8",
+        "redis-208@8.1.0",
+        "sortedcontainers-230@2.4.0"
+      ]
+    },
+    {
+      "ref": "fastapi-45@0.136.3",
+      "dependsOn": [
+        "annotated-doc-7@0.0.4",
+        "pydantic-184@2.12.5",
+        "starlette-234@1.3.1",
+        "typing-extensions-256@4.15.0",
+        "typing-inspection-257@0.4.2"
+      ]
+    },
+    {
+      "ref": "fastembed-46@0.8.0",
+      "dependsOn": [
+        "huggingface-hub-81@1.16.1",
+        "loguru-109@0.7.3",
+        "mmh3-120@5.2.1",
+        "numpy-129@2.4.1",
+        "onnxruntime-147@1.23.2",
+        "onnxruntime-148@1.26.0",
+        "pillow-168@13.0.0",
+        "py-rust-stemmers-178@0.1.5",
+        "requests-211@2.33.0",
+        "tokenizers-241@0.22.2",
+        "tqdm-245@4.67.1"
+      ]
+    },
+    {
+      "ref": "fastuuid-47@0.14.0"
+    },
+    {
+      "ref": "filelock-48@4.3.0"
+    },
+    {
+      "ref": "flatbuffers-49@25.12.19"
+    },
+    {
+      "ref": "frozenlist-50@1.8.0"
+    },
+    {
+      "ref": "fsspec-51@2026.6.0",
+      "dependsOn": [
+        "aiohttp-5@3.14.4"
+      ]
+    },
+    {
+      "ref": "gitdb-52@4.0.12",
+      "dependsOn": [
+        "smmap-227@5.0.2"
+      ]
+    },
+    {
+      "ref": "gitpython-53@3.2.1",
+      "dependsOn": [
+        "gitdb-52@4.0.12"
+      ]
+    },
+    {
+      "ref": "google-api-core-54@2.25.2",
+      "dependsOn": [
+        "google-auth-55@2.62.0",
+        "googleapis-common-protos-64@1.74.0",
+        "grpcio-67@1.80.0",
+        "grpcio-status-68@1.71.2",
+        "proto-plus-175@1.28.2",
+        "protobuf-176@5.29.6",
+        "requests-211@2.33.0"
+      ]
+    },
+    {
+      "ref": "google-auth-55@2.62.0",
+      "dependsOn": [
+        "cryptography-33@50.0.0",
+        "pyasn1-modules-181@0.4.2",
+        "requests-211@2.33.0"
+      ]
+    },
+    {
+      "ref": "google-cloud-aiplatform-56@1.148.1",
+      "dependsOn": [
+        "docstring-parser-42@0.17.0",
+        "google-api-core-54@2.25.2",
+        "google-auth-55@2.62.0",
+        "google-cloud-bigquery-57@3.42.3",
+        "google-cloud-resource-manager-59@1.18.0",
+        "google-cloud-storage-60@3.4.1",
+        "google-genai-62@1.75.0",
+        "packaging-165@26.3",
+        "proto-plus-175@1.28.2",
+        "protobuf-176@5.29.6",
+        "pydantic-184@2.12.5",
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "google-cloud-bigquery-57@3.42.3",
+      "dependsOn": [
+        "google-api-core-54@2.25.2",
+        "google-auth-55@2.62.0",
+        "google-cloud-core-58@2.6.0",
+        "google-resumable-media-63@2.11.0",
+        "packaging-165@26.3",
+        "python-dateutil-196@2.9.0.post0",
+        "requests-211@2.33.0"
+      ]
+    },
+    {
+      "ref": "google-cloud-core-58@2.6.0",
+      "dependsOn": [
+        "google-api-core-54@2.25.2",
+        "google-auth-55@2.62.0"
+      ]
+    },
+    {
+      "ref": "google-cloud-resource-manager-59@1.18.0",
+      "dependsOn": [
+        "google-api-core-54@2.25.2",
+        "google-auth-55@2.62.0",
+        "grpc-google-iam-v1-66@0.14.4",
+        "grpcio-67@1.80.0",
+        "proto-plus-175@1.28.2",
+        "protobuf-176@5.29.6"
+      ]
+    },
+    {
+      "ref": "google-cloud-storage-60@3.4.1",
+      "dependsOn": [
+        "google-api-core-54@2.25.2",
+        "google-auth-55@2.62.0",
+        "google-cloud-core-58@2.6.0",
+        "google-crc32c-61@1.9.0",
+        "google-resumable-media-63@2.11.0",
+        "requests-211@2.33.0"
+      ]
+    },
+    {
+      "ref": "google-crc32c-61@1.9.0"
+    },
+    {
+      "ref": "google-genai-62@1.75.0",
+      "dependsOn": [
+        "anyio-12@4.14.2",
+        "distro-41@1.9.0",
+        "google-auth-55@2.62.0",
+        "httpx-78@0.28.1",
+        "pydantic-184@2.12.5",
+        "requests-211@2.33.0",
+        "sniffio-228@1.3.1",
+        "tenacity-237@9.1.2",
+        "typing-extensions-256@4.15.0",
+        "websockets-265@16.0"
+      ]
+    },
+    {
+      "ref": "google-resumable-media-63@2.11.0",
+      "dependsOn": [
+        "google-crc32c-61@1.9.0"
+      ]
+    },
+    {
+      "ref": "googleapis-common-protos-64@1.74.0",
+      "dependsOn": [
+        "grpcio-67@1.80.0",
+        "protobuf-176@5.29.6"
+      ]
+    },
+    {
+      "ref": "greenlet-65@3.4.0"
+    },
+    {
+      "ref": "grpc-google-iam-v1-66@0.14.4",
+      "dependsOn": [
+        "googleapis-common-protos-64@1.74.0",
+        "grpcio-67@1.80.0",
+        "protobuf-176@5.29.6"
+      ]
+    },
+    {
+      "ref": "grpcio-67@1.80.0",
+      "dependsOn": [
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "grpcio-status-68@1.71.2",
+      "dependsOn": [
+        "googleapis-common-protos-64@1.74.0",
+        "grpcio-67@1.80.0",
+        "protobuf-176@5.29.6"
+      ]
+    },
+    {
+      "ref": "gunicorn-69@26.0.0",
+      "dependsOn": [
+        "packaging-165@26.3"
+      ]
+    },
+    {
+      "ref": "h11-70@0.16.0"
+    },
+    {
+      "ref": "h2-71@4.4.1",
+      "dependsOn": [
+        "hpack-74@4.2.0",
+        "hyperframe-83@6.1.0"
+      ]
+    },
+    {
+      "ref": "hf-xet-72@1.6.0"
+    },
+    {
+      "ref": "hnswlib-73@0.8.0",
+      "dependsOn": [
+        "numpy-129@2.4.1"
+      ]
+    },
+    {
+      "ref": "hpack-74@4.2.0"
+    },
+    {
+      "ref": "htmldate-75@1.9.4",
+      "dependsOn": [
+        "charset-normalizer-26@3.4.4",
+        "dateparser-38@1.2.2",
+        "lxml-111@6.1.1",
+        "python-dateutil-196@2.9.0.post0",
+        "urllib3-260@2.8.0"
+      ]
+    },
+    {
+      "ref": "httpcore-76@1.0.9",
+      "dependsOn": [
+        "certifi-23@2026.10.19",
+        "h11-70@0.16.0"
+      ]
+    },
+    {
+      "ref": "httpcore2-77@2.16.0",
+      "dependsOn": [
+        "h11-70@0.16.0",
+        "truststore-254@0.10.4"
+      ]
+    },
+    {
+      "ref": "httpx-78@0.28.1",
+      "dependsOn": [
+        "anyio-12@4.14.2",
+        "certifi-23@2026.10.19",
+        "h2-71@4.4.1",
+        "httpcore-76@1.0.9",
+        "idna-85@3.20",
+        "socksio-229@1.0.0"
+      ]
+    },
+    {
+      "ref": "httpx2-79@2.16.0",
+      "dependsOn": [
+        "anyio-12@4.14.2",
+        "httpcore2-77@2.16.0",
+        "httpx2-jsfetch-80@1.0",
+        "idna-85@3.20",
+        "truststore-254@0.10.4",
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "httpx2-jsfetch-80@1.0"
+    },
+    {
+      "ref": "huggingface-hub-81@1.16.1",
+      "dependsOn": [
+        "filelock-48@4.3.0",
+        "fsspec-51@2026.6.0",
+        "hf-xet-72@1.6.0",
+        "httpx-78@0.28.1",
+        "packaging-165@26.3",
+        "pyyaml-204@6.0.3",
+        "tqdm-245@4.67.1",
+        "typer-255@0.21.1",
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "humanfriendly-82@10.0"
+    },
+    {
+      "ref": "hyperframe-83@6.1.0"
+    },
+    {
+      "ref": "identify-84@2.6.16"
+    },
+    {
+      "ref": "idna-85@3.20"
+    },
+    {
+      "ref": "importlib-metadata-86@8.7.1",
+      "dependsOn": [
+        "zipp-272@3.23.0"
+      ]
+    },
+    {
+      "ref": "iniconfig-87@2.3.0"
+    },
+    {
+      "ref": "jinja2-88@3.1.6",
+      "dependsOn": [
+        "markupsafe-115@3.0.3"
+      ]
+    },
+    {
+      "ref": "jiter-89@0.12.0"
+    },
+    {
+      "ref": "jmespath-90@1.1.0"
+    },
+    {
+      "ref": "joblib-91@1.5.3"
+    },
+    {
+      "ref": "jsonpatch-92@1.33",
+      "dependsOn": [
+        "jsonpointer-93@3.0.0"
+      ]
+    },
+    {
+      "ref": "jsonpointer-93@3.0.0"
+    },
+    {
+      "ref": "jsonref-94@1.1.0"
+    },
+    {
+      "ref": "jsonschema-95@4.26.0",
+      "dependsOn": [
+        "attrs-15@25.4.0",
+        "jsonschema-specifications-96@2025.9.1",
+        "referencing-209@0.37.0",
+        "rpds-py-215@0.30.0"
+      ]
+    },
+    {
+      "ref": "jsonschema-specifications-96@2025.9.1",
+      "dependsOn": [
+        "referencing-209@0.37.0"
+      ]
+    },
+    {
+      "ref": "justext-97@3.0.2",
+      "dependsOn": [
+        "lxml-111@6.1.1"
+      ]
+    },
+    {
+      "ref": "langchain-core-98@1.6.1",
+      "dependsOn": [
+        "httpx-78@0.28.1",
+        "jsonpatch-92@1.33",
+        "langchain-protocol-101@0.0.19",
+        "langsmith-106@0.9.3",
+        "packaging-165@26.3",
+        "pydantic-184@2.12.5",
+        "pyyaml-204@6.0.3",
+        "tenacity-237@9.1.2",
+        "typing-extensions-256@4.15.0",
+        "uuid-utils-261@0.14.0"
+      ]
+    },
+    {
+      "ref": "langchain-ollama-99@1.0.1",
+      "dependsOn": [
+        "langchain-core-98@1.6.1",
+        "ollama-145@0.6.1"
+      ]
+    },
+    {
+      "ref": "langchain-openai-100@1.2.2",
+      "dependsOn": [
+        "langchain-core-98@1.6.1",
+        "openai-149@2.41.0",
+        "tiktoken-239@0.12.0"
+      ]
+    },
+    {
+      "ref": "langchain-protocol-101@0.0.19",
+      "dependsOn": [
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "langgraph-102@1.2.19",
+      "dependsOn": [
+        "langchain-core-98@1.6.1",
+        "langgraph-checkpoint-103@4.3.1",
+        "langgraph-prebuilt-104@1.1.0",
+        "langgraph-sdk-105@0.4.11",
+        "pydantic-184@2.12.5",
+        "xxhash-270@3.6.0"
+      ]
+    },
+    {
+      "ref": "langgraph-checkpoint-103@4.3.1",
+      "dependsOn": [
+        "langchain-core-98@1.6.1",
+        "ormsgpack-164@1.12.2"
+      ]
+    },
+    {
+      "ref": "langgraph-prebuilt-104@1.1.0",
+      "dependsOn": [
+        "langchain-core-98@1.6.1",
+        "langgraph-checkpoint-103@4.3.1"
+      ]
+    },
+    {
+      "ref": "langgraph-sdk-105@0.4.11",
+      "dependsOn": [
+        "httpx-78@0.28.1",
+        "langchain-core-98@1.6.1",
+        "langchain-protocol-101@0.0.19",
+        "orjson-163@3.11.6",
+        "websockets-265@16.0"
+      ]
+    },
+    {
+      "ref": "langsmith-106@0.9.3",
+      "dependsOn": [
+        "anyio-12@4.14.2",
+        "distro-41@1.9.0",
+        "httpx-78@0.28.1",
+        "orjson-163@3.11.6",
+        "packaging-165@26.3",
+        "pydantic-184@2.12.5",
+        "requests-211@2.33.0",
+        "requests-toolbelt-212@1.0.0",
+        "sniffio-228@1.3.1",
+        "typing-extensions-256@4.15.0",
+        "uuid-utils-261@0.14.0",
+        "websockets-265@16.0",
+        "xxhash-270@3.6.0",
+        "zstandard-273@0.25.0"
+      ]
+    },
+    {
+      "ref": "librt-107@0.7.8"
+    },
+    {
+      "ref": "litellm-108@1.101.3",
+      "dependsOn": [
+        "aiohttp-5@3.14.4",
+        "boto3-21@1.43.96",
+        "click-27@8.5.0",
+        "fastuuid-47@0.14.0",
+        "httpx-78@0.28.1",
+        "importlib-metadata-86@8.7.1",
+        "jinja2-88@3.1.6",
+        "jsonschema-95@4.26.0",
+        "openai-149@2.41.0",
+        "pydantic-184@2.12.5",
+        "pydantic-settings-186@2.14.2",
+        "python-dotenv-198@1.2.2",
+        "tiktoken-239@0.12.0",
+        "tokenizers-241@0.22.2"
+      ]
+    },
+    {
+      "ref": "loguru-109@0.7.3",
+      "dependsOn": [
+        "colorama-28@0.4.6",
+        "win32-setctime-266@1.2.0"
+      ]
+    },
+    {
+      "ref": "lupa-110@2.8"
+    },
+    {
+      "ref": "lxml-111@6.1.1",
+      "dependsOn": [
+        "lxml-html-clean-112@0.4.7"
+      ]
+    },
+    {
+      "ref": "lxml-html-clean-112@0.4.7",
+      "dependsOn": [
+        "lxml-111@6.1.1"
+      ]
+    },
+    {
+      "ref": "magika-113@0.6.2",
+      "dependsOn": [
+        "click-27@8.5.0",
+        "numpy-129@2.4.1",
+        "onnxruntime-147@1.23.2",
+        "onnxruntime-148@1.26.0",
+        "python-dotenv-198@1.2.2"
+      ]
+    },
+    {
+      "ref": "markdown-it-py-114@4.0.0",
+      "dependsOn": [
+        "mdurl-118@0.1.2"
+      ]
+    },
+    {
+      "ref": "markupsafe-115@3.0.3"
+    },
+    {
+      "ref": "mcp-116@2.3.0",
+      "dependsOn": [
+        "anyio-12@4.14.2",
+        "httpx2-79@2.16.0",
+        "jsonschema-95@4.26.0",
+        "mcp-types-117@2.3.0",
+        "opentelemetry-api-153@1.45.2",
+        "pydantic-184@2.12.5",
+        "pyjwt-188@2.15.1",
+        "python-multipart-199@0.0.31",
+        "pywin32-203@311",
+        "sse-starlette-233@3.2.0",
+        "starlette-234@1.3.1",
+        "typing-extensions-256@4.15.0",
+        "typing-inspection-257@0.4.2",
+        "uvicorn-262@0.40.0"
+      ]
+    },
+    {
+      "ref": "mcp-types-117@2.3.0",
+      "dependsOn": [
+        "pydantic-184@2.12.5",
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "mdurl-118@0.1.2"
+    },
+    {
+      "ref": "mem0ai-119@2.2.1",
+      "dependsOn": [
+        "httpx-78@0.28.1",
+        "openai-149@2.41.0",
+        "posthog-172@7.79.0",
+        "protobuf-176@5.29.6",
+        "pydantic-184@2.12.5",
+        "pytz-202@2025.2",
+        "qdrant-client-205@1.17.1",
+        "sqlalchemy-231@2.0.49"
+      ]
+    },
+    {
+      "ref": "mmh3-120@5.2.1"
+    },
+    {
+      "ref": "mpmath-121@1.3.0"
+    },
+    {
+      "ref": "multidict-122@6.9.1"
+    },
+    {
+      "ref": "multiprocess-123@0.70.18",
+      "dependsOn": [
+        "dill-39@0.4.0"
+      ]
+    },
+    {
+      "ref": "mypy-124@1.19.1",
+      "dependsOn": [
+        "librt-107@0.7.8",
+        "mypy-extensions-125@1.1.0",
+        "pathspec-167@1.0.4",
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "mypy-extensions-125@1.1.0"
+    },
+    {
+      "ref": "neo4j-126@6.1.0",
+      "dependsOn": [
+        "pytz-202@2025.2"
+      ]
+    },
+    {
+      "ref": "networkx-127@3.6.1"
+    },
+    {
+      "ref": "nodeenv-128@1.10.0"
+    },
+    {
+      "ref": "numpy-129@2.4.1"
+    },
+    {
+      "ref": "nvidia-cublas-130@13.1.1.3",
+      "dependsOn": [
+        "nvidia-cuda-nvrtc-132@13.0.88"
+      ]
+    },
+    {
+      "ref": "nvidia-cuda-cupti-131@13.0.85"
+    },
+    {
+      "ref": "nvidia-cuda-nvrtc-132@13.0.88"
+    },
+    {
+      "ref": "nvidia-cuda-runtime-133@13.0.96"
+    },
+    {
+      "ref": "nvidia-cudnn-cu13-134@9.20.0.48",
+      "dependsOn": [
+        "nvidia-cublas-130@13.1.1.3"
+      ]
+    },
+    {
+      "ref": "nvidia-cufft-135@12.0.0.61",
+      "dependsOn": [
+        "nvidia-nvjitlink-142@13.0.88"
+      ]
+    },
+    {
+      "ref": "nvidia-cufile-136@1.15.1.6"
+    },
+    {
+      "ref": "nvidia-curand-137@10.4.0.35"
+    },
+    {
+      "ref": "nvidia-cusolver-138@12.0.4.66",
+      "dependsOn": [
+        "nvidia-cublas-130@13.1.1.3",
+        "nvidia-cusparse-139@12.6.3.3",
+        "nvidia-nvjitlink-142@13.0.88"
+      ]
+    },
+    {
+      "ref": "nvidia-cusparse-139@12.6.3.3",
+      "dependsOn": [
+        "nvidia-nvjitlink-142@13.0.88"
+      ]
+    },
+    {
+      "ref": "nvidia-cusparselt-cu13-140@0.8.1"
+    },
+    {
+      "ref": "nvidia-nccl-cu13-141@2.29.7"
+    },
+    {
+      "ref": "nvidia-nvjitlink-142@13.0.88"
+    },
+    {
+      "ref": "nvidia-nvshmem-cu13-143@3.4.5"
+    },
+    {
+      "ref": "nvidia-nvtx-144@13.0.85"
+    },
+    {
+      "ref": "ollama-145@0.6.1",
+      "dependsOn": [
+        "httpx-78@0.28.1",
+        "pydantic-184@2.12.5"
+      ]
+    },
+    {
+      "ref": "omegaconf-146@2.3.0",
+      "dependsOn": [
+        "antlr4-python3-runtime-10@4.9.3",
+        "pyyaml-204@6.0.3"
+      ]
+    },
+    {
+      "ref": "onnxruntime-147@1.23.2",
+      "dependsOn": [
+        "coloredlogs-29@15.0.1",
+        "flatbuffers-49@25.12.19",
+        "numpy-129@2.4.1",
+        "packaging-165@26.3",
+        "protobuf-176@5.29.6",
+        "sympy-236@1.14.0"
+      ]
+    },
+    {
+      "ref": "onnxruntime-148@1.26.0",
+      "dependsOn": [
+        "flatbuffers-49@25.12.19",
+        "numpy-129@2.4.1",
+        "packaging-165@26.3",
+        "protobuf-176@5.29.6"
+      ]
+    },
+    {
+      "ref": "openai-149@2.41.0",
+      "dependsOn": [
+        "anyio-12@4.14.2",
+        "distro-41@1.9.0",
+        "httpx-78@0.28.1",
+        "jiter-89@0.12.0",
+        "pydantic-184@2.12.5",
+        "sniffio-228@1.3.1",
+        "tqdm-245@4.67.1",
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "opencv-python-150@4.13.0.92",
+      "dependsOn": [
+        "numpy-129@2.4.1"
+      ]
+    },
+    {
+      "ref": "openpyxl-151@3.1.5",
+      "dependsOn": [
+        "et-xmlfile-43@2.0.0"
+      ]
+    },
+    {
+      "ref": "openresponses-types-152@2.3.0.post1",
+      "dependsOn": [
+        "pydantic-184@2.12.5"
+      ]
+    },
+    {
+      "ref": "opentelemetry-api-153@1.45.2",
+      "dependsOn": [
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "opentelemetry-exporter-http-transport-154@0.66b1",
+      "dependsOn": [
+        "opentelemetry-api-153@1.45.2",
+        "requests-211@2.33.0"
+      ]
+    },
+    {
+      "ref": "opentelemetry-exporter-otlp-common-155@0.66b1",
+      "dependsOn": [
+        "opentelemetry-sdk-161@1.45.2"
+      ]
+    },
+    {
+      "ref": "opentelemetry-exporter-otlp-proto-common-156@1.45.1",
+      "dependsOn": [
+        "opentelemetry-proto-160@1.45.1"
+      ]
+    },
+    {
+      "ref": "opentelemetry-exporter-otlp-proto-http-157@1.45.1",
+      "dependsOn": [
+        "googleapis-common-protos-64@1.74.0",
+        "opentelemetry-api-153@1.45.2",
+        "opentelemetry-exporter-http-transport-154@0.66b1",
+        "opentelemetry-exporter-otlp-common-155@0.66b1",
+        "opentelemetry-exporter-otlp-proto-common-156@1.45.1",
+        "opentelemetry-proto-160@1.45.1",
+        "opentelemetry-sdk-161@1.45.2",
+        "requests-211@2.33.0",
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "opentelemetry-instrumentation-158@0.66b2",
+      "dependsOn": [
+        "opentelemetry-api-153@1.45.2",
+        "opentelemetry-semantic-conventions-162@0.66b2",
+        "packaging-165@26.3",
+        "wrapt-267@1.17.3"
+      ]
+    },
+    {
+      "ref": "opentelemetry-instrumentation-threading-159@0.66b2",
+      "dependsOn": [
+        "opentelemetry-api-153@1.45.2",
+        "opentelemetry-instrumentation-158@0.66b2",
+        "wrapt-267@1.17.3"
+      ]
+    },
+    {
+      "ref": "opentelemetry-proto-160@1.45.1",
+      "dependsOn": [
+        "protobuf-176@5.29.6"
+      ]
+    },
+    {
+      "ref": "opentelemetry-sdk-161@1.45.2",
+      "dependsOn": [
+        "opentelemetry-api-153@1.45.2",
+        "opentelemetry-semantic-conventions-162@0.66b2",
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "opentelemetry-semantic-conventions-162@0.66b2",
+      "dependsOn": [
+        "opentelemetry-api-153@1.45.2",
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "orjson-163@3.11.6"
+    },
+    {
+      "ref": "ormsgpack-164@1.12.2"
+    },
+    {
+      "ref": "packaging-165@26.3"
+    },
+    {
+      "ref": "pandas-166@3.0.0",
+      "dependsOn": [
+        "numpy-129@2.4.1",
+        "python-dateutil-196@2.9.0.post0",
+        "tzdata-258@2025.3"
+      ]
+    },
+    {
+      "ref": "pathspec-167@1.0.4"
+    },
+    {
+      "ref": "pillow-168@13.0.0"
+    },
+    {
+      "ref": "platformdirs-169@4.5.1"
+    },
+    {
+      "ref": "pluggy-170@1.6.0"
+    },
+    {
+      "ref": "portalocker-171@2.7.0",
+      "dependsOn": [
+        "pywin32-203@311"
+      ]
+    },
+    {
+      "ref": "posthog-172@7.79.0",
+      "dependsOn": [
+        "backoff-20@2.2.1",
+        "distro-41@1.9.0",
+        "requests-211@2.33.0",
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "pre-commit-173@4.5.1",
+      "dependsOn": [
+        "cfgv-25@3.5.0",
+        "identify-84@2.6.16",
+        "nodeenv-128@1.10.0",
+        "pyyaml-204@6.0.3",
+        "virtualenv-263@21.14.13"
+      ]
+    },
+    {
+      "ref": "preflight-context-1@0.45.0",
+      "dependsOn": [
+        "accelerate-2@1.15.0",
+        "agno-3@2.6.6",
+        "anthropic-9@0.76.0",
+        "any-llm-sdk-11@1.12.1",
+        "ast-grep-cli-13@0.42.1",
+        "autogen-agentchat-16@0.7.5",
+        "boto3-21@1.43.96",
+        "botocore-22@1.43.96",
+        "click-27@8.5.0",
+        "cryptography-33@50.0.0",
+        "datasets-37@5.0.1",
+        "fakeredis-44@2.40.0",
+        "fastapi-45@0.136.3",
+        "fastembed-46@0.8.0",
+        "filelock-48@4.3.0",
+        "google-cloud-aiplatform-56@1.148.1",
+        "gunicorn-69@26.0.0",
+        "hf-xet-72@1.6.0",
+        "hnswlib-73@0.8.0",
+        "httpx-78@0.28.1",
+        "huggingface-hub-81@1.16.1",
+        "jinja2-88@3.1.6",
+        "jsonschema-95@4.26.0",
+        "langchain-core-98@1.6.1",
+        "langchain-ollama-99@1.0.1",
+        "langchain-openai-100@1.2.2",
+        "langgraph-102@1.2.19",
+        "litellm-108@1.101.3",
+        "magika-113@0.6.2",
+        "mcp-116@2.3.0",
+        "mem0ai-119@2.2.1",
+        "mypy-124@1.19.1",
+        "neo4j-126@6.1.0",
+        "numpy-129@2.4.1",
+        "ollama-145@0.6.1",
+        "onnxruntime-147@1.23.2",
+        "onnxruntime-148@1.26.0",
+        "openai-149@2.41.0",
+        "openpyxl-151@3.1.5",
+        "opentelemetry-api-153@1.45.2",
+        "opentelemetry-exporter-otlp-proto-http-157@1.45.1",
+        "opentelemetry-sdk-161@1.45.2",
+        "orjson-163@3.11.6",
+        "pillow-168@13.0.0",
+        "pre-commit-173@4.5.1",
+        "pydantic-184@2.12.5",
+        "pystray-192@0.19.5",
+        "pytest-193@9.0.3",
+        "pytest-asyncio-194@1.3.0",
+        "pytest-cov-195@7.0.0",
+        "python-socks-200@3.2.0",
+        "pyyaml-204@6.0.3",
+        "qdrant-client-205@1.17.1",
+        "rapidocr-206@3.8.1",
+        "rapidocr-onnxruntime-207@1.4.4",
+        "redis-208@8.1.0",
+        "respx-213@0.23.1",
+        "rich-214@14.3.1",
+        "ruff-216@0.17.4",
+        "scikit-learn-219@1.8.0",
+        "sentence-transformers-221@6.0.1",
+        "sentencepiece-222@0.2.1",
+        "sqlite-vec-232@0.1.9",
+        "starlette-234@1.3.1",
+        "strands-agents-235@1.63.0",
+        "tiktoken-239@0.12.0",
+        "tomlkit-243@0.15.2",
+        "torch-244@2.13.0",
+        "trafilatura-246@2.0.0",
+        "transformers-247@5.13.1",
+        "tree-sitter-248@0.26.0",
+        "tree-sitter-language-pack-251@0.13.0",
+        "truststore-254@0.10.4",
+        "uvicorn-262@0.40.0",
+        "watchdog-264@6.0.0",
+        "websockets-265@16.0",
+        "xlrd-268@2.0.2",
+        "xlwt-269@1.3.0",
+        "zstandard-273@0.25.0"
+      ]
+    },
+    {
+      "ref": "propcache-174@0.4.1"
+    },
+    {
+      "ref": "proto-plus-175@1.28.2",
+      "dependsOn": [
+        "protobuf-176@5.29.6"
+      ]
+    },
+    {
+      "ref": "protobuf-176@5.29.6"
+    },
+    {
+      "ref": "psutil-177@7.2.1"
+    },
+    {
+      "ref": "py-rust-stemmers-178@0.1.5"
+    },
+    {
+      "ref": "pyarrow-179@23.0.1"
+    },
+    {
+      "ref": "pyasn1-180@0.6.5"
+    },
+    {
+      "ref": "pyasn1-modules-181@0.4.2",
+      "dependsOn": [
+        "pyasn1-180@0.6.5"
+      ]
+    },
+    {
+      "ref": "pyclipper-182@1.4.0"
+    },
+    {
+      "ref": "pycparser-183@3.0"
+    },
+    {
+      "ref": "pydantic-184@2.12.5",
+      "dependsOn": [
+        "annotated-types-8@0.7.0",
+        "pydantic-core-185@2.41.5",
+        "typing-extensions-256@4.15.0",
+        "typing-inspection-257@0.4.2"
+      ]
+    },
+    {
+      "ref": "pydantic-core-185@2.41.5",
+      "dependsOn": [
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "pydantic-settings-186@2.14.2",
+      "dependsOn": [
+        "pydantic-184@2.12.5",
+        "python-dotenv-198@1.2.2",
+        "typing-inspection-257@0.4.2"
+      ]
+    },
+    {
+      "ref": "pygments-187@2.20.0"
+    },
+    {
+      "ref": "pyjwt-188@2.15.1",
+      "dependsOn": [
+        "cryptography-33@50.0.0"
+      ]
+    },
+    {
+      "ref": "pyobjc-core-189@13.0"
+    },
+    {
+      "ref": "pyobjc-framework-cocoa-190@13.0",
+      "dependsOn": [
+        "pyobjc-core-189@13.0"
+      ]
+    },
+    {
+      "ref": "pyobjc-framework-quartz-191@13.0",
+      "dependsOn": [
+        "pyobjc-core-189@13.0",
+        "pyobjc-framework-cocoa-190@13.0"
+      ]
+    },
+    {
+      "ref": "pystray-192@0.19.5",
+      "dependsOn": [
+        "pillow-168@13.0.0",
+        "pyobjc-framework-quartz-191@13.0",
+        "python-xlib-201@0.33",
+        "six-226@1.17.0"
+      ]
+    },
+    {
+      "ref": "pytest-193@9.0.3",
+      "dependsOn": [
+        "colorama-28@0.4.6",
+        "iniconfig-87@2.3.0",
+        "packaging-165@26.3",
+        "pluggy-170@1.6.0",
+        "pygments-187@2.20.0"
+      ]
+    },
+    {
+      "ref": "pytest-asyncio-194@1.3.0",
+      "dependsOn": [
+        "pytest-193@9.0.3",
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "pytest-cov-195@7.0.0",
+      "dependsOn": [
+        "coverage-32@7.13.2",
+        "pluggy-170@1.6.0",
+        "pytest-193@9.0.3"
+      ]
+    },
+    {
+      "ref": "python-dateutil-196@2.9.0.post0",
+      "dependsOn": [
+        "six-226@1.17.0"
+      ]
+    },
+    {
+      "ref": "python-discovery-197@1.6.1",
+      "dependsOn": [
+        "filelock-48@4.3.0"
+      ]
+    },
+    {
+      "ref": "python-dotenv-198@1.2.2"
+    },
+    {
+      "ref": "python-multipart-199@0.0.31"
+    },
+    {
+      "ref": "python-socks-200@3.2.0"
+    },
+    {
+      "ref": "python-xlib-201@0.33",
+      "dependsOn": [
+        "six-226@1.17.0"
+      ]
+    },
+    {
+      "ref": "pytz-202@2025.2"
+    },
+    {
+      "ref": "pywin32-203@311"
+    },
+    {
+      "ref": "pyyaml-204@6.0.3"
+    },
+    {
+      "ref": "qdrant-client-205@1.17.1",
+      "dependsOn": [
+        "grpcio-67@1.80.0",
+        "httpx-78@0.28.1",
+        "numpy-129@2.4.1",
+        "portalocker-171@2.7.0",
+        "protobuf-176@5.29.6",
+        "pydantic-184@2.12.5",
+        "urllib3-260@2.8.0"
+      ]
+    },
+    {
+      "ref": "rapidocr-206@3.8.1",
+      "dependsOn": [
+        "colorlog-30@6.10.1",
+        "numpy-129@2.4.1",
+        "omegaconf-146@2.3.0",
+        "opencv-python-150@4.13.0.92",
+        "pillow-168@13.0.0",
+        "pyclipper-182@1.4.0",
+        "pyyaml-204@6.0.3",
+        "requests-211@2.33.0",
+        "shapely-224@2.1.2",
+        "six-226@1.17.0",
+        "tqdm-245@4.67.1"
+      ]
+    },
+    {
+      "ref": "rapidocr-onnxruntime-207@1.4.4",
+      "dependsOn": [
+        "numpy-129@2.4.1",
+        "onnxruntime-147@1.23.2",
+        "onnxruntime-148@1.26.0",
+        "opencv-python-150@4.13.0.92",
+        "pillow-168@13.0.0",
+        "pyclipper-182@1.4.0",
+        "pyyaml-204@6.0.3",
+        "shapely-224@2.1.2",
+        "six-226@1.17.0",
+        "tqdm-245@4.67.1"
+      ]
+    },
+    {
+      "ref": "redis-208@8.1.0",
+      "dependsOn": [
+        "async-timeout-14@5.0.1"
+      ]
+    },
+    {
+      "ref": "referencing-209@0.37.0",
+      "dependsOn": [
+        "attrs-15@25.4.0",
+        "rpds-py-215@0.30.0",
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "regex-210@2026.1.15"
+    },
+    {
+      "ref": "requests-211@2.33.0",
+      "dependsOn": [
+        "certifi-23@2026.10.19",
+        "charset-normalizer-26@3.4.4",
+        "idna-85@3.20",
+        "urllib3-260@2.8.0"
+      ]
+    },
+    {
+      "ref": "requests-toolbelt-212@1.0.0",
+      "dependsOn": [
+        "requests-211@2.33.0"
+      ]
+    },
+    {
+      "ref": "respx-213@0.23.1",
+      "dependsOn": [
+        "httpx-78@0.28.1"
+      ]
+    },
+    {
+      "ref": "rich-214@14.3.1",
+      "dependsOn": [
+        "markdown-it-py-114@4.0.0",
+        "pygments-187@2.20.0"
+      ]
+    },
+    {
+      "ref": "rpds-py-215@0.30.0"
+    },
+    {
+      "ref": "ruff-216@0.17.4"
+    },
+    {
+      "ref": "s3transfer-217@0.19.2",
+      "dependsOn": [
+        "botocore-22@1.43.96"
+      ]
+    },
+    {
+      "ref": "safetensors-218@0.8.0"
+    },
+    {
+      "ref": "scikit-learn-219@1.8.0",
+      "dependsOn": [
+        "joblib-91@1.5.3",
+        "numpy-129@2.4.1",
+        "scipy-220@1.17.0",
+        "threadpoolctl-238@3.6.0"
+      ]
+    },
+    {
+      "ref": "scipy-220@1.17.0",
+      "dependsOn": [
+        "numpy-129@2.4.1"
+      ]
+    },
+    {
+      "ref": "sentence-transformers-221@6.0.1",
+      "dependsOn": [
+        "huggingface-hub-81@1.16.1",
+        "numpy-129@2.4.1",
+        "scikit-learn-219@1.8.0",
+        "scipy-220@1.17.0",
+        "tokenizers-241@0.22.2",
+        "torch-244@2.13.0",
+        "tqdm-245@4.67.1",
+        "transformers-247@5.13.1",
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "sentencepiece-222@0.2.1"
+    },
+    {
+      "ref": "setuptools-223@84.2.1"
+    },
+    {
+      "ref": "shapely-224@2.1.2",
+      "dependsOn": [
+        "numpy-129@2.4.1"
+      ]
+    },
+    {
+      "ref": "shellingham-225@1.5.4"
+    },
+    {
+      "ref": "six-226@1.17.0"
+    },
+    {
+      "ref": "smmap-227@5.0.2"
+    },
+    {
+      "ref": "sniffio-228@1.3.1"
+    },
+    {
+      "ref": "socksio-229@1.0.0"
+    },
+    {
+      "ref": "sortedcontainers-230@2.4.0"
+    },
+    {
+      "ref": "sqlalchemy-231@2.0.49",
+      "dependsOn": [
+        "greenlet-65@3.4.0",
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "sqlite-vec-232@0.1.9"
+    },
+    {
+      "ref": "sse-starlette-233@3.2.0",
+      "dependsOn": [
+        "anyio-12@4.14.2",
+        "starlette-234@1.3.1"
+      ]
+    },
+    {
+      "ref": "starlette-234@1.3.1",
+      "dependsOn": [
+        "anyio-12@4.14.2",
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "strands-agents-235@1.63.0",
+      "dependsOn": [
+        "boto3-21@1.43.96",
+        "botocore-22@1.43.96",
+        "docstring-parser-42@0.17.0",
+        "httpx-78@0.28.1",
+        "jsonschema-95@4.26.0",
+        "mcp-116@2.3.0",
+        "opentelemetry-api-153@1.45.2",
+        "opentelemetry-instrumentation-threading-159@0.66b2",
+        "opentelemetry-sdk-161@1.45.2",
+        "pydantic-184@2.12.5",
+        "pyyaml-204@6.0.3",
+        "typing-extensions-256@4.15.0",
+        "watchdog-264@6.0.0"
+      ]
+    },
+    {
+      "ref": "sympy-236@1.14.0",
+      "dependsOn": [
+        "mpmath-121@1.3.0"
+      ]
+    },
+    {
+      "ref": "tenacity-237@9.1.2"
+    },
+    {
+      "ref": "threadpoolctl-238@3.6.0"
+    },
+    {
+      "ref": "tiktoken-239@0.12.0",
+      "dependsOn": [
+        "regex-210@2026.1.15",
+        "requests-211@2.33.0"
+      ]
+    },
+    {
+      "ref": "tld-240@0.13.1"
+    },
+    {
+      "ref": "tokenizers-241@0.22.2",
+      "dependsOn": [
+        "huggingface-hub-81@1.16.1"
+      ]
+    },
+    {
+      "ref": "tomli-242@2.0.2"
+    },
+    {
+      "ref": "tomlkit-243@0.15.2"
+    },
+    {
+      "ref": "torch-244@2.13.0",
+      "dependsOn": [
+        "cuda-bindings-34@13.3.1",
+        "cuda-toolkit-36@13.0.3.0",
+        "filelock-48@4.3.0",
+        "fsspec-51@2026.6.0",
+        "jinja2-88@3.1.6",
+        "networkx-127@3.6.1",
+        "nvidia-cudnn-cu13-134@9.20.0.48",
+        "nvidia-cusparselt-cu13-140@0.8.1",
+        "nvidia-nccl-cu13-141@2.29.7",
+        "nvidia-nvshmem-cu13-143@3.4.5",
+        "setuptools-223@84.2.1",
+        "sympy-236@1.14.0",
+        "triton-253@3.7.1",
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "tqdm-245@4.67.1",
+      "dependsOn": [
+        "colorama-28@0.4.6"
+      ]
+    },
+    {
+      "ref": "trafilatura-246@2.0.0",
+      "dependsOn": [
+        "certifi-23@2026.10.19",
+        "charset-normalizer-26@3.4.4",
+        "courlan-31@1.3.2",
+        "htmldate-75@1.9.4",
+        "justext-97@3.0.2",
+        "lxml-111@6.1.1",
+        "urllib3-260@2.8.0"
+      ]
+    },
+    {
+      "ref": "transformers-247@5.13.1",
+      "dependsOn": [
+        "huggingface-hub-81@1.16.1",
+        "numpy-129@2.4.1",
+        "packaging-165@26.3",
+        "pyyaml-204@6.0.3",
+        "regex-210@2026.1.15",
+        "safetensors-218@0.8.0",
+        "tokenizers-241@0.22.2",
+        "tqdm-245@4.67.1",
+        "typer-255@0.21.1"
+      ]
+    },
+    {
+      "ref": "tree-sitter-248@0.26.0"
+    },
+    {
+      "ref": "tree-sitter-c-sharp-249@0.23.1"
+    },
+    {
+      "ref": "tree-sitter-embedded-template-250@0.25.0"
+    },
+    {
+      "ref": "tree-sitter-language-pack-251@0.13.0",
+      "dependsOn": [
+        "tree-sitter-248@0.26.0",
+        "tree-sitter-c-sharp-249@0.23.1",
+        "tree-sitter-embedded-template-250@0.25.0",
+        "tree-sitter-yaml-252@0.7.2"
+      ]
+    },
+    {
+      "ref": "tree-sitter-yaml-252@0.7.2"
+    },
+    {
+      "ref": "triton-253@3.7.1"
+    },
+    {
+      "ref": "truststore-254@0.10.4"
+    },
+    {
+      "ref": "typer-255@0.21.1",
+      "dependsOn": [
+        "click-27@8.5.0",
+        "rich-214@14.3.1",
+        "shellingham-225@1.5.4",
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "typing-extensions-256@4.15.0"
+    },
+    {
+      "ref": "typing-inspection-257@0.4.2",
+      "dependsOn": [
+        "typing-extensions-256@4.15.0"
+      ]
+    },
+    {
+      "ref": "tzdata-258@2025.3"
+    },
+    {
+      "ref": "tzlocal-259@5.3.1",
+      "dependsOn": [
+        "tzdata-258@2025.3"
+      ]
+    },
+    {
+      "ref": "urllib3-260@2.8.0"
+    },
+    {
+      "ref": "uuid-utils-261@0.14.0"
+    },
+    {
+      "ref": "uvicorn-262@0.40.0",
+      "dependsOn": [
+        "click-27@8.5.0",
+        "h11-70@0.16.0"
+      ]
+    },
+    {
+      "ref": "virtualenv-263@21.14.13",
+      "dependsOn": [
+        "distlib-40@0.4.4",
+        "filelock-48@4.3.0",
+        "packaging-165@26.3",
+        "platformdirs-169@4.5.1",
+        "python-discovery-197@1.6.1"
+      ]
+    },
+    {
+      "ref": "watchdog-264@6.0.0"
+    },
+    {
+      "ref": "websockets-265@16.0"
+    },
+    {
+      "ref": "win32-setctime-266@1.2.0"
+    },
+    {
+      "ref": "wrapt-267@1.17.3"
+    },
+    {
+      "ref": "xlrd-268@2.0.2"
+    },
+    {
+      "ref": "xlwt-269@1.3.0"
+    },
+    {
+      "ref": "xxhash-270@3.6.0"
+    },
+    {
+      "ref": "yarl-271@1.25.1",
+      "dependsOn": [
+        "idna-85@3.20",
+        "multidict-122@6.9.1",
+        "propcache-174@0.4.1"
+      ]
+    },
+    {
+      "ref": "zipp-272@3.23.0"
+    },
+    {
+      "ref": "zstandard-273@0.25.0"
+    }
+  ]
+}

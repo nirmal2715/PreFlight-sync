@@ -1696,7 +1696,7 @@ def _is_forwardable_copilot_bearer_token(token: str) -> bool:
       end-to-end for model "claude-sonnet-5" when forwarded unchanged, but
       got `400 model_not_supported` once Preflight swapped in a different,
       less-entitled re-exchanged token for the exact same request.
-    - headroomlabs-ai/headroom#1813: OpenCode's native Copilot integration
+    - upstream #1813: OpenCode's native Copilot integration
       sends its own `gho_` token directly; replacing it changes the
       effective client/integrator lane Copilot's backend sees, breaking
       model discovery/inference parity with native (non-proxied) behavior.

@@ -1656,7 +1656,7 @@ Installed wrapper:
 Next steps:
   1. Restart your shell or run: export PATH="${INSTALL_DIR}:\$PATH"
   2. Try: preflight proxy
-  3. Docs: https://docs.headroomlabs.ai/docs/docker-install
+  3. Docs: https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/docker-install.mdx
 EOF
 }
 

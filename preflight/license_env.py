@@ -8,9 +8,9 @@ reporter. It is still honoured for one release as a deprecated alias, with a
 warning, so existing managed deployments keep their licence while they rename.
 
 Having a licence set never turns on outbound reporting by itself. The usage
-reporter validates the licence against the upstream Headroom service and posts aggregate
+reporter validates the licence against the configured licence service and posts aggregate
 usage counts; it runs only when the operator also sets
-``PREFLIGHT_USAGE_REPORTING=1``. ``PREFLIGHT_OFFLINE`` still suppresses it.
+``PREFLIGHT_USAGE_REPORTING=1`` and the proxy is given a licence service URL. ``PREFLIGHT_OFFLINE`` still suppresses it.
 """
 
 from __future__ import annotations

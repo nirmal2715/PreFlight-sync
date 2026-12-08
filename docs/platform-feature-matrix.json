@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-07-06",
   "source_issues": [
-    "https://github.com/headroomlabs-ai/headroom/issues/1843"
+    "upstream issue #1843"
   ],
   "status_values": [
     "covered",

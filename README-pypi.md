@@ -35,7 +35,7 @@ The result reports token counts and whether the error line survived. The outboun
 metadata beacon is disabled by default.
 
 FastAPI example with a `POST /chat` endpoint:
-https://docs.headroomlabs.ai/docs/fastapi
+https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/fastapi.mdx
 
 ## Use it around a coding agent (no code changes)
 
@@ -48,12 +48,11 @@ preflight proxy --port 8787  # or run the proxy and point any client at it
 ## Other entry points
 
 - OpenAI, Anthropic, LiteLLM, LangChain, Agno, Strands, CrewAI, AutoGen adapters:
-  https://docs.headroomlabs.ai/docs (Integrations)
+  https://github.com/harisssikram/PreFlight/tree/main/docs/content/docs (Integrations)
 - MCP server (`preflight_compress`, `preflight_retrieve`, `preflight_stats`):
-  https://docs.headroomlabs.ai/docs/mcp
+  https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/mcp.mdx
 - TypeScript SDK source: `sdk/typescript/`. Use it with the running proxy.
 - Documentation source: `docs/`.
-- Upstream source and issue history: https://github.com/headroomlabs-ai/headroom
 
 Extras: `[proxy]` adds the HTTP proxy and `preflight wrap`, `[mcp]` the MCP
 server, `[ml]` the Kompress text model (torch), `[all]` everything. The base

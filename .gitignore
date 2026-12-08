@@ -18,6 +18,7 @@ scripts/*
 !scripts/version-sync.py
 !scripts/sync-plugin-versions.py
 !scripts/changelog-gen.py
+!scripts/build_gitbook.py
 !scripts/verify-versions.py
 !scripts/verify-ruff-version.py
 !scripts/normalize_release_pr_bodies.py

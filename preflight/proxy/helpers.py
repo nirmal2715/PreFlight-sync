@@ -86,6 +86,9 @@ from preflight.proxy.internal_header_policy import (
     resolve_strip_internal_headers_mode,
     strip_internal_headers,
 )
+from preflight.proxy.loggable_headers import (
+    loggable_headers,
+)
 from preflight.proxy.memory_golden_policy import (
     replay_golden_memory_tool_definition,
     serialize_memory_tool_definition_canonical,
@@ -209,7 +212,7 @@ def capture_codex_wire_debug(
             "method": method,
             "url": url,
             "status_code": status_code,
-            "headers": redact_for_wire_debug(headers or {}),
+            "headers": loggable_headers(headers),
             "body": redact_for_wire_debug(body),
             "raw_text": raw_text,
             "metadata": redact_for_wire_debug(metadata or {}),
@@ -1779,6 +1782,12 @@ class RequestWriteTrace:
     (``send_request_headers`` / ``send_request_body`` failed): upstream then
     never had a complete request to run. Raised after the write, upstream may
     already have accepted, and billed, the POST, so it is not replayed.
+
+    The same holds for an upstream watchdog expiry after the request headers
+    went out (its ``response``/``body`` phases): upstream may be running the
+    request, and the client it waited on is not recycled for those phases, so a
+    retry would wait on the same connection. Only a ``send``-phase expiry, which
+    the request never got past, is retried.
     """
 
     def __init__(self) -> None:
@@ -1789,7 +1798,11 @@ class RequestWriteTrace:
             self.write_failed = True
 
     def forbids_retry(self, exc: BaseException) -> bool:
-        """True for a raw TLS error raised after the request was fully written."""
+        """True when upstream may already hold the request, so replaying it is unsafe."""
+        from preflight.proxy.upstream_watchdog import PHASE_SEND, UpstreamWatchdogTimeout
+
+        if isinstance(exc, UpstreamWatchdogTimeout):
+            return exc.phase != PHASE_SEND
         return isinstance(exc, ssl.SSLError) and not self.write_failed
 
 
@@ -3784,7 +3797,7 @@ def format_tool_search_disabled_hint(tools: list[Any]) -> str:
         "ENABLE_TOOL_SEARCH is unset with a custom ANTHROPIC_BASE_URL. Set "
         "ENABLE_TOOL_SEARCH=true (or auto) to keep on-demand tool loading active, "
         "or launch via `preflight wrap claude` (which sets it automatically). "
-        "See https://github.com/headroomlabs-ai/headroom/issues/746"
+        "See upstream issue #746"
     )
 
 
@@ -3872,6 +3885,8 @@ _TOOL_SEARCH_CORE_TOOLS = frozenset(
         "glob",
         "grep",
         "task",
+        # The subagent tool: ``task`` in some clients, ``Agent`` in others.
+        "agent",
         "todowrite",
         "todoread",
         "webfetch",

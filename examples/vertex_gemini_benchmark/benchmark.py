@@ -539,7 +539,7 @@ We ran reproducible end-to-end agent benchmarks comparing **Direct Vertex AI** v
 • **Zero Code Changes**: Point `google-genai` SDK `http_options.base_url` to `http://127.0.0.1:{port}`.
 
 🔗 Full benchmark suite, reproducible scenarios, and code:
-https://github.com/headroomlabs-ai/headroom/tree/main/examples/vertex_gemini_benchmark
+https://github.com/harisssikram/PreFlight/tree/main/examples/vertex_gemini_benchmark
 """
     if social_format:
         print("\n" + "=" * 82)

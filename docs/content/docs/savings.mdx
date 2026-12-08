@@ -47,7 +47,7 @@ Both compression paths feed the same ledger:
 
 ### Cost basis
 
-Cost avoided is the dollar value of the saved **input** tokens. Preflight uses [litellm](https://docs.headroomlabs.ai/docs/litellm) list pricing where the model is known (proxy traffic). MCP-tool compressions don't know the agent's upstream model, so they record `model="unknown"` and fall back to a blended per-token rate rather than reporting `$0`.
+Cost avoided is the dollar value of the saved **input** tokens. Preflight uses [litellm](/docs/litellm) list pricing where the model is known (proxy traffic). MCP-tool compressions don't know the agent's upstream model, so they record `model="unknown"` and fall back to a blended per-token rate rather than reporting `$0`.
 
 ## Configuration
 

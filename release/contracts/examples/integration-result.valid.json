@@ -41,7 +41,7 @@
   "status": "pass",
   "reasons": [],
   "producer": {
-    "repository": "headroomlabs-ai/headroom",
+    "repository": "harisssikram/PreFlight",
     "workflow": "release-integration.yml",
     "run_id": 123456790,
     "run_attempt": 1,

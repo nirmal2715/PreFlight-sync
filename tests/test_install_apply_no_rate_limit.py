@@ -1,6 +1,6 @@
 """Tests that --no-rate-limit is wired through install apply to proxy_args.
 
-Regression for https://github.com/headroomlabs-ai/headroom/issues/1350:
+Regression for upstream issue #1350:
 agentic CLI targets (Claude Code, Codex) burst above the 60 req/min default,
 causing the proxy to self-throttle instead of forwarding to Anthropic.
 --no-rate-limit on `preflight proxy` existed, but `preflight install apply`
@@ -27,7 +27,7 @@ _BASE_KWARGS = {
     "proxy_mode": "token",
     "memory_enabled": False,
     "telemetry_enabled": False,
-    "image": "ghcr.io/headroomlabs-ai/headroom:latest",
+    "image": "ghcr.io/harisssikram/preflight:latest",
 }
 
 

@@ -3,7 +3,7 @@ title: Hermes Agent
 description: Give Hermes a native preflight_retrieve tool so compression markers are reversible, via the bundled hermes plugin.
 ---
 
-Hermes Agent registers its own tools, so unlike Claude Code it does not automatically receive the `preflight_retrieve` MCP tool. The bundled [`plugins/hermes`](https://github.com/headroomlabs-ai/headroom/tree/main/plugins/hermes) plugin closes that loop: it gives Hermes a native `preflight_retrieve` tool that calls the proxy's `POST /v1/retrieve` endpoint directly, so compression markers like `<<ccr:abc123>>` are no longer a black box.
+Hermes Agent registers its own tools, so unlike Claude Code it does not automatically receive the `preflight_retrieve` MCP tool. The bundled [`plugins/hermes`](https://github.com/harisssikram/PreFlight/tree/main/plugins/hermes) plugin closes that loop: it gives Hermes a native `preflight_retrieve` tool that calls the proxy's `POST /v1/retrieve` endpoint directly, so compression markers like `<<ccr:abc123>>` are no longer a black box.
 
 Without it, the model tends to re-run the original command (wasting tokens and time) or treat `ccr:abc123` as a file path and try to `cat` it.
 

@@ -671,7 +671,7 @@ def test_license_cache_is_private(tmp_path):
     cache = tmp_path / "license.json"
     cache.write_text("{}")
     assert _mode(cache) == 0o644
-    reporter = UsageReporter("hlk_test", cache_path=cache)
+    reporter = UsageReporter("hlk_test", cloud_url="https://licence.example.com", cache_path=cache)
     reporter._license_info = LicenseInfo(status="active")
     reporter._save_cache()
     assert _mode(cache) == 0o600

@@ -66,7 +66,7 @@ class TestPreflightCallbackClientLifecycle:
 
     @pytest.mark.asyncio
     async def test_aclose_closes_and_clears_initialized_client(self) -> None:
-        cb = PreflightCallback(api_key="hdr_test")
+        cb = PreflightCallback(api_key="hdr_test", api_url="https://cloud.example.com")
         client = MagicMock()
         client.aclose = AsyncMock()
         cb._client = client
@@ -81,7 +81,7 @@ class TestPreflightCallbackClientLifecycle:
 
     @pytest.mark.asyncio
     async def test_aclose_without_initialized_client_is_a_noop(self) -> None:
-        cb = PreflightCallback(api_key="hdr_test")
+        cb = PreflightCallback(api_key="hdr_test", api_url="https://cloud.example.com")
 
         await cb.aclose()
 

@@ -384,7 +384,7 @@ mod tests {
     fn from_pretrained_refuses_while_offline() {
         let _guard = crate::test_support::env_lock();
         std::env::set_var(crate::offline::OFFLINE_ENV, "1");
-        let result = HfTokenizer::from_pretrained("headroomlabs-ai/this-repo-does-not-exist-a2");
+        let result = HfTokenizer::from_pretrained("harisssikram/this-repo-does-not-exist-a2");
         std::env::remove_var(crate::offline::OFFLINE_ENV);
 
         match result {
@@ -392,7 +392,7 @@ mod tests {
                 assert_eq!(blocked.purpose, "HuggingFace tokenizer download");
                 assert_eq!(
                     blocked.destination,
-                    "headroomlabs-ai/this-repo-does-not-exist-a2"
+                    "harisssikram/this-repo-does-not-exist-a2"
                 );
             }
             Err(other) => panic!("expected an offline refusal, got a network error: {other}"),

@@ -107,7 +107,7 @@ def _is_live_socket(path: Path) -> bool:
 
 
 # Docs page carrying the client-compatibility detail the banner has no room for.
-UDS_DOCS_URL = "https://headroom-docs.vercel.app/docs/proxy#serving-on-a-unix-socket"
+UDS_DOCS_URL = "https://github.com/harisssikram/PreFlight/blob/main/docs/content/docs/proxy.mdx#serving-on-a-unix-socket"
 
 
 def socket_usage_lines(path: str | os.PathLike[str]) -> tuple[str, ...]:

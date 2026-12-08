@@ -27,7 +27,7 @@
 //! [`backends::from_config`] selects one at startup and surfaces every
 //! init error to the caller (per `feedback_no_silent_fallbacks.md`).
 //!
-//! [`CompressionStore`]: https://github.com/headroomlabs-ai/headroom/blob/main/headroom/cache/compression_store.py
+//! [`CompressionStore`]: https://github.com/harisssikram/PreFlight/blob/main/preflight/cache/compression_store.py
 
 pub mod backends;
 
@@ -50,6 +50,13 @@ pub trait CcrStore: Send + Sync {
     /// Some backends (notably Redis) cannot answer this efficiently and
     /// return 0 — see backend-specific docs.
     fn len(&self) -> usize;
+
+    /// Most entries the store keeps before evicting, when it has such a
+    /// bound; `None` when it has none or cannot say. A writer that needs
+    /// several entries to survive together checks this first.
+    fn capacity(&self) -> Option<usize> {
+        None
+    }
 
     fn is_empty(&self) -> bool {
         self.len() == 0

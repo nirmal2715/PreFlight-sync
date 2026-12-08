@@ -5,7 +5,7 @@ export function baseOptions(): BaseLayoutProps {
     nav: {
       title: 'Preflight',
     },
-    githubUrl: 'https://github.com/headroomlabs-ai/headroom',
+    githubUrl: 'https://github.com/harisssikram/PreFlight',
     links: [
       {
         text: 'Preflight for Teams',

@@ -96,7 +96,7 @@ A successful API call (exit 0) only proves a comment was created, not that its b
 ## Development setup
 
 ```bash
-git clone https://github.com/headroomlabs-ai/headroom.git
+git clone https://github.com/harisssikram/PreFlight.git
 cd preflight
 python -m venv .venv && source .venv/bin/activate
 node --version  # Node 18+ required for commitlint hooks

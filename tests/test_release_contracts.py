@@ -248,7 +248,7 @@ def _runtime_payload_equivalence() -> dict[str, Any]:
         "publication_runtime_payload_sha256": "sha256:" + "c" * 64,
         "identity_verification": {"status": "pass", "mismatches": []},
         "verifier": {
-            "repository": "headroomlabs-ai/headroom",
+            "repository": "harisssikram/PreFlight",
             "workflow": "release-policy.yml",
             "run_id": 123456792,
             "run_attempt": 1,

@@ -15,7 +15,7 @@ any query whose top-k included one poisoned row. The proxy's memory handler
 swallows the exception and returns no memories, so recall went quietly dark
 rather than failing loudly.
 
-See https://github.com/headroomlabs-ai/headroom/issues/2947.
+See upstream issue #2947.
 """
 
 from __future__ import annotations

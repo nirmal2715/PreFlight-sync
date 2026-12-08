@@ -34,6 +34,9 @@ runpy.run_path("examples/cache_optimizer_config_local.py", run_name="__main__")
         "PREFLIGHT_BEACON": "off",
         "DO_NOT_TRACK": "1",
     }
+    # The suite's session CCR path would send a SQLite store outside the
+    # example's scratch dir, where the probe would not see it.
+    env.pop("PREFLIGHT_CCR_SQLITE_PATH", None)
     result = subprocess.run(
         [sys.executable, "-c", probe],
         cwd=repo,

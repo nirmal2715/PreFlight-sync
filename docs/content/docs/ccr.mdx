@@ -96,7 +96,7 @@ and all MCP-registered retrieval aliases are forwarded for the client to execute
   client instead of resolving the mixed response. Google's OpenAI-compatible Gemini endpoint can
   also return `finish_reason=MALFORMED_FUNCTION_CALL` on large function-response
   continuations after CCR retrieval; that separate limitation remains tracked in
-  [issue #2041](https://github.com/headroomlabs-ai/headroom/issues/2041).
+  upstream issue #2041.
   Native Google batch contexts retain the effective forwarded Tool objects,
   including injected retrieval declarations and sibling Google Search or code
   execution tools. Continuations use those declarations alongside the original

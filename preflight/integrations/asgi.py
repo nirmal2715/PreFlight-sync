@@ -8,9 +8,9 @@ Local mode (compression runs in-process):
     from preflight.integrations.asgi import CompressionMiddleware
     app.add_middleware(CompressionMiddleware)
 
-Cloud mode (managed CCR, TOIN, analytics via Headroom Cloud):
+Cloud mode (set both api_key and api_url, or PREFLIGHT_API_KEY and PREFLIGHT_API_URL):
 
-    app.add_middleware(CompressionMiddleware, api_key="hdr_xxx")
+    app.add_middleware(CompressionMiddleware, api_key="your-key", api_url="https://compress.example.com")
 
 Usage with LiteLLM proxy:
 
@@ -19,7 +19,7 @@ Usage with LiteLLM proxy:
 
     app.add_middleware(CompressionMiddleware)  # local
     # OR
-    app.add_middleware(CompressionMiddleware, api_key="hdr_xxx")  # cloud
+    app.add_middleware(CompressionMiddleware, api_key="your-key", api_url="https://compress.example.com")  # cloud
 
 Cloud mode requires httpx: pip install httpx
 """
@@ -33,9 +33,8 @@ from typing import Any
 
 from starlette.types import ASGIApp, Receive, Scope, Send
 
-# _DEFAULT_CLOUD_URL and guard_egress stay importable from this module.
+# guard_egress stays importable from this module.
 from preflight.integrations._compress_backend import (  # noqa: F401
-    _DEFAULT_CLOUD_URL,
     CompressBackend,
 )
 from preflight.offline import guard_egress  # noqa: F401
@@ -56,8 +55,8 @@ class CompressionMiddleware(CompressBackend):
 
     Two modes:
     - Local (default): Compresses in-process using preflight.compress().
-    - Cloud (api_key set): Calls Headroom Cloud API for managed compression
-      with org-scoped CCR, TOIN learning, and analytics dashboards.
+    - Cloud (api_key and api_url set): Calls the configured remote
+      compression API.
 
     Response headers include compression metrics:
     - x-preflight-tokens-before: original token count

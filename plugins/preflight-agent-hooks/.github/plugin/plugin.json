@@ -3,9 +3,11 @@
   "version": "0.45.0",
   "description": "Preflight startup hooks for Claude Code and GitHub Copilot CLI.",
   "author": {
-    "name": "Headroom Contributors",
-    "url": "https://github.com/headroomlabs-ai/headroom"
+    "name": "Preflight Contributors",
+    "url": "https://github.com/harisssikram/PreFlight"
   },
+  "homepage": "https://github.com/harisssikram/PreFlight",
+  "repository": "https://github.com/harisssikram/PreFlight",
   "keywords": [
     "preflight",
     "hooks",

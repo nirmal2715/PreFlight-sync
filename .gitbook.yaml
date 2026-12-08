@@ -1,0 +1,13 @@
+# GitBook Git Sync configuration.
+#
+# GitBook reads plain Markdown, so it syncs the generated gitbook/ folder rather
+# than the MDX sources in docs/content/docs. After changing the docs, run
+#   python scripts/build_gitbook.py
+# and commit gitbook/. Edit pages in docs/content/docs, not in GitBook: the next
+# build overwrites gitbook/.
+
+root: ./gitbook/
+
+structure:
+  readme: README.md
+  summary: SUMMARY.md

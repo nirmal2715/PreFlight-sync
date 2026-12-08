@@ -205,43 +205,15 @@ def _write_manifest_with_image(profile_dir: Path, image: str) -> None:
     (profile_dir / "manifest.json").write_text(json.dumps(payload), encoding="utf-8")
 
 
-def test_load_manifest_migrates_retired_image_repo(monkeypatch, tmp_path: Path) -> None:
+def test_load_manifest_keeps_the_image_unchanged(monkeypatch, tmp_path: Path) -> None:
     monkeypatch.setattr(Path, "home", lambda: tmp_path)
     profile_dir = tmp_path / ".preflight" / "deploy" / "default"
-    # A manifest written before the org move still pins the retired personal
-    # repo, which is frozen at 0.27.0. Loading it must rewrite the repo while
-    # preserving the tag, so the deployment tracks the current image (#2426).
-    _write_manifest_with_image(profile_dir, "ghcr.io/headroomlabs-ai/headroom:latest")
+    _write_manifest_with_image(profile_dir, "ghcr.io/harisssikram/preflight:0.31.0")
 
     loaded = load_manifest("default")
 
     assert loaded is not None
-    assert loaded.image == "ghcr.io/headroomlabs-ai/headroom:latest"
-
-
-def test_load_manifest_leaves_unrelated_image_untouched(monkeypatch, tmp_path: Path) -> None:
-    monkeypatch.setattr(Path, "home", lambda: tmp_path)
-    profile_dir = tmp_path / ".preflight" / "deploy" / "default"
-    _write_manifest_with_image(profile_dir, "ghcr.io/headroomlabs-ai/headroom:0.31.0")
-
-    loaded = load_manifest("default")
-
-    assert loaded is not None
-    # An already-current image, and any third-party image, must pass through
-    # unchanged so the migration only ever rewrites the one retired repo.
-    assert loaded.image == "ghcr.io/headroomlabs-ai/headroom:0.31.0"
-
-
-def test_list_manifests_migrates_retired_image_repo(monkeypatch, tmp_path: Path) -> None:
-    monkeypatch.setattr(Path, "home", lambda: tmp_path)
-    _write_manifest_with_image(
-        tmp_path / ".preflight" / "deploy" / "default",
-        "ghcr.io/headroomlabs-ai/headroom:0.27.0",
-    )
-
-    manifests = list_manifests()
-
-    assert [m.image for m in manifests] == ["ghcr.io/headroomlabs-ai/headroom:0.27.0"]
+    assert loaded.image == "ghcr.io/harisssikram/preflight:0.31.0"
 
 
 def test_delete_manifest_removes_profile_root(monkeypatch, tmp_path: Path) -> None:

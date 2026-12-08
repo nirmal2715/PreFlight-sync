@@ -83,7 +83,7 @@ def test_marketplace_entry_points_to_plugin_root() -> None:
 
 
 def test_plugin_metadata_points_to_upstream_repo() -> None:
-    expected_repo = "https://github.com/headroomlabs-ai/headroom"
+    expected_repo = "https://github.com/harisssikram/PreFlight"
     marketplace = _load_json(".claude-plugin/marketplace.json")
     claude = _load_json("plugins/preflight-agent-hooks/.claude-plugin/plugin.json")
     assert isinstance(marketplace, dict)

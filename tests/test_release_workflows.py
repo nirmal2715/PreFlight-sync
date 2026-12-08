@@ -33,9 +33,9 @@ def test_release_slack_payload_reports_the_completed_github_release(tmp_path: Pa
             "--tag",
             "v1.2.3",
             "--url",
-            "https://github.com/headroomlabs-ai/headroom/releases/tag/v1.2.3",
+            "https://github.com/harisssikram/PreFlight/releases/tag/v1.2.3",
             "--repository",
-            "headroomlabs-ai/headroom",
+            "harisssikram/PreFlight",
             "--actor",
             "release<bot>",
             "--output",
@@ -47,7 +47,7 @@ def test_release_slack_payload_reports_the_completed_github_release(tmp_path: Pa
     payload = json.loads(output.read_text(encoding="utf-8"))
     assert payload["text"] == (
         "Preflight 1.2.3 (v1.2.3) GitHub Release assets are ready: "
-        "https://github.com/headroomlabs-ai/headroom/releases/tag/v1.2.3"
+        "https://github.com/harisssikram/PreFlight/releases/tag/v1.2.3"
     )
     assert payload["blocks"] == [
         {
@@ -58,7 +58,7 @@ def test_release_slack_payload_reports_the_completed_github_release(tmp_path: Pa
             "type": "section",
             "fields": [
                 {"type": "mrkdwn", "text": "*Tag*\n`v1.2.3`"},
-                {"type": "mrkdwn", "text": "*Repository*\n`headroomlabs-ai/headroom`"},
+                {"type": "mrkdwn", "text": "*Repository*\n`harisssikram/PreFlight`"},
             ],
         },
         {
@@ -67,7 +67,7 @@ def test_release_slack_payload_reports_the_completed_github_release(tmp_path: Pa
                 "type": "mrkdwn",
                 "text": (
                     "GitHub Release assets are ready. "
-                    "<https://github.com/headroomlabs-ai/headroom/releases/tag/v1.2.3|"
+                    "<https://github.com/harisssikram/PreFlight/releases/tag/v1.2.3|"
                     "View release notes and downloads>"
                 ),
             },
@@ -249,7 +249,7 @@ def test_default_docker_install_uses_a_local_build() -> None:
     for relative_path in source_files:
         content = (ROOT / relative_path).read_text(encoding="utf-8")
         assert "preflight:local" in content, relative_path
-        assert "ghcr.io/headroomlabs-ai/headroom:latest" not in content, relative_path
+        assert "ghcr.io/harisssikram/preflight:latest" not in content, relative_path
 
 
 def test_docker_workflow_normalizes_repository_name_for_signing() -> None:
@@ -1058,8 +1058,8 @@ def test_npm_release_builder_installs_openclaw_against_local_sdk_tarball() -> No
     assert 'runNpm(["ci"], openClawDir)' not in builder
 
 
-def test_openclaw_source_dependency_matches_lockfile_registry_range() -> None:
-    """The source checkout must remain npm-ci installable before a release exists."""
+def test_openclaw_source_dependency_matches_lockfile_local_sdk() -> None:
+    """The source checkout must stay npm-ci installable without a published SDK."""
     import json
 
     package_json = json.loads((ROOT / "plugins" / "openclaw" / "package.json").read_text())
@@ -1068,15 +1068,16 @@ def test_openclaw_source_dependency_matches_lockfile_registry_range() -> None:
     source_range = package_json["dependencies"]["preflight-context"]
     lock_range = package_lock["packages"][""]["dependencies"]["preflight-context"]
 
-    assert source_range == lock_range
-    assert re.fullmatch(r"\^\d+\.\d+\.\d+", source_range), source_range
-    assert package_lock["packages"]["node_modules/preflight-context"]["resolved"].startswith(
-        "https://registry.npmjs.org/headroom-ai/"
-    )
+    # Source checkouts build against the SDK in this repository; the release
+    # builder pins the published ``^<version>`` range only while packing.
+    assert source_range == lock_range == "file:../../sdk/typescript"
+    sdk_entry = package_lock["packages"]["node_modules/preflight-context"]
+    assert sdk_entry["link"] is True
+    assert sdk_entry["resolved"] == "../../sdk/typescript"
 
 
-def test_opencode_source_dependency_matches_lockfile_registry_range() -> None:
-    """The source checkout must remain npm-ci installable before a release exists."""
+def test_opencode_source_dependency_matches_lockfile_local_sdk() -> None:
+    """The source checkout must stay npm-ci installable without a published SDK."""
     import json
 
     package_json = json.loads((ROOT / "plugins" / "opencode" / "package.json").read_text())
@@ -1085,11 +1086,12 @@ def test_opencode_source_dependency_matches_lockfile_registry_range() -> None:
     source_range = package_json["dependencies"]["preflight-context"]
     lock_range = package_lock["packages"][""]["dependencies"]["preflight-context"]
 
-    assert source_range == lock_range
-    assert re.fullmatch(r"\^\d+\.\d+\.\d+", source_range), source_range
-    assert package_lock["packages"]["node_modules/preflight-context"]["resolved"].startswith(
-        "https://registry.npmjs.org/headroom-ai/"
-    )
+    # Source checkouts build against the SDK in this repository; the release
+    # builder pins the published ``^<version>`` range only while packing.
+    assert source_range == lock_range == "file:../../sdk/typescript"
+    sdk_entry = package_lock["packages"]["node_modules/preflight-context"]
+    assert sdk_entry["link"] is True
+    assert sdk_entry["resolved"] == "../../sdk/typescript"
 
 
 def test_python_release_smoke_imports_installed_wheel_outside_source_tree() -> None:
@@ -1242,7 +1244,7 @@ def test_glibc_compat_shim_present_in_preflight_py() -> None:
     """STRUCTURAL INVARIANT: the preflight-py crate ships a glibc-2.38
     compatibility shim that defines weak `__isoc23_*` aliases.
 
-    Issue #355 (https://github.com/headroomlabs-ai/headroom/issues/355) —
+    Issue #355 (upstream issue #355) —
     the published wheel's `_core.so` references `__isoc23_strtoll`
     (glibc 2.38+) because we statically link prebuilt ONNX Runtime
     artifacts compiled with gcc 14. Users with libc < 2.38 (Ubuntu

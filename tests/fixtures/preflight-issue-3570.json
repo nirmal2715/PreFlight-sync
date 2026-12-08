@@ -1,6 +1,5 @@
 {
   "issue": 3570,
-  "url": "https://github.com/headroomlabs-ai/headroom/issues/3570",
   "captured_from": "claude plugin install serena@claude-plugins-official (Claude Code 2.1.238)",
   "plugin_id": "serena@claude-plugins-official",
   "plugin_mcp_json": {
