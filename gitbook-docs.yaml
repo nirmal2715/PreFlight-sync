@@ -1,0 +1,18 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+
+# GitBook Git Sync site structure. One space, mapped to the repository root;
+# .gitbook.yaml (also at the root) then points it at the generated gitbook/
+# folder, where README.md is the first page and SUMMARY.md is the menu.
+# Rebuild gitbook/ with `python scripts/build_gitbook.py` after editing the
+# MDX docs in docs/content/docs.
+site:
+  title: Preflight
+  structure:
+    - type: space
+      key: preflight-docs
+      title: Documentation
+      path: docs
+      default: true
+      content:
+        directory: ./
+        language: en
