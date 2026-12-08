@@ -99,6 +99,8 @@ Session compression statistics.
 
 Sub-agent stats are aggregated via a shared stats file at `~/.preflight/session_stats.jsonl`.
 
+Set `PREFLIGHT_MCP_STATS=off` in the server's environment to hide this tool, for example when your host already shows savings in its own UI.
+
 ## CLI commands
 
 ```bash
@@ -194,6 +196,8 @@ For user-managed Serena drift, run `preflight mcp reconcile` to inspect the curr
 ### MCP only (no proxy)
 
 The LLM calls `preflight_compress` on demand. Compression happens locally in the MCP process. Originals are stored in a local `CompressionStore` with 1-hour TTL.
+
+This setup also works with Claude Code's [Code Mode](https://code.claude.com/docs/en/code-mode), which Claude Code does not offer through a proxy. In Code Mode, Claude's JavaScript can pass a command's output to `preflight_compress` and fetch it back with `preflight_retrieve`, so the raw output does not have to go through the model first. See [Code Mode unavailable when routed through Preflight](/docs/troubleshooting#code-mode-unavailable-when-routed-through-preflight).
 
 ### MCP + Proxy (full setup)
 

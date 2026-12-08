@@ -40,7 +40,7 @@
     }
   },
   "devDependencies": {
-    "effect": "4.1.2",
+    "effect": "4.1.7",
     "@opencode/plugin": "^2.0.14",
     "@types/node": "^26.1.1",
     "@typescript/native": "npm:typescript@^7.0.2",
@@ -51,10 +51,13 @@
   "overrides": {
     "effect": "$effect",
     "esbuild": "^0.28.2",
-    "glob": "14.0.3",
-    "minimatch": "11.0.3",
+    "glob": "14.0.7",
+    "minimatch": "11.0.10",
+    "cross-spawn": "7.1.2",
+    "ws": "8.23.1",
     "zod": "4.6.7",
-    "toml": "5.0.1"
+    "toml": "5.0.1",
+    "tar": "7.5.22"
   },
   "license": "Apache-2.0"
 }

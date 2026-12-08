@@ -160,7 +160,11 @@ by default). For Claude Code, Serena is registered for the wrapped project only
 (as a `local`-scope MCP server in `~/.claude.json`); use `--code-memory-scope user`
 to make it available in every project. `preflight unwrap` removes either registration.
 
-`preflight wrap ...` is session-scoped: its proxy exits with the wrapped agent.
+`preflight wrap ...` is session-scoped: a proxy that wrap started stops itself
+once no wrapped agent is still running and it has seen no HTTP or WebSocket
+traffic (from any client) for a grace period, 15 minutes by default
+(`PREFLIGHT_WRAP_ORPHAN_GRACE_SECONDS`, minimum 60), so expect it to keep
+listening for a while after the agent quits.
 For a proxy that survives reboots, use the turnkey `preflight deploy` command.
 Use `preflight install apply` when you need to choose a specific persistent
 service, scheduled task, Docker runtime, scope, or provider target; see the
